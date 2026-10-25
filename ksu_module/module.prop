@@ -1,0 +1,6 @@
+id=goodix-fod-oss
+name=Goodix FOD OSS HAL
+version=v0.1-test
+versionCode=1
+author=nato66613
+description=Clean-room reimplementation of libgf_hal.so for Goodix fingerprint (Raphael)
