@@ -1,0 +1,27 @@
+sequenceDiagram
+  participant HAL as fingerprint HAL / libgf_hal
+  participant Q as QSEECom
+  participant TA as gfraph TA (proprietary)
+  participant KM as keymaster64 TA
+  HAL->>Q: start gfraph (0x1000 shared buffer)
+  HAL->>KM: request {0x205, 2}
+  KM-->>HAL: 256-byte response
+  HAL->>TA: target 1000 / cmd 10 SET_HMAC_KEY
+  HAL->>TA: target 1002 / cmd 2 sensor initialization query (0x54 bytes)
+  HAL->>TA: target 1000 / cmd 11 screen state (state, authentication-active)
+  loop Serialized TA command
+    HAL->>Q: send_modified_cmd(header 0x40, ION payload)
+    Q->>TA: payload PA, length, sequence, time, carveout PA
+    TA-->>Q: status and updated payload
+    Q-->>HAL: return status and payload
+  end
+  HAL->>TA: target 1000 / cmd 1 (authenticate start)
+  loop Finger placement / image processing
+    HAL->>TA: target 1002 / cmd 3 (capture image)
+    HAL->>TA: target 1002 / cmd 7 (observed; meaning unknown)
+    HAL->>TA: target 1001 / cmds 5, 6, 7 (algorithm stages)
+    HAL->>TA: target 1001 / cmd 4 (160-byte result stage)
+  end
+  TA-->>HAL: 0 on accepted samples; 0x3f0 GF_ERROR_NOT_MATCH on wrong fingers
+  HAL->>TA: target 1000 / cmd 8 (cancel; static call-site evidence)
+  Note over HAL,TA: Sensor sleep/wake are target 1002 / cmds 8 and 9

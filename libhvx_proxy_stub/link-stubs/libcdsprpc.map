@@ -1,0 +1,9 @@
+SDSPRPC {
+    global:
+        remote_handle64_close;
+        remote_handle64_invoke;
+        remote_handle64_open;
+        remote_register_dma_handle;
+        remote_register_dma_handle_attr;
+    local: *;
+};

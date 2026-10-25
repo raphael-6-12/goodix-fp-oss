@@ -1,0 +1,27 @@
+flowchart TD
+  Client[Android biometric client] --> AIDL[AIDL IFingerprint/default V4 service]
+  AIDL --> Wrap[AOSP Xiaomi wrapper: module id fingerprint, class goodix_fod]
+  Wrap --> Open[Open legacy fingerprint_device_t]
+  Open --> Sensor[Open /dev/goodix_fp; power and reset]
+  Sensor --> TA[Start gfraph QSEE app; fetch/set HMAC key; allocate carveout]
+  TA --> DSP[Open CDSP proxy; map carveout; detect sensor and read config]
+  DSP --> Ready[Ready]
+  UDFPS[libudfpshandler polls fod_ui; arms fod_status] -->|legacy extCmd 10| Ready
+  Ready --> Enroll[Enroll request: target 1000 command 3]
+  Enroll --> WaitDown[Wait for EV_KEY 0x152 down and UI-ready]
+  WaitDown --> CaptureEnroll[Capture mode 1; target 1001 command 1]
+  CaptureEnroll --> More{Samples remaining?}
+  More -->|yes| WaitDown
+  More -->|no| Save[Target 1000 command 9; notify enrollment]
+  Save --> Ready
+  Ready --> Auth[Authenticate request: target 1000 command 1]
+  Auth --> WaitAuthDown[Wait for finger down and UI-ready]
+  WaitAuthDown --> CaptureAuth[Capture mode 2]
+  CaptureAuth --> Algo[CPU/HVX algorithm stage and result]
+  Algo --> Match{Matched or retry?}
+  Match -->|retry| WaitAuthDown
+  Match -->|matched / no match| Notify[Notify framework; restore normal DSP clock]
+  Notify --> Ready
+  WaitDown --> Cancel[Cancel / timeout / sensor error]
+  WaitAuthDown --> Cancel
+  Cancel --> Ready

@@ -1,0 +1,42 @@
+
+Symbol table '.dynsym' contains 39 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000d10     0 SECTION LOCAL  DEFAULT    9 .text
+     2: 0000000000012c10     0 SECTION LOCAL  DEFAULT   11 .data.rel.ro
+     3: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND remote_handle64_close@SDSPRPC (2)
+     4: 0000000000013020     0 NOTYPE  GLOBAL DEFAULT  ABS _bss_end__
+     5: 0000000000000f84    16 FUNC    GLOBAL DEFAULT    9 gf_proxy_get_sem
+     6: 0000000000000e30   180 FUNC    GLOBAL DEFAULT    9 gf_proxy_open_handle
+     7: 0000000000001484   196 FUNC    GLOBAL DEFAULT    9 gf_proxy_set_high_dsp_freq
+     8: 0000000000012c10    56 OBJECT  GLOBAL DEFAULT   11 proxy_slim
+     9: 0000000000001878    56 FUNC    GLOBAL DEFAULT    9 proxy_hap_set_clocks
+    10: 000000000000173c   108 FUNC    GLOBAL DEFAULT    9 gf_proxy_set_dsp_result
+    11: 0000000000000ee4   160 FUNC    GLOBAL DEFAULT    9 gf_proxy_close_handle
+    12: 0000000000001548   164 FUNC    GLOBAL DEFAULT    9 gf_proxy_set_normal_dsp_freq
+    13: 0000000000000f94   448 FUNC    GLOBAL DEFAULT    9 gf_proxy_dsp_init
+    14: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND remote_register_dma_handle_attr@SDSPRPC (2)
+    15: 00000000000017b0     4 FUNC    GLOBAL DEFAULT    9 proxy_close
+    16: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND remote_handle64_invoke@SDSPRPC (2)
+    17: 0000000000001154   596 FUNC    GLOBAL DEFAULT    9 gf_proxy_dsp_reinit
+    18: 00000000000017f0   112 FUNC    GLOBAL DEFAULT    9 proxy_mapunmap_phys
+    19: 000000000000186c    12 FUNC    GLOBAL DEFAULT    9 proxy_hap_disable_clocks
+    20: 00000000000013a8   220 FUNC    GLOBAL DEFAULT    9 gf_proxy_dsp_deinit
+    21: 0000000000013000     0 NOTYPE  GLOBAL DEFAULT  ABS __bss_start
+    22: 0000000000013020     0 NOTYPE  GLOBAL DEFAULT  ABS __end__
+    23: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __android_log_print
+    24: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND sem_destroy@LIBC (3)
+    25: 00000000000017b4    12 FUNC    GLOBAL DEFAULT    9 proxy_init
+    26: 00000000000016f0    76 FUNC    GLOBAL DEFAULT    9 gf_proxy_get_dsp_result
+    27: 0000000000001860    12 FUNC    GLOBAL DEFAULT    9 proxy_deinit
+    28: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND remote_register_dma_handle@SDSPRPC (2)
+    29: 0000000000013000     0 NOTYPE  GLOBAL DEFAULT  ABS __bss_start__
+    30: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND sem_init@LIBC (3)
+    31: 00000000000017a8     4 FUNC    GLOBAL DEFAULT    9 proxy_skel_handle_invoke
+    32: 00000000000017c0    48 FUNC    GLOBAL DEFAULT    9 proxy_send_command
+    33: 00000000000017ac     4 FUNC    GLOBAL DEFAULT    9 proxy_open
+    34: 0000000000013000     0 NOTYPE  GLOBAL DEFAULT  ABS _edata
+    35: 00000000000015ec   260 FUNC    GLOBAL DEFAULT    9 gf_proxy_send_cmd_to_dsp
+    36: 0000000000013020     0 NOTYPE  GLOBAL DEFAULT  ABS __bss_end__
+    37: 0000000000013020     0 NOTYPE  GLOBAL DEFAULT  ABS _end
+    38: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND remote_handle64_open@SDSPRPC (2)

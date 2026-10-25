@@ -1,0 +1,18 @@
+sequenceDiagram
+  participant Core as libgf_hal
+  participant Stub as libhvx_proxy_stub
+  participant ARM as libarm_proxy_skel
+  participant DSP as CDSP proxy / HVX firmware
+  Core->>Stub: dsp_init(carveout fd, 4 MiB)
+  Stub->>DSP: register DMA handle (NOMAP)
+  DSP-->>Stub: notify/semaphore
+  Core->>Stub: high clock (0, 1000, 0); command 4
+  Core->>Stub: normal clock
+  loop Authentication press
+    Core->>Stub: high clock; command 2
+    Stub->>DSP: feature extraction
+    DSP-->>ARM: (command, result) notification
+    ARM-->>Stub: set result; post semaphore when accepted
+    Stub-->>Core: semaphore/result
+    Core->>Stub: normal clock
+  end

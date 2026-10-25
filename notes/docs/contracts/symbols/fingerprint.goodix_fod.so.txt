@@ -1,0 +1,6 @@
+Not captured as an independent ELF on the live device: `/vendor/lib64/hw/
+fingerprint.goodix_fod.so` does not exist. The requested module layout describes
+this path as a symlink to `fingerprint.goodix_fod.default.so`; if that symlink
+is shipped, its dynamic symbol table is byte-for-byte the target's table in
+`fingerprint.goodix_fod.default.so.txt`. This is a packaging alias, not an
+independently verified original binary contract.
