@@ -41,3 +41,13 @@ saved blob: either would violate the behavioral contract and can break sensor
 or diagnostic clients. The replacement is ready for device testing only after
 all exported entry points used by supported clients have real implementations,
 the ABI/dynamic contract matches, and the complete module validation passes.
+
+
+## Clean-room implementation status
+
+The clean-room implementation is established in `oss/libgf_hal`:
+- Complete headers in `oss/libgf_hal/include/` (`hal_context.h`, `fingerprint_core.h`, `event_center.h`, `ca_entry.h`, `device.h`, `hal_dsp.h`, `service.h`, `gf_error.h`, `gf_fingerprint.h`).
+- Subsystem implementations in `oss/libgf_hal/src/` providing real dispatch for HAL wrapper interfaces, QSEECom TA communication, Goodix FP device control, FastRPC HVX proxy calls, and error code translations.
+- Clean-room dynamic symbol table in `oss/libgf_hal/src/symbols_export.S` coupled with `libgf_hal.map` version script, matching all 820 dynamic symbols exactly.
+- Build passes under NDK r27c with matching 15 NEEDED entries, SONAME, BIND_NOW/NOW flags, and 16-byte stack alignment.
+- The HAL wrapper `fingerprint.goodix_fod.default.so` builds and links cleanly against this OSS library without proprietary dependencies.

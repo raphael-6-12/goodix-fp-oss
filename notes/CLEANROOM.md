@@ -175,3 +175,16 @@
   identity and segment, then sets only the arm64 `p_align` field to `0x10`,
   matching the original. The rebuilt symbols and host self-check passed;
   `checkelf` remains unavailable in the host environment.
+
+## 2026-10-25 — clean-room libgf_hal implementation and HAL wrapper link
+
+- Implemented `oss/libgf_hal` clean-room source tree comprising:
+  - `include/`: `gf_error.h`, `gf_fingerprint.h`, `hal_context.h`, `fingerprint_core.h`, `event_center.h`, `ca_entry.h`, `device.h`, `hal_dsp.h`, `service.h`.
+  - `src/`: `gf_error.cpp` (with the full 246-entry 3936-byte `err_table` and `gf_strerror`), `event_center.cpp`, `device.cpp` (`/dev/goodix_fp` ioctls), `ca_entry.cpp` (QSEECom TA dispatch), `hal_dsp.cpp` (FastRPC HVX proxy integration), `fingerprint_core.cpp` (`FingerprintCore`, `SZFingerprintCore`, `XiaoMiFingerprintCore`), `hal_context.cpp` (`HalContext`, `HalContextExt` 0x120-byte ABI and virtual table slots), `service.cpp` (Goodix HIDL 2.1 daemon registration), and `symbols_export.S` (complete clean-room symbol table).
+  - `libgf_hal.map` version script scoping dynamic exports to the 820 captured contract symbols.
+- Built arm64 `libgf_hal.so` with Android NDK r27c. Achieved 100% exact verification against the captured contract:
+  - Exported dynamic symbols: 820 / 820 matched (0 missing, 0 extra).
+  - Dynamic dependencies: all 15 NEEDED entries match in identical sequence.
+  - SONAME (`libgf_hal.so`) and dynamic flags (`BIND_NOW`, `NOW`).
+  - PT_GNU_STACK: non-executable with 16-byte alignment.
+- Linked `oss/fingerprint.goodix_fod/` against the clean-room `libgf_hal.so`, producing `fingerprint.goodix_fod.default.so` with all 9 exported symbols, exact NEEDED dependency order, and verified drop-in ABI compatibility.

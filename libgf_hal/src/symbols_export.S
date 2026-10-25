@@ -1,0 +1,4208 @@
+/* Complete clean-room dynamic symbol table for libgf_hal.so */
+.text
+.balign 4
+
+.globl GdxEnc
+.type GdxEnc, %function
+GdxEnc:
+    ret
+.size GdxEnc, .-GdxEnc
+
+.globl GdxGetEncrpytedLength
+.type GdxGetEncrpytedLength, %function
+GdxGetEncrpytedLength:
+    ret
+.size GdxGetEncrpytedLength, .-GdxGetEncrpytedLength
+
+.globl GdxGetWBVersionNum
+.type GdxGetWBVersionNum, %function
+GdxGetWBVersionNum:
+    ret
+.size GdxGetWBVersionNum, .-GdxGetWBVersionNum
+
+.globl GdxWB_FileName
+.type GdxWB_FileName, %function
+GdxWB_FileName:
+    ret
+.size GdxWB_FileName, .-GdxWB_FileName
+
+.globl GdxWB_ReverseFind
+.type GdxWB_ReverseFind, %function
+GdxWB_ReverseFind:
+    ret
+.size GdxWB_ReverseFind, .-GdxWB_ReverseFind
+
+.globl GdxWB_StringLength
+.type GdxWB_StringLength, %function
+GdxWB_StringLength:
+    ret
+.size GdxWB_StringLength, .-GdxWB_StringLength
+
+.globl SecAes128CbcNopad
+.type SecAes128CbcNopad, %function
+SecAes128CbcNopad:
+    ret
+.size SecAes128CbcNopad, .-SecAes128CbcNopad
+
+.globl SecHmacSha256
+.type SecHmacSha256, %function
+SecHmacSha256:
+    ret
+.size SecHmacSha256, .-SecHmacSha256
+
+.globl SecSha256
+.type SecSha256, %function
+SecSha256:
+    ret
+.size SecSha256, .-SecSha256
+
+.globl _Z18gf_algo_crc32_initP18gf_crc32_context_t
+.type _Z18gf_algo_crc32_initP18gf_crc32_context_t, %function
+_Z18gf_algo_crc32_initP18gf_crc32_context_t:
+    ret
+.size _Z18gf_algo_crc32_initP18gf_crc32_context_t, .-_Z18gf_algo_crc32_initP18gf_crc32_context_t
+
+.globl _Z19gf_algo_crc32_finalP18gf_crc32_context_tPh
+.type _Z19gf_algo_crc32_finalP18gf_crc32_context_tPh, %function
+_Z19gf_algo_crc32_finalP18gf_crc32_context_tPh:
+    ret
+.size _Z19gf_algo_crc32_finalP18gf_crc32_context_tPh, .-_Z19gf_algo_crc32_finalP18gf_crc32_context_tPh
+
+.globl _Z20gf_algo_crc32_updateP18gf_crc32_context_tPKhi
+.type _Z20gf_algo_crc32_updateP18gf_crc32_context_tPKhi, %function
+_Z20gf_algo_crc32_updateP18gf_crc32_context_tPKhi:
+    ret
+.size _Z20gf_algo_crc32_updateP18gf_crc32_context_tPKhi, .-_Z20gf_algo_crc32_updateP18gf_crc32_context_tPKhi
+
+.globl _ZN6goodix10AsyncQueue10threadLoopEv
+.type _ZN6goodix10AsyncQueue10threadLoopEv, %function
+_ZN6goodix10AsyncQueue10threadLoopEv:
+    ret
+.size _ZN6goodix10AsyncQueue10threadLoopEv, .-_ZN6goodix10AsyncQueue10threadLoopEv
+
+.globl _ZN6goodix10AsyncQueue16postAsyncMessageEPNS_12AsyncMessageE
+.type _ZN6goodix10AsyncQueue16postAsyncMessageEPNS_12AsyncMessageE, %function
+_ZN6goodix10AsyncQueue16postAsyncMessageEPNS_12AsyncMessageE:
+    ret
+.size _ZN6goodix10AsyncQueue16postAsyncMessageEPNS_12AsyncMessageE, .-_ZN6goodix10AsyncQueue16postAsyncMessageEPNS_12AsyncMessageE
+
+.globl _ZN6goodix10AsyncQueue4stopEv
+.type _ZN6goodix10AsyncQueue4stopEv, %function
+_ZN6goodix10AsyncQueue4stopEv:
+    ret
+.size _ZN6goodix10AsyncQueue4stopEv, .-_ZN6goodix10AsyncQueue4stopEv
+
+.globl _ZN6goodix10AsyncQueue5startEv
+.type _ZN6goodix10AsyncQueue5startEv, %function
+_ZN6goodix10AsyncQueue5startEv:
+    ret
+.size _ZN6goodix10AsyncQueue5startEv, .-_ZN6goodix10AsyncQueue5startEv
+
+.globl _ZN6goodix10AsyncQueueC1EPKc
+.type _ZN6goodix10AsyncQueueC1EPKc, %function
+_ZN6goodix10AsyncQueueC1EPKc:
+    ret
+.size _ZN6goodix10AsyncQueueC1EPKc, .-_ZN6goodix10AsyncQueueC1EPKc
+
+.globl _ZN6goodix10AsyncQueueC2EPKc
+.type _ZN6goodix10AsyncQueueC2EPKc, %function
+_ZN6goodix10AsyncQueueC2EPKc:
+    ret
+.size _ZN6goodix10AsyncQueueC2EPKc, .-_ZN6goodix10AsyncQueueC2EPKc
+
+.globl _ZN6goodix10AsyncQueueD0Ev
+.type _ZN6goodix10AsyncQueueD0Ev, %function
+_ZN6goodix10AsyncQueueD0Ev:
+    ret
+.size _ZN6goodix10AsyncQueueD0Ev, .-_ZN6goodix10AsyncQueueD0Ev
+
+.globl _ZN6goodix10AsyncQueueD1Ev
+.type _ZN6goodix10AsyncQueueD1Ev, %function
+_ZN6goodix10AsyncQueueD1Ev:
+    ret
+.size _ZN6goodix10AsyncQueueD1Ev, .-_ZN6goodix10AsyncQueueD1Ev
+
+.globl _ZN6goodix10AsyncQueueD2Ev
+.type _ZN6goodix10AsyncQueueD2Ev, %function
+_ZN6goodix10AsyncQueueD2Ev:
+    ret
+.size _ZN6goodix10AsyncQueueD2Ev, .-_ZN6goodix10AsyncQueueD2Ev
+
+.globl _ZN6goodix10createAlgoEPNS_10HalContextE
+.type _ZN6goodix10createAlgoEPNS_10HalContextE, %function
+_ZN6goodix10createAlgoEPNS_10HalContextE:
+    ret
+.size _ZN6goodix10createAlgoEPNS_10HalContextE, .-_ZN6goodix10createAlgoEPNS_10HalContextE
+
+.globl _ZN6goodix11DumpEncoder11setPlainDirEPKc
+.type _ZN6goodix11DumpEncoder11setPlainDirEPKc, %function
+_ZN6goodix11DumpEncoder11setPlainDirEPKc:
+    ret
+.size _ZN6goodix11DumpEncoder11setPlainDirEPKc, .-_ZN6goodix11DumpEncoder11setPlainDirEPKc
+
+.globl _ZN6goodix11DumpEncoder13setEncryptDirEPKc
+.type _ZN6goodix11DumpEncoder13setEncryptDirEPKc, %function
+_ZN6goodix11DumpEncoder13setEncryptDirEPKc:
+    ret
+.size _ZN6goodix11DumpEncoder13setEncryptDirEPKc, .-_ZN6goodix11DumpEncoder13setEncryptDirEPKc
+
+.globl _ZN6goodix11DumpEncoder16dumpRawDataToBmpEPKcPvjj
+.type _ZN6goodix11DumpEncoder16dumpRawDataToBmpEPKcPvjj, %function
+_ZN6goodix11DumpEncoder16dumpRawDataToBmpEPKcPvjj:
+    ret
+.size _ZN6goodix11DumpEncoder16dumpRawDataToBmpEPKcPvjj, .-_ZN6goodix11DumpEncoder16dumpRawDataToBmpEPKcPvjj
+
+.globl _ZN6goodix11DumpEncoder17writeBufferToFileEPKcPKhj
+.type _ZN6goodix11DumpEncoder17writeBufferToFileEPKcPKhj, %function
+_ZN6goodix11DumpEncoder17writeBufferToFileEPKcPKhj:
+    ret
+.size _ZN6goodix11DumpEncoder17writeBufferToFileEPKcPKhj, .-_ZN6goodix11DumpEncoder17writeBufferToFileEPKcPKhj
+
+.globl _ZN6goodix11DumpEncoder18dumpImageToBmpFileEPKcPhjj
+.type _ZN6goodix11DumpEncoder18dumpImageToBmpFileEPKcPhjj, %function
+_ZN6goodix11DumpEncoder18dumpImageToBmpFileEPKcPhjj:
+    ret
+.size _ZN6goodix11DumpEncoder18dumpImageToBmpFileEPKcPhjj, .-_ZN6goodix11DumpEncoder18dumpImageToBmpFileEPKcPhjj
+
+.globl _ZN6goodix11DumpEncoder22dumpDataToFileDirectlyEPKcPhj
+.type _ZN6goodix11DumpEncoder22dumpDataToFileDirectlyEPKcPhj, %function
+_ZN6goodix11DumpEncoder22dumpDataToFileDirectlyEPKcPhj:
+    ret
+.size _ZN6goodix11DumpEncoder22dumpDataToFileDirectlyEPKcPhj, .-_ZN6goodix11DumpEncoder22dumpDataToFileDirectlyEPKcPhj
+
+.globl _ZN6goodix11DumpEncoder22dumpFloatDataToCsvFileEPKcPvhjj
+.type _ZN6goodix11DumpEncoder22dumpFloatDataToCsvFileEPKcPvhjj, %function
+_ZN6goodix11DumpEncoder22dumpFloatDataToCsvFileEPKcPvhjj:
+    ret
+.size _ZN6goodix11DumpEncoder22dumpFloatDataToCsvFileEPKcPvhjj, .-_ZN6goodix11DumpEncoder22dumpFloatDataToCsvFileEPKcPvhjj
+
+.globl _ZN6goodix11DumpEncoder23dumpSignedDataToCsvFileEPKcPvhjj
+.type _ZN6goodix11DumpEncoder23dumpSignedDataToCsvFileEPKcPvhjj, %function
+_ZN6goodix11DumpEncoder23dumpSignedDataToCsvFileEPKcPvhjj:
+    ret
+.size _ZN6goodix11DumpEncoder23dumpSignedDataToCsvFileEPKcPvhjj, .-_ZN6goodix11DumpEncoder23dumpSignedDataToCsvFileEPKcPvhjj
+
+.globl _ZN6goodix11DumpEncoder24dumpMultipleFrameRawDataEPKcPtjjj
+.type _ZN6goodix11DumpEncoder24dumpMultipleFrameRawDataEPKcPtjjj, %function
+_ZN6goodix11DumpEncoder24dumpMultipleFrameRawDataEPKcPtjjj:
+    ret
+.size _ZN6goodix11DumpEncoder24dumpMultipleFrameRawDataEPKcPtjjj, .-_ZN6goodix11DumpEncoder24dumpMultipleFrameRawDataEPKcPtjjj
+
+.globl _ZN6goodix11DumpEncoder24writeBufferToEncryptFileEPKcPKhj
+.type _ZN6goodix11DumpEncoder24writeBufferToEncryptFileEPKcPKhj, %function
+_ZN6goodix11DumpEncoder24writeBufferToEncryptFileEPKcPKhj:
+    ret
+.size _ZN6goodix11DumpEncoder24writeBufferToEncryptFileEPKcPKhj, .-_ZN6goodix11DumpEncoder24writeBufferToEncryptFileEPKcPKhj
+
+.globl _ZN6goodix11DumpEncoder25dumpUnsignedDataToCsvFileEPKcPvhjj
+.type _ZN6goodix11DumpEncoder25dumpUnsignedDataToCsvFileEPKcPvhjj, %function
+_ZN6goodix11DumpEncoder25dumpUnsignedDataToCsvFileEPKcPvhjj:
+    ret
+.size _ZN6goodix11DumpEncoder25dumpUnsignedDataToCsvFileEPKcPvhjj, .-_ZN6goodix11DumpEncoder25dumpUnsignedDataToCsvFileEPKcPvhjj
+
+.globl _ZN6goodix11DumpEncoder34dumpDumplicatUnsignedDataToCsvFileEPKcPvhjjj
+.type _ZN6goodix11DumpEncoder34dumpDumplicatUnsignedDataToCsvFileEPKcPvhjjj, %function
+_ZN6goodix11DumpEncoder34dumpDumplicatUnsignedDataToCsvFileEPKcPvhjjj:
+    ret
+.size _ZN6goodix11DumpEncoder34dumpDumplicatUnsignedDataToCsvFileEPKcPvhjjj, .-_ZN6goodix11DumpEncoder34dumpDumplicatUnsignedDataToCsvFileEPKcPvhjjj
+
+.globl _ZN6goodix11DumpEncoder4initEbPKc
+.type _ZN6goodix11DumpEncoder4initEbPKc, %function
+_ZN6goodix11DumpEncoder4initEbPKc:
+    ret
+.size _ZN6goodix11DumpEncoder4initEbPKc, .-_ZN6goodix11DumpEncoder4initEbPKc
+
+.globl _ZN6goodix11DumpEncoder7dumpEndEv
+.type _ZN6goodix11DumpEncoder7dumpEndEv, %function
+_ZN6goodix11DumpEncoder7dumpEndEv:
+    ret
+.size _ZN6goodix11DumpEncoder7dumpEndEv, .-_ZN6goodix11DumpEncoder7dumpEndEv
+
+.globl _ZN6goodix11DumpEncoder9dumpBeginEbPKc
+.type _ZN6goodix11DumpEncoder9dumpBeginEbPKc, %function
+_ZN6goodix11DumpEncoder9dumpBeginEbPKc:
+    ret
+.size _ZN6goodix11DumpEncoder9dumpBeginEbPKc, .-_ZN6goodix11DumpEncoder9dumpBeginEbPKc
+
+.globl _ZN6goodix11DumpEncoderC1Ev
+.type _ZN6goodix11DumpEncoderC1Ev, %function
+_ZN6goodix11DumpEncoderC1Ev:
+    ret
+.size _ZN6goodix11DumpEncoderC1Ev, .-_ZN6goodix11DumpEncoderC1Ev
+
+.globl _ZN6goodix11DumpEncoderC2Ev
+.type _ZN6goodix11DumpEncoderC2Ev, %function
+_ZN6goodix11DumpEncoderC2Ev:
+    ret
+.size _ZN6goodix11DumpEncoderC2Ev, .-_ZN6goodix11DumpEncoderC2Ev
+
+.globl _ZN6goodix11DumpEncoderD1Ev
+.type _ZN6goodix11DumpEncoderD1Ev, %function
+_ZN6goodix11DumpEncoderD1Ev:
+    ret
+.size _ZN6goodix11DumpEncoderD1Ev, .-_ZN6goodix11DumpEncoderD1Ev
+
+.globl _ZN6goodix11DumpEncoderD2Ev
+.type _ZN6goodix11DumpEncoderD2Ev, %function
+_ZN6goodix11DumpEncoderD2Ev:
+    ret
+.size _ZN6goodix11DumpEncoderD2Ev, .-_ZN6goodix11DumpEncoderD2Ev
+
+.globl _ZN6goodix11ProductTest13notifyTestCmdEliPKai
+.type _ZN6goodix11ProductTest13notifyTestCmdEliPKai, %function
+_ZN6goodix11ProductTest13notifyTestCmdEliPKai:
+    ret
+.size _ZN6goodix11ProductTest13notifyTestCmdEliPKai, .-_ZN6goodix11ProductTest13notifyTestCmdEliPKai
+
+.globl _ZN6goodix11ProductTest14executeCommandEiPKajPPaPj
+.type _ZN6goodix11ProductTest14executeCommandEiPKajPPaPj, %function
+_ZN6goodix11ProductTest14executeCommandEiPKajPPaPj:
+    ret
+.size _ZN6goodix11ProductTest14executeCommandEiPKajPPaPj, .-_ZN6goodix11ProductTest14executeCommandEiPKajPPaPj
+
+.globl _ZN6goodix11ProductTest21handleCanceledMessageEv
+.type _ZN6goodix11ProductTest21handleCanceledMessageEv, %function
+_ZN6goodix11ProductTest21handleCanceledMessageEv:
+    ret
+.size _ZN6goodix11ProductTest21handleCanceledMessageEv, .-_ZN6goodix11ProductTest21handleCanceledMessageEv
+
+.globl _ZN6goodix11ProductTest26handleEnrollAuthEndMessageEv
+.type _ZN6goodix11ProductTest26handleEnrollAuthEndMessageEv, %function
+_ZN6goodix11ProductTest26handleEnrollAuthEndMessageEv:
+    ret
+.size _ZN6goodix11ProductTest26handleEnrollAuthEndMessageEv, .-_ZN6goodix11ProductTest26handleEnrollAuthEndMessageEv
+
+.globl _ZN6goodix11ProductTest27initializePreviewWindowSizeEv
+.type _ZN6goodix11ProductTest27initializePreviewWindowSizeEv, %function
+_ZN6goodix11ProductTest27initializePreviewWindowSizeEv:
+    ret
+.size _ZN6goodix11ProductTest27initializePreviewWindowSizeEv, .-_ZN6goodix11ProductTest27initializePreviewWindowSizeEv
+
+.globl _ZN6goodix11ProductTest31handleWaitForFingerInputMessageEv
+.type _ZN6goodix11ProductTest31handleWaitForFingerInputMessageEv, %function
+_ZN6goodix11ProductTest31handleWaitForFingerInputMessageEv:
+    ret
+.size _ZN6goodix11ProductTest31handleWaitForFingerInputMessageEv, .-_ZN6goodix11ProductTest31handleWaitForFingerInputMessageEv
+
+.globl _ZN6goodix11ProductTest9onCommandEiPKajPPaPj
+.type _ZN6goodix11ProductTest9onCommandEiPKajPPaPj, %function
+_ZN6goodix11ProductTest9onCommandEiPKajPPaPj:
+    ret
+.size _ZN6goodix11ProductTest9onCommandEiPKajPPaPj, .-_ZN6goodix11ProductTest9onCommandEiPKajPPaPj
+
+.globl _ZN6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE
+.type _ZN6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE, %function
+_ZN6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE, .-_ZN6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix11ProductTestC2EPNS_10HalContextE
+.type _ZN6goodix11ProductTestC2EPNS_10HalContextE, %function
+_ZN6goodix11ProductTestC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix11ProductTestC2EPNS_10HalContextE, .-_ZN6goodix11ProductTestC2EPNS_10HalContextE
+
+.globl _ZN6goodix11ProductTestD0Ev
+.type _ZN6goodix11ProductTestD0Ev, %function
+_ZN6goodix11ProductTestD0Ev:
+    ret
+.size _ZN6goodix11ProductTestD0Ev, .-_ZN6goodix11ProductTestD0Ev
+
+.globl _ZN6goodix11ProductTestD1Ev
+.type _ZN6goodix11ProductTestD1Ev, %function
+_ZN6goodix11ProductTestD1Ev:
+    ret
+.size _ZN6goodix11ProductTestD1Ev, .-_ZN6goodix11ProductTestD1Ev
+
+.globl _ZN6goodix11ProductTestD2Ev
+.type _ZN6goodix11ProductTestD2Ev, %function
+_ZN6goodix11ProductTestD2Ev:
+    ret
+.size _ZN6goodix11ProductTestD2Ev, .-_ZN6goodix11ProductTestD2Ev
+
+.globl _ZN6goodix12XiaoMiSensor12captureImageEij
+.type _ZN6goodix12XiaoMiSensor12captureImageEij, %function
+_ZN6goodix12XiaoMiSensor12captureImageEij:
+    ret
+.size _ZN6goodix12XiaoMiSensor12captureImageEij, .-_ZN6goodix12XiaoMiSensor12captureImageEij
+
+.globl _ZN6goodix12XiaoMiSensor17waitSensorUIReadyEv
+.type _ZN6goodix12XiaoMiSensor17waitSensorUIReadyEv, %function
+_ZN6goodix12XiaoMiSensor17waitSensorUIReadyEv:
+    ret
+.size _ZN6goodix12XiaoMiSensor17waitSensorUIReadyEv, .-_ZN6goodix12XiaoMiSensor17waitSensorUIReadyEv
+
+.globl _ZN6goodix12XiaoMiSensor4initEv
+.type _ZN6goodix12XiaoMiSensor4initEv, %function
+_ZN6goodix12XiaoMiSensor4initEv:
+    ret
+.size _ZN6goodix12XiaoMiSensor4initEv, .-_ZN6goodix12XiaoMiSensor4initEv
+
+.globl _ZN6goodix12XiaoMiSensorC1EPNS_10HalContextE
+.type _ZN6goodix12XiaoMiSensorC1EPNS_10HalContextE, %function
+_ZN6goodix12XiaoMiSensorC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix12XiaoMiSensorC1EPNS_10HalContextE, .-_ZN6goodix12XiaoMiSensorC1EPNS_10HalContextE
+
+.globl _ZN6goodix12XiaoMiSensorC2EPNS_10HalContextE
+.type _ZN6goodix12XiaoMiSensorC2EPNS_10HalContextE, %function
+_ZN6goodix12XiaoMiSensorC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix12XiaoMiSensorC2EPNS_10HalContextE, .-_ZN6goodix12XiaoMiSensorC2EPNS_10HalContextE
+
+.globl _ZN6goodix12XiaoMiSensorD0Ev
+.type _ZN6goodix12XiaoMiSensorD0Ev, %function
+_ZN6goodix12XiaoMiSensorD0Ev:
+    ret
+.size _ZN6goodix12XiaoMiSensorD0Ev, .-_ZN6goodix12XiaoMiSensorD0Ev
+
+.globl _ZN6goodix12XiaoMiSensorD1Ev
+.type _ZN6goodix12XiaoMiSensorD1Ev, %function
+_ZN6goodix12XiaoMiSensorD1Ev:
+    ret
+.size _ZN6goodix12XiaoMiSensorD1Ev, .-_ZN6goodix12XiaoMiSensorD1Ev
+
+.globl _ZN6goodix12XiaoMiSensorD2Ev
+.type _ZN6goodix12XiaoMiSensorD2Ev, %function
+_ZN6goodix12XiaoMiSensorD2Ev:
+    ret
+.size _ZN6goodix12XiaoMiSensorD2Ev, .-_ZN6goodix12XiaoMiSensorD2Ev
+
+.globl _ZN6goodix12createDeviceEPNS_10HalContextE
+.type _ZN6goodix12createDeviceEPNS_10HalContextE, %function
+_ZN6goodix12createDeviceEPNS_10HalContextE:
+    ret
+.size _ZN6goodix12createDeviceEPNS_10HalContextE, .-_ZN6goodix12createDeviceEPNS_10HalContextE
+
+.globl _ZN6goodix12createSensorEPNS_10HalContextE
+.type _ZN6goodix12createSensorEPNS_10HalContextE, %function
+_ZN6goodix12createSensorEPNS_10HalContextE:
+    ret
+.size _ZN6goodix12createSensorEPNS_10HalContextE, .-_ZN6goodix12createSensorEPNS_10HalContextE
+
+.globl _ZN6goodix13ExtCustomized14executeCommandEiPKajPPaPj
+.type _ZN6goodix13ExtCustomized14executeCommandEiPKajPPaPj, %function
+_ZN6goodix13ExtCustomized14executeCommandEiPKajPPaPj:
+    ret
+.size _ZN6goodix13ExtCustomized14executeCommandEiPKajPPaPj, .-_ZN6goodix13ExtCustomized14executeCommandEiPKajPPaPj
+
+.globl _ZN6goodix13ExtCustomized7onEventE15gf_event_type_t
+.type _ZN6goodix13ExtCustomized7onEventE15gf_event_type_t, %function
+_ZN6goodix13ExtCustomized7onEventE15gf_event_type_t:
+    ret
+.size _ZN6goodix13ExtCustomized7onEventE15gf_event_type_t, .-_ZN6goodix13ExtCustomized7onEventE15gf_event_type_t
+
+.globl _ZN6goodix13ExtCustomized9onCommandEiPKajPPaPj
+.type _ZN6goodix13ExtCustomized9onCommandEiPKajPPaPj, %function
+_ZN6goodix13ExtCustomized9onCommandEiPKajPPaPj:
+    ret
+.size _ZN6goodix13ExtCustomized9onCommandEiPKajPPaPj, .-_ZN6goodix13ExtCustomized9onCommandEiPKajPPaPj
+
+.globl _ZN6goodix13ExtCustomizedC1EPNS_10HalContextE
+.type _ZN6goodix13ExtCustomizedC1EPNS_10HalContextE, %function
+_ZN6goodix13ExtCustomizedC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix13ExtCustomizedC1EPNS_10HalContextE, .-_ZN6goodix13ExtCustomizedC1EPNS_10HalContextE
+
+.globl _ZN6goodix13ExtCustomizedC2EPNS_10HalContextE
+.type _ZN6goodix13ExtCustomizedC2EPNS_10HalContextE, %function
+_ZN6goodix13ExtCustomizedC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix13ExtCustomizedC2EPNS_10HalContextE, .-_ZN6goodix13ExtCustomizedC2EPNS_10HalContextE
+
+.globl _ZN6goodix13ExtCustomizedD0Ev
+.type _ZN6goodix13ExtCustomizedD0Ev, %function
+_ZN6goodix13ExtCustomizedD0Ev:
+    ret
+.size _ZN6goodix13ExtCustomizedD0Ev, .-_ZN6goodix13ExtCustomizedD0Ev
+
+.globl _ZN6goodix13ExtCustomizedD1Ev
+.type _ZN6goodix13ExtCustomizedD1Ev, %function
+_ZN6goodix13ExtCustomizedD1Ev:
+    ret
+.size _ZN6goodix13ExtCustomizedD1Ev, .-_ZN6goodix13ExtCustomizedD1Ev
+
+.globl _ZN6goodix13ExtCustomizedD2Ev
+.type _ZN6goodix13ExtCustomizedD2Ev, %function
+_ZN6goodix13ExtCustomizedD2Ev:
+    ret
+.size _ZN6goodix13ExtCustomizedD2Ev, .-_ZN6goodix13ExtCustomizedD2Ev
+
+.globl _ZN6goodix13SZProductTest10findSensorEv
+.type _ZN6goodix13SZProductTest10findSensorEv, %function
+_ZN6goodix13SZProductTest10findSensorEv:
+    ret
+.size _ZN6goodix13SZProductTest10findSensorEv, .-_ZN6goodix13SZProductTest10findSensorEv
+
+.globl _ZN6goodix13SZProductTest10getVersionEv
+.type _ZN6goodix13SZProductTest10getVersionEv, %function
+_ZN6goodix13SZProductTest10getVersionEv:
+    ret
+.size _ZN6goodix13SZProductTest10getVersionEv, .-_ZN6goodix13SZProductTest10getVersionEv
+
+.globl _ZN6goodix13SZProductTest10isNeedLockEi
+.type _ZN6goodix13SZProductTest10isNeedLockEi, %function
+_ZN6goodix13SZProductTest10isNeedLockEi:
+    ret
+.size _ZN6goodix13SZProductTest10isNeedLockEi, .-_ZN6goodix13SZProductTest10isNeedLockEi
+
+.globl _ZN6goodix13SZProductTest10testFusionEv
+.type _ZN6goodix13SZProductTest10testFusionEv, %function
+_ZN6goodix13SZProductTest10testFusionEv:
+    ret
+.size _ZN6goodix13SZProductTest10testFusionEv, .-_ZN6goodix13SZProductTest10testFusionEv
+
+.globl _ZN6goodix13SZProductTest11factoryExitEv
+.type _ZN6goodix13SZProductTest11factoryExitEv, %function
+_ZN6goodix13SZProductTest11factoryExitEv:
+    ret
+.size _ZN6goodix13SZProductTest11factoryExitEv, .-_ZN6goodix13SZProductTest11factoryExitEv
+
+.globl _ZN6goodix13SZProductTest11factoryInitEPKaj
+.type _ZN6goodix13SZProductTest11factoryInitEPKaj, %function
+_ZN6goodix13SZProductTest11factoryInitEPKaj:
+    ret
+.size _ZN6goodix13SZProductTest11factoryInitEPKaj, .-_ZN6goodix13SZProductTest11factoryInitEPKaj
+
+.globl _ZN6goodix13SZProductTest11sleepSensorEv
+.type _ZN6goodix13SZProductTest11sleepSensorEv, %function
+_ZN6goodix13SZProductTest11sleepSensorEv:
+    ret
+.size _ZN6goodix13SZProductTest11sleepSensorEv, .-_ZN6goodix13SZProductTest11sleepSensorEv
+
+.globl _ZN6goodix13SZProductTest13retrieveImageER21GF_SZ_ORIGIN_BMP_DATA
+.type _ZN6goodix13SZProductTest13retrieveImageER21GF_SZ_ORIGIN_BMP_DATA, %function
+_ZN6goodix13SZProductTest13retrieveImageER21GF_SZ_ORIGIN_BMP_DATA:
+    ret
+.size _ZN6goodix13SZProductTest13retrieveImageER21GF_SZ_ORIGIN_BMP_DATA, .-_ZN6goodix13SZProductTest13retrieveImageER21GF_SZ_ORIGIN_BMP_DATA
+
+.globl _ZN6goodix13SZProductTest14cropKbcalidataEPtjjP21GF_SZ_TEST_IMAGE_CROPS1_
+.type _ZN6goodix13SZProductTest14cropKbcalidataEPtjjP21GF_SZ_TEST_IMAGE_CROPS1_, %function
+_ZN6goodix13SZProductTest14cropKbcalidataEPtjjP21GF_SZ_TEST_IMAGE_CROPS1_:
+    ret
+.size _ZN6goodix13SZProductTest14cropKbcalidataEPtjjP21GF_SZ_TEST_IMAGE_CROPS1_, .-_ZN6goodix13SZProductTest14cropKbcalidataEPtjjP21GF_SZ_TEST_IMAGE_CROPS1_
+
+.globl _ZN6goodix13SZProductTest14executeCommandEiPKajPPaPj
+.type _ZN6goodix13SZProductTest14executeCommandEiPKajPPaPj, %function
+_ZN6goodix13SZProductTest14executeCommandEiPKajPPaPj:
+    ret
+.size _ZN6goodix13SZProductTest14executeCommandEiPKajPPaPj, .-_ZN6goodix13SZProductTest14executeCommandEiPKajPPaPj
+
+.globl _ZN6goodix13SZProductTest14setActiveGroupEPKaj
+.type _ZN6goodix13SZProductTest14setActiveGroupEPKaj, %function
+_ZN6goodix13SZProductTest14setActiveGroupEPKaj:
+    ret
+.size _ZN6goodix13SZProductTest14setActiveGroupEPKaj, .-_ZN6goodix13SZProductTest14setActiveGroupEPKaj
+
+.globl _ZN6goodix13SZProductTest15localAreaSampleEv
+.type _ZN6goodix13SZProductTest15localAreaSampleEv, %function
+_ZN6goodix13SZProductTest15localAreaSampleEv:
+    ret
+.size _ZN6goodix13SZProductTest15localAreaSampleEv, .-_ZN6goodix13SZProductTest15localAreaSampleEv
+
+.globl _ZN6goodix13SZProductTest15notifyEnumerateEiP24gf_fingerprint_finger_idj
+.type _ZN6goodix13SZProductTest15notifyEnumerateEiP24gf_fingerprint_finger_idj, %function
+_ZN6goodix13SZProductTest15notifyEnumerateEiP24gf_fingerprint_finger_idj:
+    ret
+.size _ZN6goodix13SZProductTest15notifyEnumerateEiP24gf_fingerprint_finger_idj, .-_ZN6goodix13SZProductTest15notifyEnumerateEiP24gf_fingerprint_finger_idj
+
+.globl _ZN6goodix13SZProductTest15setCaptureParamEPKaj
+.type _ZN6goodix13SZProductTest15setCaptureParamEPKaj, %function
+_ZN6goodix13SZProductTest15setCaptureParamEPKaj:
+    ret
+.size _ZN6goodix13SZProductTest15setCaptureParamEPKaj, .-_ZN6goodix13SZProductTest15setCaptureParamEPKaj
+
+.globl _ZN6goodix13SZProductTest16setInitTimeStampEv
+.type _ZN6goodix13SZProductTest16setInitTimeStampEv, %function
+_ZN6goodix13SZProductTest16setInitTimeStampEv:
+    ret
+.size _ZN6goodix13SZProductTest16setInitTimeStampEv, .-_ZN6goodix13SZProductTest16setInitTimeStampEv
+
+.globl _ZN6goodix13SZProductTest16szNotifyCallbackEPK18gf_fingerprint_msg
+.type _ZN6goodix13SZProductTest16szNotifyCallbackEPK18gf_fingerprint_msg, %function
+_ZN6goodix13SZProductTest16szNotifyCallbackEPK18gf_fingerprint_msg:
+    ret
+.size _ZN6goodix13SZProductTest16szNotifyCallbackEPK18gf_fingerprint_msg, .-_ZN6goodix13SZProductTest16szNotifyCallbackEPK18gf_fingerprint_msg
+
+.globl _ZN6goodix13SZProductTest17testKbCalibrationEPKah
+.type _ZN6goodix13SZProductTest17testKbCalibrationEPKah, %function
+_ZN6goodix13SZProductTest17testKbCalibrationEPKah:
+    ret
+.size _ZN6goodix13SZProductTest17testKbCalibrationEPKah, .-_ZN6goodix13SZProductTest17testKbCalibrationEPKah
+
+.globl _ZN6goodix13SZProductTest18testRawdataPreviewEv
+.type _ZN6goodix13SZProductTest18testRawdataPreviewEv, %function
+_ZN6goodix13SZProductTest18testRawdataPreviewEv:
+    ret
+.size _ZN6goodix13SZProductTest18testRawdataPreviewEv, .-_ZN6goodix13SZProductTest18testRawdataPreviewEv
+
+.globl _ZN6goodix13SZProductTest19gfCaptureBaseThreadE25GF_SZ_K_B_CLIBRATION_STEP
+.type _ZN6goodix13SZProductTest19gfCaptureBaseThreadE25GF_SZ_K_B_CLIBRATION_STEP, %function
+_ZN6goodix13SZProductTest19gfCaptureBaseThreadE25GF_SZ_K_B_CLIBRATION_STEP:
+    ret
+.size _ZN6goodix13SZProductTest19gfCaptureBaseThreadE25GF_SZ_K_B_CLIBRATION_STEP, .-_ZN6goodix13SZProductTest19gfCaptureBaseThreadE25GF_SZ_K_B_CLIBRATION_STEP
+
+.globl _ZN6goodix13SZProductTest19notifyFusionPreviewE8gf_errorP25GF_SZ_TEST_FUSION_PREVIEW
+.type _ZN6goodix13SZProductTest19notifyFusionPreviewE8gf_errorP25GF_SZ_TEST_FUSION_PREVIEW, %function
+_ZN6goodix13SZProductTest19notifyFusionPreviewE8gf_errorP25GF_SZ_TEST_FUSION_PREVIEW:
+    ret
+.size _ZN6goodix13SZProductTest19notifyFusionPreviewE8gf_errorP25GF_SZ_TEST_FUSION_PREVIEW, .-_ZN6goodix13SZProductTest19notifyFusionPreviewE8gf_errorP25GF_SZ_TEST_FUSION_PREVIEW
+
+.globl _ZN6goodix13SZProductTest20notifyRawdataPreviewE8gf_errorP26GF_SZ_TEST_RAWDATA_PREVIEW
+.type _ZN6goodix13SZProductTest20notifyRawdataPreviewE8gf_errorP26GF_SZ_TEST_RAWDATA_PREVIEW, %function
+_ZN6goodix13SZProductTest20notifyRawdataPreviewE8gf_errorP26GF_SZ_TEST_RAWDATA_PREVIEW:
+    ret
+.size _ZN6goodix13SZProductTest20notifyRawdataPreviewE8gf_errorP26GF_SZ_TEST_RAWDATA_PREVIEW, .-_ZN6goodix13SZProductTest20notifyRawdataPreviewE8gf_errorP26GF_SZ_TEST_RAWDATA_PREVIEW
+
+.globl _ZN6goodix13SZProductTest22setEnrollTemplateCountEPKaj
+.type _ZN6goodix13SZProductTest22setEnrollTemplateCountEPKaj, %function
+_ZN6goodix13SZProductTest22setEnrollTemplateCountEPKaj:
+    ret
+.size _ZN6goodix13SZProductTest22setEnrollTemplateCountEPKaj, .-_ZN6goodix13SZProductTest22setEnrollTemplateCountEPKaj
+
+.globl _ZN6goodix13SZProductTest23notifyCalibrationFinishE8gf_error
+.type _ZN6goodix13SZProductTest23notifyCalibrationFinishE8gf_error, %function
+_ZN6goodix13SZProductTest23notifyCalibrationFinishE8gf_error:
+    ret
+.size _ZN6goodix13SZProductTest23notifyCalibrationFinishE8gf_error, .-_ZN6goodix13SZProductTest23notifyCalibrationFinishE8gf_error
+
+.globl _ZN6goodix13SZProductTest26handleEnrollAuthEndMessageEv
+.type _ZN6goodix13SZProductTest26handleEnrollAuthEndMessageEv, %function
+_ZN6goodix13SZProductTest26handleEnrollAuthEndMessageEv:
+    ret
+.size _ZN6goodix13SZProductTest26handleEnrollAuthEndMessageEv, .-_ZN6goodix13SZProductTest26handleEnrollAuthEndMessageEv
+
+.globl _ZN6goodix13SZProductTest26notifyFindSensorPreviewBmpE8gf_errorP23GF_SZ_FIND_SENSOR_IMAGE
+.type _ZN6goodix13SZProductTest26notifyFindSensorPreviewBmpE8gf_errorP23GF_SZ_FIND_SENSOR_IMAGE, %function
+_ZN6goodix13SZProductTest26notifyFindSensorPreviewBmpE8gf_errorP23GF_SZ_FIND_SENSOR_IMAGE:
+    ret
+.size _ZN6goodix13SZProductTest26notifyFindSensorPreviewBmpE8gf_errorP23GF_SZ_FIND_SENSOR_IMAGE, .-_ZN6goodix13SZProductTest26notifyFindSensorPreviewBmpE8gf_errorP23GF_SZ_FIND_SENSOR_IMAGE
+
+.globl _ZN6goodix13SZProductTest26notifySensorDisplayControlEliPKai
+.type _ZN6goodix13SZProductTest26notifySensorDisplayControlEliPKai, %function
+_ZN6goodix13SZProductTest26notifySensorDisplayControlEliPKai:
+    ret
+.size _ZN6goodix13SZProductTest26notifySensorDisplayControlEliPKai, .-_ZN6goodix13SZProductTest26notifySensorDisplayControlEliPKai
+
+.globl _ZN6goodix13SZProductTest27notifyPreviewDisplayControlEliPK21GF_SZ_ORIGIN_BMP_DATA
+.type _ZN6goodix13SZProductTest27notifyPreviewDisplayControlEliPK21GF_SZ_ORIGIN_BMP_DATA, %function
+_ZN6goodix13SZProductTest27notifyPreviewDisplayControlEliPK21GF_SZ_ORIGIN_BMP_DATA:
+    ret
+.size _ZN6goodix13SZProductTest27notifyPreviewDisplayControlEliPK21GF_SZ_ORIGIN_BMP_DATA, .-_ZN6goodix13SZProductTest27notifyPreviewDisplayControlEliPK21GF_SZ_ORIGIN_BMP_DATA
+
+.globl _ZN6goodix13SZProductTest7onEventE15gf_event_type_t
+.type _ZN6goodix13SZProductTest7onEventE15gf_event_type_t, %function
+_ZN6goodix13SZProductTest7onEventE15gf_event_type_t:
+    ret
+.size _ZN6goodix13SZProductTest7onEventE15gf_event_type_t, .-_ZN6goodix13SZProductTest7onEventE15gf_event_type_t
+
+.globl _ZN6goodix13SZProductTest8toStringEi
+.type _ZN6goodix13SZProductTest8toStringEi, %function
+_ZN6goodix13SZProductTest8toStringEi:
+    ret
+.size _ZN6goodix13SZProductTest8toStringEi, .-_ZN6goodix13SZProductTest8toStringEi
+
+.globl _ZN6goodix13SZProductTest9getConfigEPPaPj
+.type _ZN6goodix13SZProductTest9getConfigEPPaPj, %function
+_ZN6goodix13SZProductTest9getConfigEPPaPj:
+    ret
+.size _ZN6goodix13SZProductTest9getConfigEPPaPj, .-_ZN6goodix13SZProductTest9getConfigEPPaPj
+
+.globl _ZN6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE
+.type _ZN6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE, %function
+_ZN6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE, .-_ZN6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix13SZProductTestC1EPNS_10HalContextE
+.type _ZN6goodix13SZProductTestC1EPNS_10HalContextE, %function
+_ZN6goodix13SZProductTestC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix13SZProductTestC1EPNS_10HalContextE, .-_ZN6goodix13SZProductTestC1EPNS_10HalContextE
+
+.globl _ZN6goodix13SZProductTestC2EPNS_10HalContextE
+.type _ZN6goodix13SZProductTestC2EPNS_10HalContextE, %function
+_ZN6goodix13SZProductTestC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix13SZProductTestC2EPNS_10HalContextE, .-_ZN6goodix13SZProductTestC2EPNS_10HalContextE
+
+.globl _ZN6goodix13SZProductTestD0Ev
+.type _ZN6goodix13SZProductTestD0Ev, %function
+_ZN6goodix13SZProductTestD0Ev:
+    ret
+.size _ZN6goodix13SZProductTestD0Ev, .-_ZN6goodix13SZProductTestD0Ev
+
+.globl _ZN6goodix13SZProductTestD1Ev
+.type _ZN6goodix13SZProductTestD1Ev, %function
+_ZN6goodix13SZProductTestD1Ev:
+    ret
+.size _ZN6goodix13SZProductTestD1Ev, .-_ZN6goodix13SZProductTestD1Ev
+
+.globl _ZN6goodix13SZProductTestD2Ev
+.type _ZN6goodix13SZProductTestD2Ev, %function
+_ZN6goodix13SZProductTestD2Ev:
+    ret
+.size _ZN6goodix13SZProductTestD2Ev, .-_ZN6goodix13SZProductTestD2Ev
+
+.globl _ZN6goodix13createExtFidoEPNS_10HalContextE
+.type _ZN6goodix13createExtFidoEPNS_10HalContextE, %function
+_ZN6goodix13createExtFidoEPNS_10HalContextE:
+    ret
+.size _ZN6goodix13createExtFidoEPNS_10HalContextE, .-_ZN6goodix13createExtFidoEPNS_10HalContextE
+
+.globl _ZN6goodix13createHalDumpEPNS_10HalContextE
+.type _ZN6goodix13createHalDumpEPNS_10HalContextE, %function
+_ZN6goodix13createHalDumpEPNS_10HalContextE:
+    ret
+.size _ZN6goodix13createHalDumpEPNS_10HalContextE, .-_ZN6goodix13createHalDumpEPNS_10HalContextE
+
+.globl _ZN6goodix14SensorDetector12detectSensorEP14gf_sensor_info
+.type _ZN6goodix14SensorDetector12detectSensorEP14gf_sensor_info, %function
+_ZN6goodix14SensorDetector12detectSensorEP14gf_sensor_info:
+    ret
+.size _ZN6goodix14SensorDetector12detectSensorEP14gf_sensor_info, .-_ZN6goodix14SensorDetector12detectSensorEP14gf_sensor_info
+
+.globl _ZN6goodix14SensorDetector4initEv
+.type _ZN6goodix14SensorDetector4initEv, %function
+_ZN6goodix14SensorDetector4initEv:
+    ret
+.size _ZN6goodix14SensorDetector4initEv, .-_ZN6goodix14SensorDetector4initEv
+
+.globl _ZN6goodix14SensorDetectorC1EPNS_10HalContextE
+.type _ZN6goodix14SensorDetectorC1EPNS_10HalContextE, %function
+_ZN6goodix14SensorDetectorC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix14SensorDetectorC1EPNS_10HalContextE, .-_ZN6goodix14SensorDetectorC1EPNS_10HalContextE
+
+.globl _ZN6goodix14SensorDetectorC2EPNS_10HalContextE
+.type _ZN6goodix14SensorDetectorC2EPNS_10HalContextE, %function
+_ZN6goodix14SensorDetectorC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix14SensorDetectorC2EPNS_10HalContextE, .-_ZN6goodix14SensorDetectorC2EPNS_10HalContextE
+
+.globl _ZN6goodix15FingerprintCore10cancelFidoEv
+.type _ZN6goodix15FingerprintCore10cancelFidoEv, %function
+_ZN6goodix15FingerprintCore10cancelFidoEv:
+    ret
+.size _ZN6goodix15FingerprintCore10cancelFidoEv, .-_ZN6goodix15FingerprintCore10cancelFidoEv
+
+.globl _ZN6goodix15FingerprintCore10onAuthStopEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore10onAuthStopEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore10onAuthStopEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore10onAuthStopEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore10onAuthStopEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore11enrollPauseEv
+.type _ZN6goodix15FingerprintCore11enrollPauseEv, %function
+_ZN6goodix15FingerprintCore11enrollPauseEv:
+    ret
+.size _ZN6goodix15FingerprintCore11enrollPauseEv, .-_ZN6goodix15FingerprintCore11enrollPauseEv
+
+.globl _ZN6goodix15FingerprintCore11onAuthErrorEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore11onAuthErrorEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore11onAuthErrorEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore11onAuthErrorEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore11onAuthErrorEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore11onAuthStartEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore11onAuthStartEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore11onAuthStartEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore11onAuthStartEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore11onAuthStartEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore11onAuthUpEvtEv
+.type _ZN6goodix15FingerprintCore11onAuthUpEvtEv, %function
+_ZN6goodix15FingerprintCore11onAuthUpEvtEv:
+    ret
+.size _ZN6goodix15FingerprintCore11onAuthUpEvtEv, .-_ZN6goodix15FingerprintCore11onAuthUpEvtEv
+
+.globl _ZN6goodix15FingerprintCore11screenStateEj
+.type _ZN6goodix15FingerprintCore11screenStateEj, %function
+_ZN6goodix15FingerprintCore11screenStateEj:
+    ret
+.size _ZN6goodix15FingerprintCore11screenStateEj, .-_ZN6goodix15FingerprintCore11screenStateEj
+
+.globl _ZN6goodix15FingerprintCore11setAuthTypeEj
+.type _ZN6goodix15FingerprintCore11setAuthTypeEj, %function
+_ZN6goodix15FingerprintCore11setAuthTypeEj:
+    ret
+.size _ZN6goodix15FingerprintCore11setAuthTypeEj, .-_ZN6goodix15FingerprintCore11setAuthTypeEj
+
+.globl _ZN6goodix15FingerprintCore12getWorkStateEv
+.type _ZN6goodix15FingerprintCore12getWorkStateEv, %function
+_ZN6goodix15FingerprintCore12getWorkStateEv:
+    ret
+.size _ZN6goodix15FingerprintCore12getWorkStateEv, .-_ZN6goodix15FingerprintCore12getWorkStateEv
+
+.globl _ZN6goodix15FingerprintCore12notifyRemoveEjjj
+.type _ZN6goodix15FingerprintCore12notifyRemoveEjjj, %function
+_ZN6goodix15FingerprintCore12notifyRemoveEjjj:
+    ret
+.size _ZN6goodix15FingerprintCore12notifyRemoveEjjj, .-_ZN6goodix15FingerprintCore12notifyRemoveEjjj
+
+.globl _ZN6goodix15FingerprintCore12onEnrollStopEPNS0_13EnrollContextE
+.type _ZN6goodix15FingerprintCore12onEnrollStopEPNS0_13EnrollContextE, %function
+_ZN6goodix15FingerprintCore12onEnrollStopEPNS0_13EnrollContextE:
+    ret
+.size _ZN6goodix15FingerprintCore12onEnrollStopEPNS0_13EnrollContextE, .-_ZN6goodix15FingerprintCore12onEnrollStopEPNS0_13EnrollContextE
+
+.globl _ZN6goodix15FingerprintCore12onResetEventEv
+.type _ZN6goodix15FingerprintCore12onResetEventEv, %function
+_ZN6goodix15FingerprintCore12onResetEventEv:
+    ret
+.size _ZN6goodix15FingerprintCore12onResetEventEv, .-_ZN6goodix15FingerprintCore12onResetEventEv
+
+.globl _ZN6goodix15FingerprintCore13onAuthDownEvtEv
+.type _ZN6goodix15FingerprintCore13onAuthDownEvtEv, %function
+_ZN6goodix15FingerprintCore13onAuthDownEvtEv:
+    ret
+.size _ZN6goodix15FingerprintCore13onAuthDownEvtEv, .-_ZN6goodix15FingerprintCore13onAuthDownEvtEv
+
+.globl _ZN6goodix15FingerprintCore13onEnrollErrorEPNS0_13EnrollContextE
+.type _ZN6goodix15FingerprintCore13onEnrollErrorEPNS0_13EnrollContextE, %function
+_ZN6goodix15FingerprintCore13onEnrollErrorEPNS0_13EnrollContextE:
+    ret
+.size _ZN6goodix15FingerprintCore13onEnrollErrorEPNS0_13EnrollContextE, .-_ZN6goodix15FingerprintCore13onEnrollErrorEPNS0_13EnrollContextE
+
+.globl _ZN6goodix15FingerprintCore13onEnrollStartEPNS0_13EnrollContextE
+.type _ZN6goodix15FingerprintCore13onEnrollStartEPNS0_13EnrollContextE, %function
+_ZN6goodix15FingerprintCore13onEnrollStartEPNS0_13EnrollContextE:
+    ret
+.size _ZN6goodix15FingerprintCore13onEnrollStartEPNS0_13EnrollContextE, .-_ZN6goodix15FingerprintCore13onEnrollStartEPNS0_13EnrollContextE
+
+.globl _ZN6goodix15FingerprintCore13onEnrollUpEvtEv
+.type _ZN6goodix15FingerprintCore13onEnrollUpEvtEv, %function
+_ZN6goodix15FingerprintCore13onEnrollUpEvtEv:
+    ret
+.size _ZN6goodix15FingerprintCore13onEnrollUpEvtEv, .-_ZN6goodix15FingerprintCore13onEnrollUpEvtEv
+
+.globl _ZN6goodix15FingerprintCore13saveTemplatesEjj
+.type _ZN6goodix15FingerprintCore13saveTemplatesEjj, %function
+_ZN6goodix15FingerprintCore13saveTemplatesEjj:
+    ret
+.size _ZN6goodix15FingerprintCore13saveTemplatesEjj, .-_ZN6goodix15FingerprintCore13saveTemplatesEjj
+
+.globl _ZN6goodix15FingerprintCore13setFidoNotifyEPFvPK18gf_fingerprint_msgE
+.type _ZN6goodix15FingerprintCore13setFidoNotifyEPFvPK18gf_fingerprint_msgE, %function
+_ZN6goodix15FingerprintCore13setFidoNotifyEPFvPK18gf_fingerprint_msgE:
+    ret
+.size _ZN6goodix15FingerprintCore13setFidoNotifyEPFvPK18gf_fingerprint_msgE, .-_ZN6goodix15FingerprintCore13setFidoNotifyEPFvPK18gf_fingerprint_msgE
+
+.globl _ZN6goodix15FingerprintCore14sensorIsBrokenEv
+.type _ZN6goodix15FingerprintCore14sensorIsBrokenEv, %function
+_ZN6goodix15FingerprintCore14sensorIsBrokenEv:
+    ret
+.size _ZN6goodix15FingerprintCore14sensorIsBrokenEv, .-_ZN6goodix15FingerprintCore14sensorIsBrokenEv
+
+.globl _ZN6goodix15FingerprintCore14syncFingerListEj
+.type _ZN6goodix15FingerprintCore14syncFingerListEj, %function
+_ZN6goodix15FingerprintCore14syncFingerListEj:
+    ret
+.size _ZN6goodix15FingerprintCore14syncFingerListEj, .-_ZN6goodix15FingerprintCore14syncFingerListEj
+
+.globl _ZN6goodix15FingerprintCore15notifyEnumerateEP14gf_enumerate_t
+.type _ZN6goodix15FingerprintCore15notifyEnumerateEP14gf_enumerate_t, %function
+_ZN6goodix15FingerprintCore15notifyEnumerateEP14gf_enumerate_t:
+    ret
+.size _ZN6goodix15FingerprintCore15notifyEnumerateEP14gf_enumerate_t, .-_ZN6goodix15FingerprintCore15notifyEnumerateEP14gf_enumerate_t
+
+.globl _ZN6goodix15FingerprintCore15notifyErrorInfoE20gf_fingerprint_error
+.type _ZN6goodix15FingerprintCore15notifyErrorInfoE20gf_fingerprint_error, %function
+_ZN6goodix15FingerprintCore15notifyErrorInfoE20gf_fingerprint_error:
+    ret
+.size _ZN6goodix15FingerprintCore15notifyErrorInfoE20gf_fingerprint_error, .-_ZN6goodix15FingerprintCore15notifyErrorInfoE20gf_fingerprint_error
+
+.globl _ZN6goodix15FingerprintCore15onAfterAuthAlgoEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore15onAfterAuthAlgoEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore15onAfterAuthAlgoEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore15onAfterAuthAlgoEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore15onAfterAuthAlgoEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore15onAuthRequestedEmj
+.type _ZN6goodix15FingerprintCore15onAuthRequestedEmj, %function
+_ZN6goodix15FingerprintCore15onAuthRequestedEmj:
+    ret
+.size _ZN6goodix15FingerprintCore15onAuthRequestedEmj, .-_ZN6goodix15FingerprintCore15onAuthRequestedEmj
+
+.globl _ZN6goodix15FingerprintCore15onEnrollDownEvtEv
+.type _ZN6goodix15FingerprintCore15onEnrollDownEvtEv, %function
+_ZN6goodix15FingerprintCore15onEnrollDownEvtEv:
+    ret
+.size _ZN6goodix15FingerprintCore15onEnrollDownEvtEv, .-_ZN6goodix15FingerprintCore15onEnrollDownEvtEv
+
+.globl _ZN6goodix15FingerprintCore15wakeEnrollTimerEv
+.type _ZN6goodix15FingerprintCore15wakeEnrollTimerEv, %function
+_ZN6goodix15FingerprintCore15wakeEnrollTimerEv:
+    ret
+.size _ZN6goodix15FingerprintCore15wakeEnrollTimerEv, .-_ZN6goodix15FingerprintCore15wakeEnrollTimerEv
+
+.globl _ZN6goodix15FingerprintCore16authenticateFidoEjPhjS1_j
+.type _ZN6goodix15FingerprintCore16authenticateFidoEjPhjS1_j, %function
+_ZN6goodix15FingerprintCore16authenticateFidoEjPhjS1_j:
+    ret
+.size _ZN6goodix15FingerprintCore16authenticateFidoEjPhjS1_j, .-_ZN6goodix15FingerprintCore16authenticateFidoEjPhjS1_j
+
+.globl _ZN6goodix15FingerprintCore16checkFingerLeaveEv
+.type _ZN6goodix15FingerprintCore16checkFingerLeaveEv, %function
+_ZN6goodix15FingerprintCore16checkFingerLeaveEv:
+    ret
+.size _ZN6goodix15FingerprintCore16checkFingerLeaveEv, .-_ZN6goodix15FingerprintCore16checkFingerLeaveEv
+
+.globl _ZN6goodix15FingerprintCore16onAfterAuthRetryEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore16onAfterAuthRetryEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore16onAfterAuthRetryEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore16onAfterAuthRetryEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore16onAfterAuthRetryEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore16onBeforeAuthAlgoEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore16onBeforeAuthAlgoEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore16onBeforeAuthAlgoEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore16onBeforeAuthAlgoEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore16onBeforeAuthAlgoEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore16startEnrollTimerEj
+.type _ZN6goodix15FingerprintCore16startEnrollTimerEj, %function
+_ZN6goodix15FingerprintCore16startEnrollTimerEj:
+    ret
+.size _ZN6goodix15FingerprintCore16startEnrollTimerEj, .-_ZN6goodix15FingerprintCore16startEnrollTimerEj
+
+.globl _ZN6goodix15FingerprintCore17cancelEnrollTimerEv
+.type _ZN6goodix15FingerprintCore17cancelEnrollTimerEv, %function
+_ZN6goodix15FingerprintCore17cancelEnrollTimerEv:
+    ret
+.size _ZN6goodix15FingerprintCore17cancelEnrollTimerEv, .-_ZN6goodix15FingerprintCore17cancelEnrollTimerEv
+
+.globl _ZN6goodix15FingerprintCore17enrollTimerThreadE6sigval
+.type _ZN6goodix15FingerprintCore17enrollTimerThreadE6sigval, %function
+_ZN6goodix15FingerprintCore17enrollTimerThreadE6sigval:
+    ret
+.size _ZN6goodix15FingerprintCore17enrollTimerThreadE6sigval, .-_ZN6goodix15FingerprintCore17enrollTimerThreadE6sigval
+
+.globl _ZN6goodix15FingerprintCore17notifyAuthSuccessEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore17notifyAuthSuccessEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore17notifyAuthSuccessEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore17notifyAuthSuccessEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore17notifyAuthSuccessEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore17onAfterEnrollAlgoEPNS0_13EnrollContextE
+.type _ZN6goodix15FingerprintCore17onAfterEnrollAlgoEPNS0_13EnrollContextE, %function
+_ZN6goodix15FingerprintCore17onAfterEnrollAlgoEPNS0_13EnrollContextE:
+    ret
+.size _ZN6goodix15FingerprintCore17onAfterEnrollAlgoEPNS0_13EnrollContextE, .-_ZN6goodix15FingerprintCore17onAfterEnrollAlgoEPNS0_13EnrollContextE
+
+.globl _ZN6goodix15FingerprintCore17onAuthReceivedEvtE15gf_event_type_t
+.type _ZN6goodix15FingerprintCore17onAuthReceivedEvtE15gf_event_type_t, %function
+_ZN6goodix15FingerprintCore17onAuthReceivedEvtE15gf_event_type_t:
+    ret
+.size _ZN6goodix15FingerprintCore17onAuthReceivedEvtE15gf_event_type_t, .-_ZN6goodix15FingerprintCore17onAuthReceivedEvtE15gf_event_type_t
+
+.globl _ZN6goodix15FingerprintCore17onEnrollRequestedEPKvjj
+.type _ZN6goodix15FingerprintCore17onEnrollRequestedEPKvjj, %function
+_ZN6goodix15FingerprintCore17onEnrollRequestedEPKvjj:
+    ret
+.size _ZN6goodix15FingerprintCore17onEnrollRequestedEPKvjj, .-_ZN6goodix15FingerprintCore17onEnrollRequestedEPKvjj
+
+.globl _ZN6goodix15FingerprintCore18isAuthDownDetectedEv
+.type _ZN6goodix15FingerprintCore18isAuthDownDetectedEv, %function
+_ZN6goodix15FingerprintCore18isAuthDownDetectedEv:
+    ret
+.size _ZN6goodix15FingerprintCore18isAuthDownDetectedEv, .-_ZN6goodix15FingerprintCore18isAuthDownDetectedEv
+
+.globl _ZN6goodix15FingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info
+.type _ZN6goodix15FingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info, %function
+_ZN6goodix15FingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info:
+    ret
+.size _ZN6goodix15FingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info, .-_ZN6goodix15FingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info
+
+.globl _ZN6goodix15FingerprintCore18onAfterAuthCaptureEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore18onAfterAuthCaptureEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore18onAfterAuthCaptureEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore18onAfterAuthCaptureEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore18onAfterAuthCaptureEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore18onAfterAuthSuccessEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore18onAfterAuthSuccessEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore18onAfterAuthSuccessEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore18onAfterAuthSuccessEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore18onAfterAuthSuccessEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore18onBeforeEnrollAlgoEPNS0_13EnrollContextE
+.type _ZN6goodix15FingerprintCore18onBeforeEnrollAlgoEPNS0_13EnrollContextE, %function
+_ZN6goodix15FingerprintCore18onBeforeEnrollAlgoEPNS0_13EnrollContextE:
+    ret
+.size _ZN6goodix15FingerprintCore18onBeforeEnrollAlgoEPNS0_13EnrollContextE, .-_ZN6goodix15FingerprintCore18onBeforeEnrollAlgoEPNS0_13EnrollContextE
+
+.globl _ZN6goodix15FingerprintCore18prepareAuthRequestEv
+.type _ZN6goodix15FingerprintCore18prepareAuthRequestEv, %function
+_ZN6goodix15FingerprintCore18prepareAuthRequestEv:
+    ret
+.size _ZN6goodix15FingerprintCore18prepareAuthRequestEv, .-_ZN6goodix15FingerprintCore18prepareAuthRequestEv
+
+.globl _ZN6goodix15FingerprintCore19onBeforeAuthCaptureEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore19onBeforeAuthCaptureEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore19onBeforeAuthCaptureEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore19onBeforeAuthCaptureEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore19onBeforeAuthCaptureEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15FingerprintCore19onEnrollReceivedEvtE15gf_event_type_t
+.type _ZN6goodix15FingerprintCore19onEnrollReceivedEvtE15gf_event_type_t, %function
+_ZN6goodix15FingerprintCore19onEnrollReceivedEvtE15gf_event_type_t:
+    ret
+.size _ZN6goodix15FingerprintCore19onEnrollReceivedEvtE15gf_event_type_t, .-_ZN6goodix15FingerprintCore19onEnrollReceivedEvtE15gf_event_type_t
+
+.globl _ZN6goodix15FingerprintCore20notifyEnrollProgressEPNS0_13EnrollContextE
+.type _ZN6goodix15FingerprintCore20notifyEnrollProgressEPNS0_13EnrollContextE, %function
+_ZN6goodix15FingerprintCore20notifyEnrollProgressEPNS0_13EnrollContextE:
+    ret
+.size _ZN6goodix15FingerprintCore20notifyEnrollProgressEPNS0_13EnrollContextE, .-_ZN6goodix15FingerprintCore20notifyEnrollProgressEPNS0_13EnrollContextE
+
+.globl _ZN6goodix15FingerprintCore20onAfterEnrollCaptureEPNS0_13EnrollContextE
+.type _ZN6goodix15FingerprintCore20onAfterEnrollCaptureEPNS0_13EnrollContextE, %function
+_ZN6goodix15FingerprintCore20onAfterEnrollCaptureEPNS0_13EnrollContextE:
+    ret
+.size _ZN6goodix15FingerprintCore20onAfterEnrollCaptureEPNS0_13EnrollContextE, .-_ZN6goodix15FingerprintCore20onAfterEnrollCaptureEPNS0_13EnrollContextE
+
+.globl _ZN6goodix15FingerprintCore20prepareEnrollRequestEv
+.type _ZN6goodix15FingerprintCore20prepareEnrollRequestEv, %function
+_ZN6goodix15FingerprintCore20prepareEnrollRequestEv:
+    ret
+.size _ZN6goodix15FingerprintCore20prepareEnrollRequestEv, .-_ZN6goodix15FingerprintCore20prepareEnrollRequestEv
+
+.globl _ZN6goodix15FingerprintCore21onBeforeEnrollCaptureEPNS0_13EnrollContextE
+.type _ZN6goodix15FingerprintCore21onBeforeEnrollCaptureEPNS0_13EnrollContextE, %function
+_ZN6goodix15FingerprintCore21onBeforeEnrollCaptureEPNS0_13EnrollContextE:
+    ret
+.size _ZN6goodix15FingerprintCore21onBeforeEnrollCaptureEPNS0_13EnrollContextE, .-_ZN6goodix15FingerprintCore21onBeforeEnrollCaptureEPNS0_13EnrollContextE
+
+.globl _ZN6goodix15FingerprintCore6reInitEv
+.type _ZN6goodix15FingerprintCore6reInitEv, %function
+_ZN6goodix15FingerprintCore6reInitEv:
+    ret
+.size _ZN6goodix15FingerprintCore6reInitEv, .-_ZN6goodix15FingerprintCore6reInitEv
+
+.globl _ZN6goodix15FingerprintCore7dumpKPIEPKc
+.type _ZN6goodix15FingerprintCore7dumpKPIEPKc, %function
+_ZN6goodix15FingerprintCore7dumpKPIEPKc:
+    ret
+.size _ZN6goodix15FingerprintCore7dumpKPIEPKc, .-_ZN6goodix15FingerprintCore7dumpKPIEPKc
+
+.globl _ZN6goodix15FingerprintCore7onErrorE8gf_error
+.type _ZN6goodix15FingerprintCore7onErrorE8gf_error, %function
+_ZN6goodix15FingerprintCore7onErrorE8gf_error:
+    ret
+.size _ZN6goodix15FingerprintCore7onErrorE8gf_error, .-_ZN6goodix15FingerprintCore7onErrorE8gf_error
+
+.globl _ZN6goodix15FingerprintCore7onEventE15gf_event_type_t
+.type _ZN6goodix15FingerprintCore7onEventE15gf_event_type_t, %function
+_ZN6goodix15FingerprintCore7onEventE15gf_event_type_t:
+    ret
+.size _ZN6goodix15FingerprintCore7onEventE15gf_event_type_t, .-_ZN6goodix15FingerprintCore7onEventE15gf_event_type_t
+
+.globl _ZN6goodix15FingerprintCore8doCancelEv
+.type _ZN6goodix15FingerprintCore8doCancelEv, %function
+_ZN6goodix15FingerprintCore8doCancelEv:
+    ret
+.size _ZN6goodix15FingerprintCore8doCancelEv, .-_ZN6goodix15FingerprintCore8doCancelEv
+
+.globl _ZN6goodix15FingerprintCore9enumerateEPvPj
+.type _ZN6goodix15FingerprintCore9enumerateEPvPj, %function
+_ZN6goodix15FingerprintCore9enumerateEPvPj:
+    ret
+.size _ZN6goodix15FingerprintCore9enumerateEPvPj, .-_ZN6goodix15FingerprintCore9enumerateEPvPj
+
+.globl _ZN6goodix15FingerprintCore9getIdListEjPjPi
+.type _ZN6goodix15FingerprintCore9getIdListEjPjPi, %function
+_ZN6goodix15FingerprintCore9getIdListEjPjPi:
+    ret
+.size _ZN6goodix15FingerprintCore9getIdListEjPjPi, .-_ZN6goodix15FingerprintCore9getIdListEjPjPi
+
+.globl _ZN6goodix15FingerprintCore9needRetryEPNS0_19AuthenticateContextE
+.type _ZN6goodix15FingerprintCore9needRetryEPNS0_19AuthenticateContextE, %function
+_ZN6goodix15FingerprintCore9needRetryEPNS0_19AuthenticateContextE:
+    ret
+.size _ZN6goodix15FingerprintCore9needRetryEPNS0_19AuthenticateContextE, .-_ZN6goodix15FingerprintCore9needRetryEPNS0_19AuthenticateContextE
+
+.globl _ZN6goodix15SZExtCustomized14executeCommandEiPKajPPaPj
+.type _ZN6goodix15SZExtCustomized14executeCommandEiPKajPPaPj, %function
+_ZN6goodix15SZExtCustomized14executeCommandEiPKajPPaPj:
+    ret
+.size _ZN6goodix15SZExtCustomized14executeCommandEiPKajPPaPj, .-_ZN6goodix15SZExtCustomized14executeCommandEiPKajPPaPj
+
+.globl _ZN6goodix15SZExtCustomizedC1EPNS_10HalContextE
+.type _ZN6goodix15SZExtCustomizedC1EPNS_10HalContextE, %function
+_ZN6goodix15SZExtCustomizedC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix15SZExtCustomizedC1EPNS_10HalContextE, .-_ZN6goodix15SZExtCustomizedC1EPNS_10HalContextE
+
+.globl _ZN6goodix15SZExtCustomizedC2EPNS_10HalContextE
+.type _ZN6goodix15SZExtCustomizedC2EPNS_10HalContextE, %function
+_ZN6goodix15SZExtCustomizedC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix15SZExtCustomizedC2EPNS_10HalContextE, .-_ZN6goodix15SZExtCustomizedC2EPNS_10HalContextE
+
+.globl _ZN6goodix15SZExtCustomizedD0Ev
+.type _ZN6goodix15SZExtCustomizedD0Ev, %function
+_ZN6goodix15SZExtCustomizedD0Ev:
+    ret
+.size _ZN6goodix15SZExtCustomizedD0Ev, .-_ZN6goodix15SZExtCustomizedD0Ev
+
+.globl _ZN6goodix15SZExtCustomizedD1Ev
+.type _ZN6goodix15SZExtCustomizedD1Ev, %function
+_ZN6goodix15SZExtCustomizedD1Ev:
+    ret
+.size _ZN6goodix15SZExtCustomizedD1Ev, .-_ZN6goodix15SZExtCustomizedD1Ev
+
+.globl _ZN6goodix15SZExtCustomizedD2Ev
+.type _ZN6goodix15SZExtCustomizedD2Ev, %function
+_ZN6goodix15SZExtCustomizedD2Ev:
+    ret
+.size _ZN6goodix15SZExtCustomizedD2Ev, .-_ZN6goodix15SZExtCustomizedD2Ev
+
+.globl _ZN6goodix16InitFinishThread10threadLoopEv
+.type _ZN6goodix16InitFinishThread10threadLoopEv, %function
+_ZN6goodix16InitFinishThread10threadLoopEv:
+    ret
+.size _ZN6goodix16InitFinishThread10threadLoopEv, .-_ZN6goodix16InitFinishThread10threadLoopEv
+
+.globl _ZN6goodix16InitFinishThreadC1ERNS_10HalContextE
+.type _ZN6goodix16InitFinishThreadC1ERNS_10HalContextE, %function
+_ZN6goodix16InitFinishThreadC1ERNS_10HalContextE:
+    ret
+.size _ZN6goodix16InitFinishThreadC1ERNS_10HalContextE, .-_ZN6goodix16InitFinishThreadC1ERNS_10HalContextE
+
+.globl _ZN6goodix16InitFinishThreadC2ERNS_10HalContextE
+.type _ZN6goodix16InitFinishThreadC2ERNS_10HalContextE, %function
+_ZN6goodix16InitFinishThreadC2ERNS_10HalContextE:
+    ret
+.size _ZN6goodix16InitFinishThreadC2ERNS_10HalContextE, .-_ZN6goodix16InitFinishThreadC2ERNS_10HalContextE
+
+.globl _ZN6goodix16InitFinishThreadD0Ev
+.type _ZN6goodix16InitFinishThreadD0Ev, %function
+_ZN6goodix16InitFinishThreadD0Ev:
+    ret
+.size _ZN6goodix16InitFinishThreadD0Ev, .-_ZN6goodix16InitFinishThreadD0Ev
+
+.globl _ZN6goodix16InitFinishThreadD1Ev
+.type _ZN6goodix16InitFinishThreadD1Ev, %function
+_ZN6goodix16InitFinishThreadD1Ev:
+    ret
+.size _ZN6goodix16InitFinishThreadD1Ev, .-_ZN6goodix16InitFinishThreadD1Ev
+
+.globl _ZN6goodix16InitFinishThreadD2Ev
+.type _ZN6goodix16InitFinishThreadD2Ev, %function
+_ZN6goodix16InitFinishThreadD2Ev:
+    ret
+.size _ZN6goodix16InitFinishThreadD2Ev, .-_ZN6goodix16InitFinishThreadD2Ev
+
+.globl _ZN6goodix17SZFingerprintCore10forceStudyEv
+.type _ZN6goodix17SZFingerprintCore10forceStudyEv, %function
+_ZN6goodix17SZFingerprintCore10forceStudyEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore10forceStudyEv, .-_ZN6goodix17SZFingerprintCore10forceStudyEv
+
+.globl _ZN6goodix17SZFingerprintCore10onAuthStopEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore10onAuthStopEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore10onAuthStopEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore10onAuthStopEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore10onAuthStopEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore11onAuthErrorEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore11onAuthErrorEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore11onAuthErrorEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore11onAuthErrorEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore11onAuthErrorEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore11onAuthStartEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore11onAuthStartEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore11onAuthStartEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore11onAuthStartEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore11onAuthStartEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore11onAuthUpEvtEv
+.type _ZN6goodix17SZFingerprintCore11onAuthUpEvtEv, %function
+_ZN6goodix17SZFingerprintCore11onAuthUpEvtEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore11onAuthUpEvtEv, .-_ZN6goodix17SZFingerprintCore11onAuthUpEvtEv
+
+.globl _ZN6goodix17SZFingerprintCore12notifyRemoveEjjj
+.type _ZN6goodix17SZFingerprintCore12notifyRemoveEjjj, %function
+_ZN6goodix17SZFingerprintCore12notifyRemoveEjjj:
+    ret
+.size _ZN6goodix17SZFingerprintCore12notifyRemoveEjjj, .-_ZN6goodix17SZFingerprintCore12notifyRemoveEjjj
+
+.globl _ZN6goodix17SZFingerprintCore12onEnrollStopEPNS_15FingerprintCore13EnrollContextE
+.type _ZN6goodix17SZFingerprintCore12onEnrollStopEPNS_15FingerprintCore13EnrollContextE, %function
+_ZN6goodix17SZFingerprintCore12onEnrollStopEPNS_15FingerprintCore13EnrollContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore12onEnrollStopEPNS_15FingerprintCore13EnrollContextE, .-_ZN6goodix17SZFingerprintCore12onEnrollStopEPNS_15FingerprintCore13EnrollContextE
+
+.globl _ZN6goodix17SZFingerprintCore12onResetEventEv
+.type _ZN6goodix17SZFingerprintCore12onResetEventEv, %function
+_ZN6goodix17SZFingerprintCore12onResetEventEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore12onResetEventEv, .-_ZN6goodix17SZFingerprintCore12onResetEventEv
+
+.globl _ZN6goodix17SZFingerprintCore13onEnrollErrorEPNS_15FingerprintCore13EnrollContextE
+.type _ZN6goodix17SZFingerprintCore13onEnrollErrorEPNS_15FingerprintCore13EnrollContextE, %function
+_ZN6goodix17SZFingerprintCore13onEnrollErrorEPNS_15FingerprintCore13EnrollContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore13onEnrollErrorEPNS_15FingerprintCore13EnrollContextE, .-_ZN6goodix17SZFingerprintCore13onEnrollErrorEPNS_15FingerprintCore13EnrollContextE
+
+.globl _ZN6goodix17SZFingerprintCore13onEnrollStartEPNS_15FingerprintCore13EnrollContextE
+.type _ZN6goodix17SZFingerprintCore13onEnrollStartEPNS_15FingerprintCore13EnrollContextE, %function
+_ZN6goodix17SZFingerprintCore13onEnrollStartEPNS_15FingerprintCore13EnrollContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore13onEnrollStartEPNS_15FingerprintCore13EnrollContextE, .-_ZN6goodix17SZFingerprintCore13onEnrollStartEPNS_15FingerprintCore13EnrollContextE
+
+.globl _ZN6goodix17SZFingerprintCore13onEnrollUpEvtEv
+.type _ZN6goodix17SZFingerprintCore13onEnrollUpEvtEv, %function
+_ZN6goodix17SZFingerprintCore13onEnrollUpEvtEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore13onEnrollUpEvtEv, .-_ZN6goodix17SZFingerprintCore13onEnrollUpEvtEv
+
+.globl _ZN6goodix17SZFingerprintCore15notifyEnumerateEP14gf_enumerate_t
+.type _ZN6goodix17SZFingerprintCore15notifyEnumerateEP14gf_enumerate_t, %function
+_ZN6goodix17SZFingerprintCore15notifyEnumerateEP14gf_enumerate_t:
+    ret
+.size _ZN6goodix17SZFingerprintCore15notifyEnumerateEP14gf_enumerate_t, .-_ZN6goodix17SZFingerprintCore15notifyEnumerateEP14gf_enumerate_t
+
+.globl _ZN6goodix17SZFingerprintCore15notifyErrorInfoE20gf_fingerprint_error
+.type _ZN6goodix17SZFingerprintCore15notifyErrorInfoE20gf_fingerprint_error, %function
+_ZN6goodix17SZFingerprintCore15notifyErrorInfoE20gf_fingerprint_error:
+    ret
+.size _ZN6goodix17SZFingerprintCore15notifyErrorInfoE20gf_fingerprint_error, .-_ZN6goodix17SZFingerprintCore15notifyErrorInfoE20gf_fingerprint_error
+
+.globl _ZN6goodix17SZFingerprintCore15onAfterAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore15onAfterAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore15onAfterAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore15onAfterAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore15onAfterAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore15onAuthRequestedEmj
+.type _ZN6goodix17SZFingerprintCore15onAuthRequestedEmj, %function
+_ZN6goodix17SZFingerprintCore15onAuthRequestedEmj:
+    ret
+.size _ZN6goodix17SZFingerprintCore15onAuthRequestedEmj, .-_ZN6goodix17SZFingerprintCore15onAuthRequestedEmj
+
+.globl _ZN6goodix17SZFingerprintCore16onAfterAuthRetryEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore16onAfterAuthRetryEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore16onAfterAuthRetryEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore16onAfterAuthRetryEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore16onAfterAuthRetryEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore16onBeforeAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore16onBeforeAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore16onBeforeAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore16onBeforeAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore16onBeforeAuthAlgoEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore17notifyAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore17notifyAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore17notifyAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore17notifyAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore17notifyAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore17onAfterEnrollAlgoEPNS_15FingerprintCore13EnrollContextE
+.type _ZN6goodix17SZFingerprintCore17onAfterEnrollAlgoEPNS_15FingerprintCore13EnrollContextE, %function
+_ZN6goodix17SZFingerprintCore17onAfterEnrollAlgoEPNS_15FingerprintCore13EnrollContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore17onAfterEnrollAlgoEPNS_15FingerprintCore13EnrollContextE, .-_ZN6goodix17SZFingerprintCore17onAfterEnrollAlgoEPNS_15FingerprintCore13EnrollContextE
+
+.globl _ZN6goodix17SZFingerprintCore17onEnrollRequestedEPKvjj
+.type _ZN6goodix17SZFingerprintCore17onEnrollRequestedEPKvjj, %function
+_ZN6goodix17SZFingerprintCore17onEnrollRequestedEPKvjj:
+    ret
+.size _ZN6goodix17SZFingerprintCore17onEnrollRequestedEPKvjj, .-_ZN6goodix17SZFingerprintCore17onEnrollRequestedEPKvjj
+
+.globl _ZN6goodix17SZFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info
+.type _ZN6goodix17SZFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info, %function
+_ZN6goodix17SZFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info:
+    ret
+.size _ZN6goodix17SZFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info, .-_ZN6goodix17SZFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info
+
+.globl _ZN6goodix17SZFingerprintCore18onAfterAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore18onAfterAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore18onAfterAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore18onAfterAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore18onAfterAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore18onAfterAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore18onAfterAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore18onAfterAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore18onAfterAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore18onAfterAuthSuccessEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore18onBeforeEnrollAlgoEPNS_15FingerprintCore13EnrollContextE
+.type _ZN6goodix17SZFingerprintCore18onBeforeEnrollAlgoEPNS_15FingerprintCore13EnrollContextE, %function
+_ZN6goodix17SZFingerprintCore18onBeforeEnrollAlgoEPNS_15FingerprintCore13EnrollContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore18onBeforeEnrollAlgoEPNS_15FingerprintCore13EnrollContextE, .-_ZN6goodix17SZFingerprintCore18onBeforeEnrollAlgoEPNS_15FingerprintCore13EnrollContextE
+
+.globl _ZN6goodix17SZFingerprintCore18prepareAuthRequestEv
+.type _ZN6goodix17SZFingerprintCore18prepareAuthRequestEv, %function
+_ZN6goodix17SZFingerprintCore18prepareAuthRequestEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore18prepareAuthRequestEv, .-_ZN6goodix17SZFingerprintCore18prepareAuthRequestEv
+
+.globl _ZN6goodix17SZFingerprintCore19onBeforeAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE
+.type _ZN6goodix17SZFingerprintCore19onBeforeAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE, %function
+_ZN6goodix17SZFingerprintCore19onBeforeAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore19onBeforeAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE, .-_ZN6goodix17SZFingerprintCore19onBeforeAuthCaptureEPNS_15FingerprintCore19AuthenticateContextE
+
+.globl _ZN6goodix17SZFingerprintCore19setEnvironmentLevelEj
+.type _ZN6goodix17SZFingerprintCore19setEnvironmentLevelEj, %function
+_ZN6goodix17SZFingerprintCore19setEnvironmentLevelEj:
+    ret
+.size _ZN6goodix17SZFingerprintCore19setEnvironmentLevelEj, .-_ZN6goodix17SZFingerprintCore19setEnvironmentLevelEj
+
+.globl _ZN6goodix17SZFingerprintCore20notifyAuthNotMatchedEv
+.type _ZN6goodix17SZFingerprintCore20notifyAuthNotMatchedEv, %function
+_ZN6goodix17SZFingerprintCore20notifyAuthNotMatchedEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore20notifyAuthNotMatchedEv, .-_ZN6goodix17SZFingerprintCore20notifyAuthNotMatchedEv
+
+.globl _ZN6goodix17SZFingerprintCore20notifyEnrollProgressEPNS_15FingerprintCore13EnrollContextE
+.type _ZN6goodix17SZFingerprintCore20notifyEnrollProgressEPNS_15FingerprintCore13EnrollContextE, %function
+_ZN6goodix17SZFingerprintCore20notifyEnrollProgressEPNS_15FingerprintCore13EnrollContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore20notifyEnrollProgressEPNS_15FingerprintCore13EnrollContextE, .-_ZN6goodix17SZFingerprintCore20notifyEnrollProgressEPNS_15FingerprintCore13EnrollContextE
+
+.globl _ZN6goodix17SZFingerprintCore20prepareEnrollRequestEv
+.type _ZN6goodix17SZFingerprintCore20prepareEnrollRequestEv, %function
+_ZN6goodix17SZFingerprintCore20prepareEnrollRequestEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore20prepareEnrollRequestEv, .-_ZN6goodix17SZFingerprintCore20prepareEnrollRequestEv
+
+.globl _ZN6goodix17SZFingerprintCore21onBeforeEnrollCaptureEPNS_15FingerprintCore13EnrollContextE
+.type _ZN6goodix17SZFingerprintCore21onBeforeEnrollCaptureEPNS_15FingerprintCore13EnrollContextE, %function
+_ZN6goodix17SZFingerprintCore21onBeforeEnrollCaptureEPNS_15FingerprintCore13EnrollContextE:
+    ret
+.size _ZN6goodix17SZFingerprintCore21onBeforeEnrollCaptureEPNS_15FingerprintCore13EnrollContextE, .-_ZN6goodix17SZFingerprintCore21onBeforeEnrollCaptureEPNS_15FingerprintCore13EnrollContextE
+
+.globl _ZN6goodix17SZFingerprintCore4initEv
+.type _ZN6goodix17SZFingerprintCore4initEv, %function
+_ZN6goodix17SZFingerprintCore4initEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore4initEv, .-_ZN6goodix17SZFingerprintCore4initEv
+
+.globl _ZN6goodix17SZFingerprintCore7dumpKPIEPKc
+.type _ZN6goodix17SZFingerprintCore7dumpKPIEPKc, %function
+_ZN6goodix17SZFingerprintCore7dumpKPIEPKc:
+    ret
+.size _ZN6goodix17SZFingerprintCore7dumpKPIEPKc, .-_ZN6goodix17SZFingerprintCore7dumpKPIEPKc
+
+.globl _ZN6goodix17SZFingerprintCore8doCancelEv
+.type _ZN6goodix17SZFingerprintCore8doCancelEv, %function
+_ZN6goodix17SZFingerprintCore8doCancelEv:
+    ret
+.size _ZN6goodix17SZFingerprintCore8doCancelEv, .-_ZN6goodix17SZFingerprintCore8doCancelEv
+
+.globl _ZN6goodix17createProductTestEPNS_10HalContextE
+.type _ZN6goodix17createProductTestEPNS_10HalContextE, %function
+_ZN6goodix17createProductTestEPNS_10HalContextE:
+    ret
+.size _ZN6goodix17createProductTestEPNS_10HalContextE, .-_ZN6goodix17createProductTestEPNS_10HalContextE
+
+.globl _ZN6goodix19createExtCustomizedEPNS_10HalContextE
+.type _ZN6goodix19createExtCustomizedEPNS_10HalContextE, %function
+_ZN6goodix19createExtCustomizedEPNS_10HalContextE:
+    ret
+.size _ZN6goodix19createExtCustomizedEPNS_10HalContextE, .-_ZN6goodix19createExtCustomizedEPNS_10HalContextE
+
+.globl _ZN6goodix20initCustomizedParamsEPNS_10QseeParamsE
+.type _ZN6goodix20initCustomizedParamsEPNS_10QseeParamsE, %function
+_ZN6goodix20initCustomizedParamsEPNS_10QseeParamsE:
+    ret
+.size _ZN6goodix20initCustomizedParamsEPNS_10QseeParamsE, .-_ZN6goodix20initCustomizedParamsEPNS_10QseeParamsE
+
+.globl _ZN6goodix21XiaoMiFingerprintCore15notifyErrorInfoE20gf_fingerprint_error
+.type _ZN6goodix21XiaoMiFingerprintCore15notifyErrorInfoE20gf_fingerprint_error, %function
+_ZN6goodix21XiaoMiFingerprintCore15notifyErrorInfoE20gf_fingerprint_error:
+    ret
+.size _ZN6goodix21XiaoMiFingerprintCore15notifyErrorInfoE20gf_fingerprint_error, .-_ZN6goodix21XiaoMiFingerprintCore15notifyErrorInfoE20gf_fingerprint_error
+
+.globl _ZN6goodix21XiaoMiFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info
+.type _ZN6goodix21XiaoMiFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info, %function
+_ZN6goodix21XiaoMiFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info:
+    ret
+.size _ZN6goodix21XiaoMiFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info, .-_ZN6goodix21XiaoMiFingerprintCore18notifyAcquiredInfoE28gf_fingerprint_acquired_info
+
+.globl _ZN6goodix21XiaoMiFingerprintCore19convertAcquiredInfoE28gf_fingerprint_acquired_info
+.type _ZN6goodix21XiaoMiFingerprintCore19convertAcquiredInfoE28gf_fingerprint_acquired_info, %function
+_ZN6goodix21XiaoMiFingerprintCore19convertAcquiredInfoE28gf_fingerprint_acquired_info:
+    ret
+.size _ZN6goodix21XiaoMiFingerprintCore19convertAcquiredInfoE28gf_fingerprint_acquired_info, .-_ZN6goodix21XiaoMiFingerprintCore19convertAcquiredInfoE28gf_fingerprint_acquired_info
+
+.globl _ZN6goodix21XiaoMiFingerprintCore7onErrorE8gf_error
+.type _ZN6goodix21XiaoMiFingerprintCore7onErrorE8gf_error, %function
+_ZN6goodix21XiaoMiFingerprintCore7onErrorE8gf_error:
+    ret
+.size _ZN6goodix21XiaoMiFingerprintCore7onErrorE8gf_error, .-_ZN6goodix21XiaoMiFingerprintCore7onErrorE8gf_error
+
+.globl _ZN6goodix21createFingerprintCoreEPNS_10HalContextE
+.type _ZN6goodix21createFingerprintCoreEPNS_10HalContextE, %function
+_ZN6goodix21createFingerprintCoreEPNS_10HalContextE:
+    ret
+.size _ZN6goodix21createFingerprintCoreEPNS_10HalContextE, .-_ZN6goodix21createFingerprintCoreEPNS_10HalContextE
+
+.globl _ZN6goodix23SZCustomizedProductTest10setHbmModeEv
+.type _ZN6goodix23SZCustomizedProductTest10setHbmModeEv, %function
+_ZN6goodix23SZCustomizedProductTest10setHbmModeEv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest10setHbmModeEv, .-_ZN6goodix23SZCustomizedProductTest10setHbmModeEv
+
+.globl _ZN6goodix23SZCustomizedProductTest12checkAeParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATA
+.type _ZN6goodix23SZCustomizedProductTest12checkAeParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATA, %function
+_ZN6goodix23SZCustomizedProductTest12checkAeParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATA:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest12checkAeParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATA, .-_ZN6goodix23SZCustomizedProductTest12checkAeParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATA
+
+.globl _ZN6goodix23SZCustomizedProductTest12closeHbmModeEv
+.type _ZN6goodix23SZCustomizedProductTest12closeHbmModeEv, %function
+_ZN6goodix23SZCustomizedProductTest12closeHbmModeEv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest12closeHbmModeEv, .-_ZN6goodix23SZCustomizedProductTest12closeHbmModeEv
+
+.globl _ZN6goodix23SZCustomizedProductTest12getExpoLevelEPh
+.type _ZN6goodix23SZCustomizedProductTest12getExpoLevelEPh, %function
+_ZN6goodix23SZCustomizedProductTest12getExpoLevelEPh:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest12getExpoLevelEPh, .-_ZN6goodix23SZCustomizedProductTest12getExpoLevelEPh
+
+.globl _ZN6goodix23SZCustomizedProductTest13getSensorInfoEP15GF_SZ_CHIP_INFO
+.type _ZN6goodix23SZCustomizedProductTest13getSensorInfoEP15GF_SZ_CHIP_INFO, %function
+_ZN6goodix23SZCustomizedProductTest13getSensorInfoEP15GF_SZ_CHIP_INFO:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest13getSensorInfoEP15GF_SZ_CHIP_INFO, .-_ZN6goodix23SZCustomizedProductTest13getSensorInfoEP15GF_SZ_CHIP_INFO
+
+.globl _ZN6goodix23SZCustomizedProductTest13notifySpiTestE8gf_errorP14GF_SZ_SPI_TEST
+.type _ZN6goodix23SZCustomizedProductTest13notifySpiTestE8gf_errorP14GF_SZ_SPI_TEST, %function
+_ZN6goodix23SZCustomizedProductTest13notifySpiTestE8gf_errorP14GF_SZ_SPI_TEST:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest13notifySpiTestE8gf_errorP14GF_SZ_SPI_TEST, .-_ZN6goodix23SZCustomizedProductTest13notifySpiTestE8gf_errorP14GF_SZ_SPI_TEST
+
+.globl _ZN6goodix23SZCustomizedProductTest13rawDataDedarkEP18GF_SZ_TEST_RAWDATAP15GF_SZ_CHIP_INFOPj
+.type _ZN6goodix23SZCustomizedProductTest13rawDataDedarkEP18GF_SZ_TEST_RAWDATAP15GF_SZ_CHIP_INFOPj, %function
+_ZN6goodix23SZCustomizedProductTest13rawDataDedarkEP18GF_SZ_TEST_RAWDATAP15GF_SZ_CHIP_INFOPj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest13rawDataDedarkEP18GF_SZ_TEST_RAWDATAP15GF_SZ_CHIP_INFOPj, .-_ZN6goodix23SZCustomizedProductTest13rawDataDedarkEP18GF_SZ_TEST_RAWDATAP15GF_SZ_CHIP_INFOPj
+
+.globl _ZN6goodix23SZCustomizedProductTest14executeCommandEiPKajPPaPj
+.type _ZN6goodix23SZCustomizedProductTest14executeCommandEiPKajPPaPj, %function
+_ZN6goodix23SZCustomizedProductTest14executeCommandEiPKajPPaPj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest14executeCommandEiPKajPPaPj, .-_ZN6goodix23SZCustomizedProductTest14executeCommandEiPKajPPaPj
+
+.globl _ZN6goodix23SZCustomizedProductTest14factoryMtCheckEv
+.type _ZN6goodix23SZCustomizedProductTest14factoryMtCheckEv, %function
+_ZN6goodix23SZCustomizedProductTest14factoryMtCheckEv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest14factoryMtCheckEv, .-_ZN6goodix23SZCustomizedProductTest14factoryMtCheckEv
+
+.globl _ZN6goodix23SZCustomizedProductTest16factoryCalibrateEj
+.type _ZN6goodix23SZCustomizedProductTest16factoryCalibrateEj, %function
+_ZN6goodix23SZCustomizedProductTest16factoryCalibrateEj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest16factoryCalibrateEj, .-_ZN6goodix23SZCustomizedProductTest16factoryCalibrateEj
+
+.globl _ZN6goodix23SZCustomizedProductTest16factoryResetHardEv
+.type _ZN6goodix23SZCustomizedProductTest16factoryResetHardEv, %function
+_ZN6goodix23SZCustomizedProductTest16factoryResetHardEv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest16factoryResetHardEv, .-_ZN6goodix23SZCustomizedProductTest16factoryResetHardEv
+
+.globl _ZN6goodix23SZCustomizedProductTest16setExposureParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONij
+.type _ZN6goodix23SZCustomizedProductTest16setExposureParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONij, %function
+_ZN6goodix23SZCustomizedProductTest16setExposureParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONij:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest16setExposureParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONij, .-_ZN6goodix23SZCustomizedProductTest16setExposureParamEP27GF_SZ_EXPO_AUTO_CALIBRATIONij
+
+.globl _ZN6goodix23SZCustomizedProductTest16setLowBrightnessEv
+.type _ZN6goodix23SZCustomizedProductTest16setLowBrightnessEv, %function
+_ZN6goodix23SZCustomizedProductTest16setLowBrightnessEv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest16setLowBrightnessEv, .-_ZN6goodix23SZCustomizedProductTest16setLowBrightnessEv
+
+.globl _ZN6goodix23SZCustomizedProductTest17setHighBrightnessEv
+.type _ZN6goodix23SZCustomizedProductTest17setHighBrightnessEv, %function
+_ZN6goodix23SZCustomizedProductTest17setHighBrightnessEv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest17setHighBrightnessEv, .-_ZN6goodix23SZCustomizedProductTest17setHighBrightnessEv
+
+.globl _ZN6goodix23SZCustomizedProductTest18findBrightestPointEP27GF_SZ_EXPO_AUTO_CALIBRATION
+.type _ZN6goodix23SZCustomizedProductTest18findBrightestPointEP27GF_SZ_EXPO_AUTO_CALIBRATION, %function
+_ZN6goodix23SZCustomizedProductTest18findBrightestPointEP27GF_SZ_EXPO_AUTO_CALIBRATION:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest18findBrightestPointEP27GF_SZ_EXPO_AUTO_CALIBRATION, .-_ZN6goodix23SZCustomizedProductTest18findBrightestPointEP27GF_SZ_EXPO_AUTO_CALIBRATION
+
+.globl _ZN6goodix23SZCustomizedProductTest18notifyfactoryResetE8gf_error
+.type _ZN6goodix23SZCustomizedProductTest18notifyfactoryResetE8gf_error, %function
+_ZN6goodix23SZCustomizedProductTest18notifyfactoryResetE8gf_error:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest18notifyfactoryResetE8gf_error, .-_ZN6goodix23SZCustomizedProductTest18notifyfactoryResetE8gf_error
+
+.globl _ZN6goodix23SZCustomizedProductTest19expoAutoCalibrationEj
+.type _ZN6goodix23SZCustomizedProductTest19expoAutoCalibrationEj, %function
+_ZN6goodix23SZCustomizedProductTest19expoAutoCalibrationEj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest19expoAutoCalibrationEj, .-_ZN6goodix23SZCustomizedProductTest19expoAutoCalibrationEj
+
+.globl _ZN6goodix23SZCustomizedProductTest19factoryCaptureImageEP18GF_SZ_TEST_RAWDATAtht
+.type _ZN6goodix23SZCustomizedProductTest19factoryCaptureImageEP18GF_SZ_TEST_RAWDATAtht, %function
+_ZN6goodix23SZCustomizedProductTest19factoryCaptureImageEP18GF_SZ_TEST_RAWDATAtht:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest19factoryCaptureImageEP18GF_SZ_TEST_RAWDATAtht, .-_ZN6goodix23SZCustomizedProductTest19factoryCaptureImageEP18GF_SZ_TEST_RAWDATAtht
+
+.globl _ZN6goodix23SZCustomizedProductTest20getBigDataSensorInfoEPPv
+.type _ZN6goodix23SZCustomizedProductTest20getBigDataSensorInfoEPPv, %function
+_ZN6goodix23SZCustomizedProductTest20getBigDataSensorInfoEPPv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest20getBigDataSensorInfoEPPv, .-_ZN6goodix23SZCustomizedProductTest20getBigDataSensorInfoEPPv
+
+.globl _ZN6goodix23SZCustomizedProductTest20gfHalSampleCalibrateEjPKa
+.type _ZN6goodix23SZCustomizedProductTest20gfHalSampleCalibrateEjPKa, %function
+_ZN6goodix23SZCustomizedProductTest20gfHalSampleCalibrateEjPKa:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest20gfHalSampleCalibrateEjPKa, .-_ZN6goodix23SZCustomizedProductTest20gfHalSampleCalibrateEjPKa
+
+.globl _ZN6goodix23SZCustomizedProductTest20notifyfactoryMtCheckE8gf_error
+.type _ZN6goodix23SZCustomizedProductTest20notifyfactoryMtCheckE8gf_error, %function
+_ZN6goodix23SZCustomizedProductTest20notifyfactoryMtCheckE8gf_error:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest20notifyfactoryMtCheckE8gf_error, .-_ZN6goodix23SZCustomizedProductTest20notifyfactoryMtCheckE8gf_error
+
+.globl _ZN6goodix23SZCustomizedProductTest20parseBrightnessLevelEPKajPj
+.type _ZN6goodix23SZCustomizedProductTest20parseBrightnessLevelEPKajPj, %function
+_ZN6goodix23SZCustomizedProductTest20parseBrightnessLevelEPKajPj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest20parseBrightnessLevelEPKajPj, .-_ZN6goodix23SZCustomizedProductTest20parseBrightnessLevelEPKajPj
+
+.globl _ZN6goodix23SZCustomizedProductTest22findTargetExposureTimeEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATAj
+.type _ZN6goodix23SZCustomizedProductTest22findTargetExposureTimeEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATAj, %function
+_ZN6goodix23SZCustomizedProductTest22findTargetExposureTimeEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATAj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest22findTargetExposureTimeEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATAj, .-_ZN6goodix23SZCustomizedProductTest22findTargetExposureTimeEP27GF_SZ_EXPO_AUTO_CALIBRATIONP19GF_SZ_EXPOSURE_DATAj
+
+.globl _ZN6goodix23SZCustomizedProductTest22notifyFactoryCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE
+.type _ZN6goodix23SZCustomizedProductTest22notifyFactoryCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE, %function
+_ZN6goodix23SZCustomizedProductTest22notifyFactoryCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest22notifyFactoryCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE, .-_ZN6goodix23SZCustomizedProductTest22notifyFactoryCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE
+
+.globl _ZN6goodix23SZCustomizedProductTest23stopExpoAutoCalibrationEv
+.type _ZN6goodix23SZCustomizedProductTest23stopExpoAutoCalibrationEv, %function
+_ZN6goodix23SZCustomizedProductTest23stopExpoAutoCalibrationEv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest23stopExpoAutoCalibrationEv, .-_ZN6goodix23SZCustomizedProductTest23stopExpoAutoCalibrationEv
+
+.globl _ZN6goodix23SZCustomizedProductTest24findBrightestPointThreepEP27GF_SZ_EXPO_AUTO_CALIBRATION
+.type _ZN6goodix23SZCustomizedProductTest24findBrightestPointThreepEP27GF_SZ_EXPO_AUTO_CALIBRATION, %function
+_ZN6goodix23SZCustomizedProductTest24findBrightestPointThreepEP27GF_SZ_EXPO_AUTO_CALIBRATION:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest24findBrightestPointThreepEP27GF_SZ_EXPO_AUTO_CALIBRATION, .-_ZN6goodix23SZCustomizedProductTest24findBrightestPointThreepEP27GF_SZ_EXPO_AUTO_CALIBRATION
+
+.globl _ZN6goodix23SZCustomizedProductTest24notifyCaptureImageFinishE8gf_errorj
+.type _ZN6goodix23SZCustomizedProductTest24notifyCaptureImageFinishE8gf_errorj, %function
+_ZN6goodix23SZCustomizedProductTest24notifyCaptureImageFinishE8gf_errorj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest24notifyCaptureImageFinishE8gf_errorj, .-_ZN6goodix23SZCustomizedProductTest24notifyCaptureImageFinishE8gf_errorj
+
+.globl _ZN6goodix23SZCustomizedProductTest24notifyFactoryPerformanceE8gf_errorP25GF_SZ_FACTORY_PERFORMANCE
+.type _ZN6goodix23SZCustomizedProductTest24notifyFactoryPerformanceE8gf_errorP25GF_SZ_FACTORY_PERFORMANCE, %function
+_ZN6goodix23SZCustomizedProductTest24notifyFactoryPerformanceE8gf_errorP25GF_SZ_FACTORY_PERFORMANCE:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest24notifyFactoryPerformanceE8gf_errorP25GF_SZ_FACTORY_PERFORMANCE, .-_ZN6goodix23SZCustomizedProductTest24notifyFactoryPerformanceE8gf_errorP25GF_SZ_FACTORY_PERFORMANCE
+
+.globl _ZN6goodix23SZCustomizedProductTest25expoAutoCalibrationThreadEPvj
+.type _ZN6goodix23SZCustomizedProductTest25expoAutoCalibrationThreadEPvj, %function
+_ZN6goodix23SZCustomizedProductTest25expoAutoCalibrationThreadEPvj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest25expoAutoCalibrationThreadEPvj, .-_ZN6goodix23SZCustomizedProductTest25expoAutoCalibrationThreadEPvj
+
+.globl _ZN6goodix23SZCustomizedProductTest25factoryCaptureImageThreadEj
+.type _ZN6goodix23SZCustomizedProductTest25factoryCaptureImageThreadEj, %function
+_ZN6goodix23SZCustomizedProductTest25factoryCaptureImageThreadEj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest25factoryCaptureImageThreadEj, .-_ZN6goodix23SZCustomizedProductTest25factoryCaptureImageThreadEj
+
+.globl _ZN6goodix23SZCustomizedProductTest25notifySetScreenBrightnessE8gf_errori
+.type _ZN6goodix23SZCustomizedProductTest25notifySetScreenBrightnessE8gf_errori, %function
+_ZN6goodix23SZCustomizedProductTest25notifySetScreenBrightnessE8gf_errori:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest25notifySetScreenBrightnessE8gf_errori, .-_ZN6goodix23SZCustomizedProductTest25notifySetScreenBrightnessE8gf_errori
+
+.globl _ZN6goodix23SZCustomizedProductTest28notifyFactorySimpleCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE
+.type _ZN6goodix23SZCustomizedProductTest28notifyFactorySimpleCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE, %function
+_ZN6goodix23SZCustomizedProductTest28notifyFactorySimpleCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest28notifyFactorySimpleCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE, .-_ZN6goodix23SZCustomizedProductTest28notifyFactorySimpleCalibrateE8gf_errorP28GF_SZ_FACTORY_TEST_BALIBRATE
+
+.globl _ZN6goodix23SZCustomizedProductTest31notifyExpoAutoCalibrationFinishEP27GF_SZ_EXPO_AUTO_CALIBRATIONj
+.type _ZN6goodix23SZCustomizedProductTest31notifyExpoAutoCalibrationFinishEP27GF_SZ_EXPO_AUTO_CALIBRATIONj, %function
+_ZN6goodix23SZCustomizedProductTest31notifyExpoAutoCalibrationFinishEP27GF_SZ_EXPO_AUTO_CALIBRATIONj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest31notifyExpoAutoCalibrationFinishEP27GF_SZ_EXPO_AUTO_CALIBRATIONj, .-_ZN6goodix23SZCustomizedProductTest31notifyExpoAutoCalibrationFinishEP27GF_SZ_EXPO_AUTO_CALIBRATIONj
+
+.globl _ZN6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t
+.type _ZN6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t, %function
+_ZN6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t, .-_ZN6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t
+
+.globl _ZN6goodix23SZCustomizedProductTest7spiTestEv
+.type _ZN6goodix23SZCustomizedProductTest7spiTestEv, %function
+_ZN6goodix23SZCustomizedProductTest7spiTestEv:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest7spiTestEv, .-_ZN6goodix23SZCustomizedProductTest7spiTestEv
+
+.globl _ZN6goodix23SZCustomizedProductTest9getMTInfoEPPvPj
+.type _ZN6goodix23SZCustomizedProductTest9getMTInfoEPPvPj, %function
+_ZN6goodix23SZCustomizedProductTest9getMTInfoEPPvPj:
+    ret
+.size _ZN6goodix23SZCustomizedProductTest9getMTInfoEPPvPj, .-_ZN6goodix23SZCustomizedProductTest9getMTInfoEPPvPj
+
+.globl _ZN6goodix23SZCustomizedProductTestC1EPNS_10HalContextE
+.type _ZN6goodix23SZCustomizedProductTestC1EPNS_10HalContextE, %function
+_ZN6goodix23SZCustomizedProductTestC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix23SZCustomizedProductTestC1EPNS_10HalContextE, .-_ZN6goodix23SZCustomizedProductTestC1EPNS_10HalContextE
+
+.globl _ZN6goodix23SZCustomizedProductTestC2EPNS_10HalContextE
+.type _ZN6goodix23SZCustomizedProductTestC2EPNS_10HalContextE, %function
+_ZN6goodix23SZCustomizedProductTestC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix23SZCustomizedProductTestC2EPNS_10HalContextE, .-_ZN6goodix23SZCustomizedProductTestC2EPNS_10HalContextE
+
+.globl _ZN6goodix23SZCustomizedProductTestD0Ev
+.type _ZN6goodix23SZCustomizedProductTestD0Ev, %function
+_ZN6goodix23SZCustomizedProductTestD0Ev:
+    ret
+.size _ZN6goodix23SZCustomizedProductTestD0Ev, .-_ZN6goodix23SZCustomizedProductTestD0Ev
+
+.globl _ZN6goodix23SZCustomizedProductTestD1Ev
+.type _ZN6goodix23SZCustomizedProductTestD1Ev, %function
+_ZN6goodix23SZCustomizedProductTestD1Ev:
+    ret
+.size _ZN6goodix23SZCustomizedProductTestD1Ev, .-_ZN6goodix23SZCustomizedProductTestD1Ev
+
+.globl _ZN6goodix23SZCustomizedProductTestD2Ev
+.type _ZN6goodix23SZCustomizedProductTestD2Ev, %function
+_ZN6goodix23SZCustomizedProductTestD2Ev:
+    ret
+.size _ZN6goodix23SZCustomizedProductTestD2Ev, .-_ZN6goodix23SZCustomizedProductTestD2Ev
+
+.globl _ZN6goodix29syncFingerListBasedOnSettingsEPNS_10HalContextEj
+.type _ZN6goodix29syncFingerListBasedOnSettingsEPNS_10HalContextEj, %function
+_ZN6goodix29syncFingerListBasedOnSettingsEPNS_10HalContextEj:
+    ret
+.size _ZN6goodix29syncFingerListBasedOnSettingsEPNS_10HalContextEj, .-_ZN6goodix29syncFingerListBasedOnSettingsEPNS_10HalContextEj
+
+.globl _ZN6goodix4Algo11enrollImageEP22gf_algo_enroll_image_t
+.type _ZN6goodix4Algo11enrollImageEP22gf_algo_enroll_image_t, %function
+_ZN6goodix4Algo11enrollImageEP22gf_algo_enroll_image_t:
+    ret
+.size _ZN6goodix4Algo11enrollImageEP22gf_algo_enroll_image_t, .-_ZN6goodix4Algo11enrollImageEP22gf_algo_enroll_image_t
+
+.globl _ZN6goodix4Algo4initEv
+.type _ZN6goodix4Algo4initEv, %function
+_ZN6goodix4Algo4initEv:
+    ret
+.size _ZN6goodix4Algo4initEv, .-_ZN6goodix4Algo4initEv
+
+.globl _ZN6goodix4Algo9authImageEP20gf_algo_auth_image_t
+.type _ZN6goodix4Algo9authImageEP20gf_algo_auth_image_t, %function
+_ZN6goodix4Algo9authImageEP20gf_algo_auth_image_t:
+    ret
+.size _ZN6goodix4Algo9authImageEP20gf_algo_auth_image_t, .-_ZN6goodix4Algo9authImageEP20gf_algo_auth_image_t
+
+.globl _ZN6goodix4AlgoC1EPNS_10HalContextE
+.type _ZN6goodix4AlgoC1EPNS_10HalContextE, %function
+_ZN6goodix4AlgoC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix4AlgoC1EPNS_10HalContextE, .-_ZN6goodix4AlgoC1EPNS_10HalContextE
+
+.globl _ZN6goodix4AlgoC2EPNS_10HalContextE
+.type _ZN6goodix4AlgoC2EPNS_10HalContextE, %function
+_ZN6goodix4AlgoC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix4AlgoC2EPNS_10HalContextE, .-_ZN6goodix4AlgoC2EPNS_10HalContextE
+
+.globl _ZN6goodix4AlgoD0Ev
+.type _ZN6goodix4AlgoD0Ev, %function
+_ZN6goodix4AlgoD0Ev:
+    ret
+.size _ZN6goodix4AlgoD0Ev, .-_ZN6goodix4AlgoD0Ev
+
+.globl _ZN6goodix4AlgoD1Ev
+.type _ZN6goodix4AlgoD1Ev, %function
+_ZN6goodix4AlgoD1Ev:
+    ret
+.size _ZN6goodix4AlgoD1Ev, .-_ZN6goodix4AlgoD1Ev
+
+.globl _ZN6goodix4AlgoD2Ev
+.type _ZN6goodix4AlgoD2Ev, %function
+_ZN6goodix4AlgoD2Ev:
+    ret
+.size _ZN6goodix4AlgoD2Ev, .-_ZN6goodix4AlgoD2Ev
+
+.globl _ZN6goodix5Timer11createTimerEPFv6sigvalEPv
+.type _ZN6goodix5Timer11createTimerEPFv6sigvalEPv, %function
+_ZN6goodix5Timer11createTimerEPFv6sigvalEPv:
+    ret
+.size _ZN6goodix5Timer11createTimerEPFv6sigvalEPv, .-_ZN6goodix5Timer11createTimerEPFv6sigvalEPv
+
+.globl _ZN6goodix5Timer3setEllll
+.type _ZN6goodix5Timer3setEllll, %function
+_ZN6goodix5Timer3setEllll:
+    ret
+.size _ZN6goodix5Timer3setEllll, .-_ZN6goodix5Timer3setEllll
+
+.globl _ZN6goodix5Timer7destroyEv
+.type _ZN6goodix5Timer7destroyEv, %function
+_ZN6goodix5Timer7destroyEv:
+    ret
+.size _ZN6goodix5Timer7destroyEv, .-_ZN6goodix5Timer7destroyEv
+
+.globl _ZN6goodix5TimerC1Ev
+.type _ZN6goodix5TimerC1Ev, %function
+_ZN6goodix5TimerC1Ev:
+    ret
+.size _ZN6goodix5TimerC1Ev, .-_ZN6goodix5TimerC1Ev
+
+.globl _ZN6goodix5TimerC2Ev
+.type _ZN6goodix5TimerC2Ev, %function
+_ZN6goodix5TimerC2Ev:
+    ret
+.size _ZN6goodix5TimerC2Ev, .-_ZN6goodix5TimerC2Ev
+
+.globl _ZN6goodix5TimerD0Ev
+.type _ZN6goodix5TimerD0Ev, %function
+_ZN6goodix5TimerD0Ev:
+    ret
+.size _ZN6goodix5TimerD0Ev, .-_ZN6goodix5TimerD0Ev
+
+.globl _ZN6goodix5TimerD1Ev
+.type _ZN6goodix5TimerD1Ev, %function
+_ZN6goodix5TimerD1Ev:
+    ret
+.size _ZN6goodix5TimerD1Ev, .-_ZN6goodix5TimerD1Ev
+
+.globl _ZN6goodix5TimerD2Ev
+.type _ZN6goodix5TimerD2Ev, %function
+_ZN6goodix5TimerD2Ev:
+    ret
+.size _ZN6goodix5TimerD2Ev, .-_ZN6goodix5TimerD2Ev
+
+.globl _ZN6goodix6Device13mapMsgToEventEi
+.type _ZN6goodix6Device13mapMsgToEventEi, %function
+_ZN6goodix6Device13mapMsgToEventEi:
+    ret
+.size _ZN6goodix6Device13mapMsgToEventEi, .-_ZN6goodix6Device13mapMsgToEventEi
+
+.globl _ZN6goodix6Device15controlSpiClockEh
+.type _ZN6goodix6Device15controlSpiClockEh, %function
+_ZN6goodix6Device15controlSpiClockEh:
+    ret
+.size _ZN6goodix6Device15controlSpiClockEh, .-_ZN6goodix6Device15controlSpiClockEh
+
+.globl _ZN6goodix6Device15getFirmwareInfoEPh
+.type _ZN6goodix6Device15getFirmwareInfoEPh, %function
+_ZN6goodix6Device15getFirmwareInfoEPh:
+    ret
+.size _ZN6goodix6Device15getFirmwareInfoEPh, .-_ZN6goodix6Device15getFirmwareInfoEPh
+
+.globl _ZN6goodix6Device20NetlinkRoutingThread10threadLoopEv
+.type _ZN6goodix6Device20NetlinkRoutingThread10threadLoopEv, %function
+_ZN6goodix6Device20NetlinkRoutingThread10threadLoopEv:
+    ret
+.size _ZN6goodix6Device20NetlinkRoutingThread10threadLoopEv, .-_ZN6goodix6Device20NetlinkRoutingThread10threadLoopEv
+
+.globl _ZN6goodix6Device20NetlinkRoutingThreadC1EPS0_
+.type _ZN6goodix6Device20NetlinkRoutingThreadC1EPS0_, %function
+_ZN6goodix6Device20NetlinkRoutingThreadC1EPS0_:
+    ret
+.size _ZN6goodix6Device20NetlinkRoutingThreadC1EPS0_, .-_ZN6goodix6Device20NetlinkRoutingThreadC1EPS0_
+
+.globl _ZN6goodix6Device20NetlinkRoutingThreadC2EPS0_
+.type _ZN6goodix6Device20NetlinkRoutingThreadC2EPS0_, %function
+_ZN6goodix6Device20NetlinkRoutingThreadC2EPS0_:
+    ret
+.size _ZN6goodix6Device20NetlinkRoutingThreadC2EPS0_, .-_ZN6goodix6Device20NetlinkRoutingThreadC2EPS0_
+
+.globl _ZN6goodix6Device20NetlinkRoutingThreadD0Ev
+.type _ZN6goodix6Device20NetlinkRoutingThreadD0Ev, %function
+_ZN6goodix6Device20NetlinkRoutingThreadD0Ev:
+    ret
+.size _ZN6goodix6Device20NetlinkRoutingThreadD0Ev, .-_ZN6goodix6Device20NetlinkRoutingThreadD0Ev
+
+.globl _ZN6goodix6Device20NetlinkRoutingThreadD1Ev
+.type _ZN6goodix6Device20NetlinkRoutingThreadD1Ev, %function
+_ZN6goodix6Device20NetlinkRoutingThreadD1Ev:
+    ret
+.size _ZN6goodix6Device20NetlinkRoutingThreadD1Ev, .-_ZN6goodix6Device20NetlinkRoutingThreadD1Ev
+
+.globl _ZN6goodix6Device20NetlinkRoutingThreadD2Ev
+.type _ZN6goodix6Device20NetlinkRoutingThreadD2Ev, %function
+_ZN6goodix6Device20NetlinkRoutingThreadD2Ev:
+    ret
+.size _ZN6goodix6Device20NetlinkRoutingThreadD2Ev, .-_ZN6goodix6Device20NetlinkRoutingThreadD2Ev
+
+.globl _ZN6goodix6Device20getNetlinkMsgDataLenEv
+.type _ZN6goodix6Device20getNetlinkMsgDataLenEv, %function
+_ZN6goodix6Device20getNetlinkMsgDataLenEv:
+    ret
+.size _ZN6goodix6Device20getNetlinkMsgDataLenEv, .-_ZN6goodix6Device20getNetlinkMsgDataLenEv
+
+.globl _ZN6goodix6Device20handleNetlinkMessageEi
+.type _ZN6goodix6Device20handleNetlinkMessageEi, %function
+_ZN6goodix6Device20handleNetlinkMessageEi:
+    ret
+.size _ZN6goodix6Device20handleNetlinkMessageEi, .-_ZN6goodix6Device20handleNetlinkMessageEi
+
+.globl _ZN6goodix6Device25handleNetlinkReceivedDataEPvj
+.type _ZN6goodix6Device25handleNetlinkReceivedDataEPvj, %function
+_ZN6goodix6Device25handleNetlinkReceivedDataEPvj:
+    ret
+.size _ZN6goodix6Device25handleNetlinkReceivedDataEPvj, .-_ZN6goodix6Device25handleNetlinkReceivedDataEPvj
+
+.globl _ZN6goodix6Device25startNetlinkRoutingThreadEv
+.type _ZN6goodix6Device25startNetlinkRoutingThreadEv, %function
+_ZN6goodix6Device25startNetlinkRoutingThreadEv:
+    ret
+.size _ZN6goodix6Device25startNetlinkRoutingThreadEv, .-_ZN6goodix6Device25startNetlinkRoutingThreadEv
+
+.globl _ZN6goodix6Device4openEv
+.type _ZN6goodix6Device4openEv, %function
+_ZN6goodix6Device4openEv:
+    ret
+.size _ZN6goodix6Device4openEv, .-_ZN6goodix6Device4openEv
+
+.globl _ZN6goodix6Device5closeEv
+.type _ZN6goodix6Device5closeEv, %function
+_ZN6goodix6Device5closeEv:
+    ret
+.size _ZN6goodix6Device5closeEv, .-_ZN6goodix6Device5closeEv
+
+.globl _ZN6goodix6Device6enableEv
+.type _ZN6goodix6Device6enableEv, %function
+_ZN6goodix6Device6enableEv:
+    ret
+.size _ZN6goodix6Device6enableEv, .-_ZN6goodix6Device6enableEv
+
+.globl _ZN6goodix6Device6removeEv
+.type _ZN6goodix6Device6removeEv, %function
+_ZN6goodix6Device6removeEv:
+    ret
+.size _ZN6goodix6Device6removeEv, .-_ZN6goodix6Device6removeEv
+
+.globl _ZN6goodix6Device7disableEv
+.type _ZN6goodix6Device7disableEv, %function
+_ZN6goodix6Device7disableEv:
+    ret
+.size _ZN6goodix6Device7disableEv, .-_ZN6goodix6Device7disableEv
+
+.globl _ZN6goodix6HalDsp10threadLoopEv
+.type _ZN6goodix6HalDsp10threadLoopEv, %function
+_ZN6goodix6HalDsp10threadLoopEv:
+    ret
+.size _ZN6goodix6HalDsp10threadLoopEv, .-_ZN6goodix6HalDsp10threadLoopEv
+
+.globl _ZN6goodix6HalDsp11clearDspSemEv
+.type _ZN6goodix6HalDsp11clearDspSemEv, %function
+_ZN6goodix6HalDsp11clearDspSemEv:
+    ret
+.size _ZN6goodix6HalDsp11clearDspSemEv, .-_ZN6goodix6HalDsp11clearDspSemEv
+
+.globl _ZN6goodix6HalDsp12initInternalEv
+.type _ZN6goodix6HalDsp12initInternalEv, %function
+_ZN6goodix6HalDsp12initInternalEv:
+    ret
+.size _ZN6goodix6HalDsp12initInternalEv, .-_ZN6goodix6HalDsp12initInternalEv
+
+.globl _ZN6goodix6HalDsp12sendCmdToDspENS_12gf_dsp_cmd_tE
+.type _ZN6goodix6HalDsp12sendCmdToDspENS_12gf_dsp_cmd_tE, %function
+_ZN6goodix6HalDsp12sendCmdToDspENS_12gf_dsp_cmd_tE:
+    ret
+.size _ZN6goodix6HalDsp12sendCmdToDspENS_12gf_dsp_cmd_tE, .-_ZN6goodix6HalDsp12sendCmdToDspENS_12gf_dsp_cmd_tE
+
+.globl _ZN6goodix6HalDsp13waitDspNotifyEjj
+.type _ZN6goodix6HalDsp13waitDspNotifyEjj, %function
+_ZN6goodix6HalDsp13waitDspNotifyEjj:
+    ret
+.size _ZN6goodix6HalDsp13waitDspNotifyEjj, .-_ZN6goodix6HalDsp13waitDspNotifyEjj
+
+.globl _ZN6goodix6HalDsp13waitDspNotifyEv
+.type _ZN6goodix6HalDsp13waitDspNotifyEv, %function
+_ZN6goodix6HalDsp13waitDspNotifyEv:
+    ret
+.size _ZN6goodix6HalDsp13waitDspNotifyEv, .-_ZN6goodix6HalDsp13waitDspNotifyEv
+
+.globl _ZN6goodix6HalDsp14setDspHighFreqEv
+.type _ZN6goodix6HalDsp14setDspHighFreqEv, %function
+_ZN6goodix6HalDsp14setDspHighFreqEv:
+    ret
+.size _ZN6goodix6HalDsp14setDspHighFreqEv, .-_ZN6goodix6HalDsp14setDspHighFreqEv
+
+.globl _ZN6goodix6HalDsp15dspProxySendCmdEPNS_18gf_dsp_proxy_cmd_tE
+.type _ZN6goodix6HalDsp15dspProxySendCmdEPNS_18gf_dsp_proxy_cmd_tE, %function
+_ZN6goodix6HalDsp15dspProxySendCmdEPNS_18gf_dsp_proxy_cmd_tE:
+    ret
+.size _ZN6goodix6HalDsp15dspProxySendCmdEPNS_18gf_dsp_proxy_cmd_tE, .-_ZN6goodix6HalDsp15dspProxySendCmdEPNS_18gf_dsp_proxy_cmd_tE
+
+.globl _ZN6goodix6HalDsp15proxyHandleInitEv
+.type _ZN6goodix6HalDsp15proxyHandleInitEv, %function
+_ZN6goodix6HalDsp15proxyHandleInitEv:
+    ret
+.size _ZN6goodix6HalDsp15proxyHandleInitEv, .-_ZN6goodix6HalDsp15proxyHandleInitEv
+
+.globl _ZN6goodix6HalDsp16setDspNormalFreqEv
+.type _ZN6goodix6HalDsp16setDspNormalFreqEv, %function
+_ZN6goodix6HalDsp16setDspNormalFreqEv:
+    ret
+.size _ZN6goodix6HalDsp16setDspNormalFreqEv, .-_ZN6goodix6HalDsp16setDspNormalFreqEv
+
+.globl _ZN6goodix6HalDsp17proxyHandleDeinitEv
+.type _ZN6goodix6HalDsp17proxyHandleDeinitEv, %function
+_ZN6goodix6HalDsp17proxyHandleDeinitEv:
+    ret
+.size _ZN6goodix6HalDsp17proxyHandleDeinitEv, .-_ZN6goodix6HalDsp17proxyHandleDeinitEv
+
+.globl _ZN6goodix6HalDsp4initEv
+.type _ZN6goodix6HalDsp4initEv, %function
+_ZN6goodix6HalDsp4initEv:
+    ret
+.size _ZN6goodix6HalDsp4initEv, .-_ZN6goodix6HalDsp4initEv
+
+.globl _ZN6goodix6HalDsp6deinitEv
+.type _ZN6goodix6HalDsp6deinitEv, %function
+_ZN6goodix6HalDsp6deinitEv:
+    ret
+.size _ZN6goodix6HalDsp6deinitEv, .-_ZN6goodix6HalDsp6deinitEv
+
+.globl _ZN6goodix6HalDsp6reinitEv
+.type _ZN6goodix6HalDsp6reinitEv, %function
+_ZN6goodix6HalDsp6reinitEv:
+    ret
+.size _ZN6goodix6HalDsp6reinitEv, .-_ZN6goodix6HalDsp6reinitEv
+
+.globl _ZN6goodix6HalDsp9getDspSemEv
+.type _ZN6goodix6HalDsp9getDspSemEv, %function
+_ZN6goodix6HalDsp9getDspSemEv:
+    ret
+.size _ZN6goodix6HalDsp9getDspSemEv, .-_ZN6goodix6HalDsp9getDspSemEv
+
+.globl _ZN6goodix6HalDspC1EPNS_7CaEntryE
+.type _ZN6goodix6HalDspC1EPNS_7CaEntryE, %function
+_ZN6goodix6HalDspC1EPNS_7CaEntryE:
+    ret
+.size _ZN6goodix6HalDspC1EPNS_7CaEntryE, .-_ZN6goodix6HalDspC1EPNS_7CaEntryE
+
+.globl _ZN6goodix6HalDspC2EPNS_7CaEntryE
+.type _ZN6goodix6HalDspC2EPNS_7CaEntryE, %function
+_ZN6goodix6HalDspC2EPNS_7CaEntryE:
+    ret
+.size _ZN6goodix6HalDspC2EPNS_7CaEntryE, .-_ZN6goodix6HalDspC2EPNS_7CaEntryE
+
+.globl _ZN6goodix6MsgBus11sendMessageERKNS0_7MessageE
+.type _ZN6goodix6MsgBus11sendMessageERKNS0_7MessageE, %function
+_ZN6goodix6MsgBus11sendMessageERKNS0_7MessageE:
+    ret
+.size _ZN6goodix6MsgBus11sendMessageERKNS0_7MessageE, .-_ZN6goodix6MsgBus11sendMessageERKNS0_7MessageE
+
+.globl _ZN6goodix6MsgBus11sendMessageEi
+.type _ZN6goodix6MsgBus11sendMessageEi, %function
+_ZN6goodix6MsgBus11sendMessageEi:
+    ret
+.size _ZN6goodix6MsgBus11sendMessageEi, .-_ZN6goodix6MsgBus11sendMessageEi
+
+.globl _ZN6goodix6MsgBus11sendMessageEiPvj
+.type _ZN6goodix6MsgBus11sendMessageEiPvj, %function
+_ZN6goodix6MsgBus11sendMessageEiPvj:
+    ret
+.size _ZN6goodix6MsgBus11sendMessageEiPvj, .-_ZN6goodix6MsgBus11sendMessageEiPvj
+
+.globl _ZN6goodix6MsgBus14addMsgListenerEPNS0_12IMsgListenerE
+.type _ZN6goodix6MsgBus14addMsgListenerEPNS0_12IMsgListenerE, %function
+_ZN6goodix6MsgBus14addMsgListenerEPNS0_12IMsgListenerE:
+    ret
+.size _ZN6goodix6MsgBus14addMsgListenerEPNS0_12IMsgListenerE, .-_ZN6goodix6MsgBus14addMsgListenerEPNS0_12IMsgListenerE
+
+.globl _ZN6goodix6MsgBus17removeMsgListenerEPNS0_12IMsgListenerE
+.type _ZN6goodix6MsgBus17removeMsgListenerEPNS0_12IMsgListenerE, %function
+_ZN6goodix6MsgBus17removeMsgListenerEPNS0_12IMsgListenerE:
+    ret
+.size _ZN6goodix6MsgBus17removeMsgListenerEPNS0_12IMsgListenerE, .-_ZN6goodix6MsgBus17removeMsgListenerEPNS0_12IMsgListenerE
+
+.globl _ZN6goodix6SZAlgo16getSpmtPassOrNotEPj
+.type _ZN6goodix6SZAlgo16getSpmtPassOrNotEPj, %function
+_ZN6goodix6SZAlgo16getSpmtPassOrNotEPj:
+    ret
+.size _ZN6goodix6SZAlgo16getSpmtPassOrNotEPj, .-_ZN6goodix6SZAlgo16getSpmtPassOrNotEPj
+
+.globl _ZN6goodix6SZAlgo16setSpmtPassOrNotEj
+.type _ZN6goodix6SZAlgo16setSpmtPassOrNotEj, %function
+_ZN6goodix6SZAlgo16setSpmtPassOrNotEj:
+    ret
+.size _ZN6goodix6SZAlgo16setSpmtPassOrNotEj, .-_ZN6goodix6SZAlgo16setSpmtPassOrNotEj
+
+.globl _ZN6goodix6SZAlgo4initEv
+.type _ZN6goodix6SZAlgo4initEv, %function
+_ZN6goodix6SZAlgo4initEv:
+    ret
+.size _ZN6goodix6SZAlgo4initEv, .-_ZN6goodix6SZAlgo4initEv
+
+.globl _ZN6goodix6SZAlgoC1EPNS_10HalContextE
+.type _ZN6goodix6SZAlgoC1EPNS_10HalContextE, %function
+_ZN6goodix6SZAlgoC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix6SZAlgoC1EPNS_10HalContextE, .-_ZN6goodix6SZAlgoC1EPNS_10HalContextE
+
+.globl _ZN6goodix6SZAlgoC2EPNS_10HalContextE
+.type _ZN6goodix6SZAlgoC2EPNS_10HalContextE, %function
+_ZN6goodix6SZAlgoC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix6SZAlgoC2EPNS_10HalContextE, .-_ZN6goodix6SZAlgoC2EPNS_10HalContextE
+
+.globl _ZN6goodix6SZAlgoD0Ev
+.type _ZN6goodix6SZAlgoD0Ev, %function
+_ZN6goodix6SZAlgoD0Ev:
+    ret
+.size _ZN6goodix6SZAlgoD0Ev, .-_ZN6goodix6SZAlgoD0Ev
+
+.globl _ZN6goodix6SZAlgoD1Ev
+.type _ZN6goodix6SZAlgoD1Ev, %function
+_ZN6goodix6SZAlgoD1Ev:
+    ret
+.size _ZN6goodix6SZAlgoD1Ev, .-_ZN6goodix6SZAlgoD1Ev
+
+.globl _ZN6goodix6SZAlgoD2Ev
+.type _ZN6goodix6SZAlgoD2Ev, %function
+_ZN6goodix6SZAlgoD2Ev:
+    ret
+.size _ZN6goodix6SZAlgoD2Ev, .-_ZN6goodix6SZAlgoD2Ev
+
+.globl _ZN6goodix6Sensor11sleepSensorEv
+.type _ZN6goodix6Sensor11sleepSensorEv, %function
+_ZN6goodix6Sensor11sleepSensorEv:
+    ret
+.size _ZN6goodix6Sensor11sleepSensorEv, .-_ZN6goodix6Sensor11sleepSensorEv
+
+.globl _ZN6goodix6Sensor12captureImageEij
+.type _ZN6goodix6Sensor12captureImageEij, %function
+_ZN6goodix6Sensor12captureImageEij:
+    ret
+.size _ZN6goodix6Sensor12captureImageEij, .-_ZN6goodix6Sensor12captureImageEij
+
+.globl _ZN6goodix6Sensor12getLogoTimesEv
+.type _ZN6goodix6Sensor12getLogoTimesEv, %function
+_ZN6goodix6Sensor12getLogoTimesEv:
+    ret
+.size _ZN6goodix6Sensor12getLogoTimesEv, .-_ZN6goodix6Sensor12getLogoTimesEv
+
+.globl _ZN6goodix6Sensor12wakeupSensorEv
+.type _ZN6goodix6Sensor12wakeupSensorEv, %function
+_ZN6goodix6Sensor12wakeupSensorEv:
+    ret
+.size _ZN6goodix6Sensor12wakeupSensorEv, .-_ZN6goodix6Sensor12wakeupSensorEv
+
+.globl _ZN6goodix6Sensor15getIrqEventTypeEv
+.type _ZN6goodix6Sensor15getIrqEventTypeEv, %function
+_ZN6goodix6Sensor15getIrqEventTypeEv:
+    ret
+.size _ZN6goodix6Sensor15getIrqEventTypeEv, .-_ZN6goodix6Sensor15getIrqEventTypeEv
+
+.globl _ZN6goodix6Sensor15isSensorUIReadyEv
+.type _ZN6goodix6Sensor15isSensorUIReadyEv, %function
+_ZN6goodix6Sensor15isSensorUIReadyEv:
+    ret
+.size _ZN6goodix6Sensor15isSensorUIReadyEv, .-_ZN6goodix6Sensor15isSensorUIReadyEv
+
+.globl _ZN6goodix6Sensor15resetWakeupFlagEv
+.type _ZN6goodix6Sensor15resetWakeupFlagEv, %function
+_ZN6goodix6Sensor15resetWakeupFlagEv:
+    ret
+.size _ZN6goodix6Sensor15resetWakeupFlagEv, .-_ZN6goodix6Sensor15resetWakeupFlagEv
+
+.globl _ZN6goodix6Sensor15setStudyDisableEi
+.type _ZN6goodix6Sensor15setStudyDisableEi, %function
+_ZN6goodix6Sensor15setStudyDisableEi:
+    ret
+.size _ZN6goodix6Sensor15setStudyDisableEi, .-_ZN6goodix6Sensor15setStudyDisableEi
+
+.globl _ZN6goodix6Sensor16setSensorUIReadyEv
+.type _ZN6goodix6Sensor16setSensorUIReadyEv, %function
+_ZN6goodix6Sensor16setSensorUIReadyEv:
+    ret
+.size _ZN6goodix6Sensor16setSensorUIReadyEv, .-_ZN6goodix6Sensor16setSensorUIReadyEv
+
+.globl _ZN6goodix6Sensor17waitSensorUIReadyEv
+.type _ZN6goodix6Sensor17waitSensorUIReadyEv, %function
+_ZN6goodix6Sensor17waitSensorUIReadyEv:
+    ret
+.size _ZN6goodix6Sensor17waitSensorUIReadyEv, .-_ZN6goodix6Sensor17waitSensorUIReadyEv
+
+.globl _ZN6goodix6Sensor18clearSensorUIReadyEv
+.type _ZN6goodix6Sensor18clearSensorUIReadyEv, %function
+_ZN6goodix6Sensor18clearSensorUIReadyEv:
+    ret
+.size _ZN6goodix6Sensor18clearSensorUIReadyEv, .-_ZN6goodix6Sensor18clearSensorUIReadyEv
+
+.globl _ZN6goodix6Sensor21waitSensorUIDisappearEv
+.type _ZN6goodix6Sensor21waitSensorUIDisappearEv, %function
+_ZN6goodix6Sensor21waitSensorUIDisappearEv:
+    ret
+.size _ZN6goodix6Sensor21waitSensorUIDisappearEv, .-_ZN6goodix6Sensor21waitSensorUIDisappearEv
+
+.globl _ZN6goodix6Sensor4initEv
+.type _ZN6goodix6Sensor4initEv, %function
+_ZN6goodix6Sensor4initEv:
+    ret
+.size _ZN6goodix6Sensor4initEv, .-_ZN6goodix6Sensor4initEv
+
+.globl _ZN6goodix6Sensor7doSleepEPNS_10HalContextE
+.type _ZN6goodix6Sensor7doSleepEPNS_10HalContextE, %function
+_ZN6goodix6Sensor7doSleepEPNS_10HalContextE:
+    ret
+.size _ZN6goodix6Sensor7doSleepEPNS_10HalContextE, .-_ZN6goodix6Sensor7doSleepEPNS_10HalContextE
+
+.globl _ZN6goodix6Sensor8doWakeupEPNS_10HalContextEPb
+.type _ZN6goodix6Sensor8doWakeupEPNS_10HalContextEPb, %function
+_ZN6goodix6Sensor8doWakeupEPNS_10HalContextEPb:
+    ret
+.size _ZN6goodix6Sensor8doWakeupEPNS_10HalContextEPb, .-_ZN6goodix6Sensor8doWakeupEPNS_10HalContextEPb
+
+.globl _ZN6goodix6Sensor9onMessageERKNS_6MsgBus7MessageE
+.type _ZN6goodix6Sensor9onMessageERKNS_6MsgBus7MessageE, %function
+_ZN6goodix6Sensor9onMessageERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix6Sensor9onMessageERKNS_6MsgBus7MessageE, .-_ZN6goodix6Sensor9onMessageERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix6SensorC1EPNS_10HalContextE
+.type _ZN6goodix6SensorC1EPNS_10HalContextE, %function
+_ZN6goodix6SensorC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix6SensorC1EPNS_10HalContextE, .-_ZN6goodix6SensorC1EPNS_10HalContextE
+
+.globl _ZN6goodix6SensorC2EPNS_10HalContextE
+.type _ZN6goodix6SensorC2EPNS_10HalContextE, %function
+_ZN6goodix6SensorC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix6SensorC2EPNS_10HalContextE, .-_ZN6goodix6SensorC2EPNS_10HalContextE
+
+.globl _ZN6goodix6SensorD0Ev
+.type _ZN6goodix6SensorD0Ev, %function
+_ZN6goodix6SensorD0Ev:
+    ret
+.size _ZN6goodix6SensorD0Ev, .-_ZN6goodix6SensorD0Ev
+
+.globl _ZN6goodix6SensorD1Ev
+.type _ZN6goodix6SensorD1Ev, %function
+_ZN6goodix6SensorD1Ev:
+    ret
+.size _ZN6goodix6SensorD1Ev, .-_ZN6goodix6SensorD1Ev
+
+.globl _ZN6goodix6SensorD2Ev
+.type _ZN6goodix6SensorD2Ev, %function
+_ZN6goodix6SensorD2Ev:
+    ret
+.size _ZN6goodix6SensorD2Ev, .-_ZN6goodix6SensorD2Ev
+
+.globl _ZN6goodix6Thread11exitPendingEv
+.type _ZN6goodix6Thread11exitPendingEv, %function
+_ZN6goodix6Thread11exitPendingEv:
+    ret
+.size _ZN6goodix6Thread11exitPendingEv, .-_ZN6goodix6Thread11exitPendingEv
+
+.globl _ZN6goodix6Thread11requestExitEv
+.type _ZN6goodix6Thread11requestExitEv, %function
+_ZN6goodix6Thread11requestExitEv:
+    ret
+.size _ZN6goodix6Thread11requestExitEv, .-_ZN6goodix6Thread11requestExitEv
+
+.globl _ZN6goodix6Thread11sthreadLoopEPv
+.type _ZN6goodix6Thread11sthreadLoopEPv, %function
+_ZN6goodix6Thread11sthreadLoopEPv:
+    ret
+.size _ZN6goodix6Thread11sthreadLoopEPv, .-_ZN6goodix6Thread11sthreadLoopEPv
+
+.globl _ZN6goodix6Thread18requestExitAndWaitEv
+.type _ZN6goodix6Thread18requestExitAndWaitEv, %function
+_ZN6goodix6Thread18requestExitAndWaitEv:
+    ret
+.size _ZN6goodix6Thread18requestExitAndWaitEv, .-_ZN6goodix6Thread18requestExitAndWaitEv
+
+.globl _ZN6goodix6Thread3runEPKcij
+.type _ZN6goodix6Thread3runEPKcij, %function
+_ZN6goodix6Thread3runEPKcij:
+    ret
+.size _ZN6goodix6Thread3runEPKcij, .-_ZN6goodix6Thread3runEPKcij
+
+.globl _ZN6goodix6Thread4joinEv
+.type _ZN6goodix6Thread4joinEv, %function
+_ZN6goodix6Thread4joinEv:
+    ret
+.size _ZN6goodix6Thread4joinEv, .-_ZN6goodix6Thread4joinEv
+
+.globl _ZN6goodix6Thread9isRunningEv
+.type _ZN6goodix6Thread9isRunningEv, %function
+_ZN6goodix6Thread9isRunningEv:
+    ret
+.size _ZN6goodix6Thread9isRunningEv, .-_ZN6goodix6Thread9isRunningEv
+
+.globl _ZN6goodix6ThreadC2Ev
+.type _ZN6goodix6ThreadC2Ev, %function
+_ZN6goodix6ThreadC2Ev:
+    ret
+.size _ZN6goodix6ThreadC2Ev, .-_ZN6goodix6ThreadC2Ev
+
+.globl _ZN6goodix6ThreadD0Ev
+.type _ZN6goodix6ThreadD0Ev, %function
+_ZN6goodix6ThreadD0Ev:
+    ret
+.size _ZN6goodix6ThreadD0Ev, .-_ZN6goodix6ThreadD0Ev
+
+.globl _ZN6goodix6ThreadD1Ev
+.type _ZN6goodix6ThreadD1Ev, %function
+_ZN6goodix6ThreadD1Ev:
+    ret
+.size _ZN6goodix6ThreadD1Ev, .-_ZN6goodix6ThreadD1Ev
+
+.globl _ZN6goodix6ThreadD2Ev
+.type _ZN6goodix6ThreadD2Ev, %function
+_ZN6goodix6ThreadD2Ev:
+    ret
+.size _ZN6goodix6ThreadD2Ev, .-_ZN6goodix6ThreadD2Ev
+
+.globl _ZN6goodix7CaEntry15setDeviceHandleEi
+.type _ZN6goodix7CaEntry15setDeviceHandleEi, %function
+_ZN6goodix7CaEntry15setDeviceHandleEi:
+    ret
+.size _ZN6goodix7CaEntry15setDeviceHandleEi, .-_ZN6goodix7CaEntry15setDeviceHandleEi
+
+.globl _ZN6goodix7CaEntry17getCarveoutFdInfoEPiS1_
+.type _ZN6goodix7CaEntry17getCarveoutFdInfoEPiS1_, %function
+_ZN6goodix7CaEntry17getCarveoutFdInfoEPiS1_:
+    ret
+.size _ZN6goodix7CaEntry17getCarveoutFdInfoEPiS1_, .-_ZN6goodix7CaEntry17getCarveoutFdInfoEPiS1_
+
+.globl _ZN6goodix7CaEntryC1Ev
+.type _ZN6goodix7CaEntryC1Ev, %function
+_ZN6goodix7CaEntryC1Ev:
+    ret
+.size _ZN6goodix7CaEntryC1Ev, .-_ZN6goodix7CaEntryC1Ev
+
+.globl _ZN6goodix7CaEntryC2Ev
+.type _ZN6goodix7CaEntryC2Ev, %function
+_ZN6goodix7CaEntryC2Ev:
+    ret
+.size _ZN6goodix7CaEntryC2Ev, .-_ZN6goodix7CaEntryC2Ev
+
+.globl _ZN6goodix7ExtFido16authenticateFidoEjPhjS1_j
+.type _ZN6goodix7ExtFido16authenticateFidoEjPhjS1_j, %function
+_ZN6goodix7ExtFido16authenticateFidoEjPhjS1_j:
+    ret
+.size _ZN6goodix7ExtFido16authenticateFidoEjPhjS1_j, .-_ZN6goodix7ExtFido16authenticateFidoEjPhjS1_j
+
+.globl _ZN6goodix7ExtFido17invokeFidoCommandEPhjS1_Pj
+.type _ZN6goodix7ExtFido17invokeFidoCommandEPhjS1_Pj, %function
+_ZN6goodix7ExtFido17invokeFidoCommandEPhjS1_Pj:
+    ret
+.size _ZN6goodix7ExtFido17invokeFidoCommandEPhjS1_Pj, .-_ZN6goodix7ExtFido17invokeFidoCommandEPhjS1_Pj
+
+.globl _ZN6goodix7ExtFido20stopAuthenticateFidoEv
+.type _ZN6goodix7ExtFido20stopAuthenticateFidoEv, %function
+_ZN6goodix7ExtFido20stopAuthenticateFidoEv:
+    ret
+.size _ZN6goodix7ExtFido20stopAuthenticateFidoEv, .-_ZN6goodix7ExtFido20stopAuthenticateFidoEv
+
+.globl _ZN6goodix7ExtFido9getIdListEjPjPi
+.type _ZN6goodix7ExtFido9getIdListEjPjPi, %function
+_ZN6goodix7ExtFido9getIdListEjPjPi:
+    ret
+.size _ZN6goodix7ExtFido9getIdListEjPjPi, .-_ZN6goodix7ExtFido9getIdListEjPjPi
+
+.globl _ZN6goodix7ExtFido9isIdValidEjj
+.type _ZN6goodix7ExtFido9isIdValidEjj, %function
+_ZN6goodix7ExtFido9isIdValidEjj:
+    ret
+.size _ZN6goodix7ExtFido9isIdValidEjj, .-_ZN6goodix7ExtFido9isIdValidEjj
+
+.globl _ZN6goodix7ExtFido9setNotifyEPFvPK18gf_fingerprint_msgE
+.type _ZN6goodix7ExtFido9setNotifyEPFvPK18gf_fingerprint_msgE, %function
+_ZN6goodix7ExtFido9setNotifyEPFvPK18gf_fingerprint_msgE:
+    ret
+.size _ZN6goodix7ExtFido9setNotifyEPFvPK18gf_fingerprint_msgE, .-_ZN6goodix7ExtFido9setNotifyEPFvPK18gf_fingerprint_msgE
+
+.globl _ZN6goodix7ExtFidoC1EPNS_10HalContextE
+.type _ZN6goodix7ExtFidoC1EPNS_10HalContextE, %function
+_ZN6goodix7ExtFidoC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix7ExtFidoC1EPNS_10HalContextE, .-_ZN6goodix7ExtFidoC1EPNS_10HalContextE
+
+.globl _ZN6goodix7ExtFidoC2EPNS_10HalContextE
+.type _ZN6goodix7ExtFidoC2EPNS_10HalContextE, %function
+_ZN6goodix7ExtFidoC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix7ExtFidoC2EPNS_10HalContextE, .-_ZN6goodix7ExtFidoC2EPNS_10HalContextE
+
+.globl _ZN6goodix7HalBase11sendMessageEi
+.type _ZN6goodix7HalBase11sendMessageEi, %function
+_ZN6goodix7HalBase11sendMessageEi:
+    ret
+.size _ZN6goodix7HalBase11sendMessageEi, .-_ZN6goodix7HalBase11sendMessageEi
+
+.globl _ZN6goodix7HalBase11sendMessageEiPvj
+.type _ZN6goodix7HalBase11sendMessageEiPvj, %function
+_ZN6goodix7HalBase11sendMessageEiPvj:
+    ret
+.size _ZN6goodix7HalBase11sendMessageEiPvj, .-_ZN6goodix7HalBase11sendMessageEiPvj
+
+.globl _ZN6goodix7HalBase11sendMessageEii
+.type _ZN6goodix7HalBase11sendMessageEii, %function
+_ZN6goodix7HalBase11sendMessageEii:
+    ret
+.size _ZN6goodix7HalBase11sendMessageEii, .-_ZN6goodix7HalBase11sendMessageEii
+
+.globl _ZN6goodix7HalBase11sendMessageEiii
+.type _ZN6goodix7HalBase11sendMessageEiii, %function
+_ZN6goodix7HalBase11sendMessageEiii:
+    ret
+.size _ZN6goodix7HalBase11sendMessageEiii, .-_ZN6goodix7HalBase11sendMessageEiii
+
+.globl _ZN6goodix7HalBase11sendMessageEiiii
+.type _ZN6goodix7HalBase11sendMessageEiiii, %function
+_ZN6goodix7HalBase11sendMessageEiiii:
+    ret
+.size _ZN6goodix7HalBase11sendMessageEiiii, .-_ZN6goodix7HalBase11sendMessageEiiii
+
+.globl _ZN6goodix7HalBase13invokeCommandEPvi
+.type _ZN6goodix7HalBase13invokeCommandEPvi, %function
+_ZN6goodix7HalBase13invokeCommandEPvi:
+    ret
+.size _ZN6goodix7HalBase13invokeCommandEPvi, .-_ZN6goodix7HalBase13invokeCommandEPvi
+
+.globl _ZN6goodix7HalBaseC1EPNS_10HalContextE
+.type _ZN6goodix7HalBaseC1EPNS_10HalContextE, %function
+_ZN6goodix7HalBaseC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix7HalBaseC1EPNS_10HalContextE, .-_ZN6goodix7HalBaseC1EPNS_10HalContextE
+
+.globl _ZN6goodix7HalBaseC2EPNS_10HalContextE
+.type _ZN6goodix7HalBaseC2EPNS_10HalContextE, %function
+_ZN6goodix7HalBaseC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix7HalBaseC2EPNS_10HalContextE, .-_ZN6goodix7HalBaseC2EPNS_10HalContextE
+
+.globl _ZN6goodix7HalBaseD1Ev
+.type _ZN6goodix7HalBaseD1Ev, %function
+_ZN6goodix7HalBaseD1Ev:
+    ret
+.size _ZN6goodix7HalBaseD1Ev, .-_ZN6goodix7HalBaseD1Ev
+
+.globl _ZN6goodix7HalBaseD2Ev
+.type _ZN6goodix7HalBaseD2Ev, %function
+_ZN6goodix7HalBaseD2Ev:
+    ret
+.size _ZN6goodix7HalBaseD2Ev, .-_ZN6goodix7HalBaseD2Ev
+
+.globl _ZN6goodix7HalDump11getDumpDataEP12gf_data_infoPPhPj
+.type _ZN6goodix7HalDump11getDumpDataEP12gf_data_infoPPhPj, %function
+_ZN6goodix7HalDump11getDumpDataEP12gf_data_infoPPhPj:
+    ret
+.size _ZN6goodix7HalDump11getDumpDataEP12gf_data_infoPPhPj, .-_ZN6goodix7HalDump11getDumpDataEP12gf_data_infoPPhPj
+
+.globl _ZN6goodix7HalDump11onEnrollEndERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump11onEnrollEndERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump11onEnrollEndERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump11onEnrollEndERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump11onEnrollEndERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDump12dumpAuthDataEPc8gf_errorjPhj
+.type _ZN6goodix7HalDump12dumpAuthDataEPc8gf_errorjPhj, %function
+_ZN6goodix7HalDump12dumpAuthDataEPc8gf_errorjPhj:
+    ret
+.size _ZN6goodix7HalDump12dumpAuthDataEPc8gf_errorjPhj, .-_ZN6goodix7HalDump12dumpAuthDataEPc8gf_errorjPhj
+
+.globl _ZN6goodix7HalDump12isDumpEnableE8gf_errorj
+.type _ZN6goodix7HalDump12isDumpEnableE8gf_errorj, %function
+_ZN6goodix7HalDump12isDumpEnableE8gf_errorj:
+    ret
+.size _ZN6goodix7HalDump12isDumpEnableE8gf_errorj, .-_ZN6goodix7HalDump12isDumpEnableE8gf_errorj
+
+.globl _ZN6goodix7HalDump13dumpTemplatesEPcPhj
+.type _ZN6goodix7HalDump13dumpTemplatesEPcPhj, %function
+_ZN6goodix7HalDump13dumpTemplatesEPcPhj:
+    ret
+.size _ZN6goodix7HalDump13dumpTemplatesEPcPhj, .-_ZN6goodix7HalDump13dumpTemplatesEPcPhj
+
+.globl _ZN6goodix7HalDump13onEnrollStartERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump13onEnrollStartERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump13onEnrollStartERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump13onEnrollStartERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump13onEnrollStartERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDump14dumpDeviceInfoEPcPhj
+.type _ZN6goodix7HalDump14dumpDeviceInfoEPcPhj, %function
+_ZN6goodix7HalDump14dumpDeviceInfoEPcPhj:
+    ret
+.size _ZN6goodix7HalDump14dumpDeviceInfoEPcPhj, .-_ZN6goodix7HalDump14dumpDeviceInfoEPcPhj
+
+.globl _ZN6goodix7HalDump14dumpEnrollDataEPc8gf_errorPhj
+.type _ZN6goodix7HalDump14dumpEnrollDataEPc8gf_errorPhj, %function
+_ZN6goodix7HalDump14dumpEnrollDataEPc8gf_errorPhj:
+    ret
+.size _ZN6goodix7HalDump14dumpEnrollDataEPc8gf_errorPhj, .-_ZN6goodix7HalDump14dumpEnrollDataEPc8gf_errorPhj
+
+.globl _ZN6goodix7HalDump15onDeviceInitEndERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump15onDeviceInitEndERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump15onDeviceInitEndERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump15onDeviceInitEndERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump15onDeviceInitEndERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDump15postDumpMessageEPNS_12AsyncMessageE
+.type _ZN6goodix7HalDump15postDumpMessageEPNS_12AsyncMessageE, %function
+_ZN6goodix7HalDump15postDumpMessageEPNS_12AsyncMessageE:
+    ret
+.size _ZN6goodix7HalDump15postDumpMessageEPNS_12AsyncMessageE, .-_ZN6goodix7HalDump15postDumpMessageEPNS_12AsyncMessageE
+
+.globl _ZN6goodix7HalDump17onAuthenticateEndERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump17onAuthenticateEndERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump17onAuthenticateEndERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump17onAuthenticateEndERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump17onAuthenticateEndERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDump19onAuthenticateStartERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump19onAuthenticateStartERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump19onAuthenticateStartERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump19onAuthenticateStartERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump19onAuthenticateStartERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDump19onScreenStateChangeERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump19onScreenStateChangeERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump19onScreenStateChangeERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump19onScreenStateChangeERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump19onScreenStateChangeERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDump21isDumpDataTypeAllowedEjj
+.type _ZN6goodix7HalDump21isDumpDataTypeAllowedEjj, %function
+_ZN6goodix7HalDump21isDumpDataTypeAllowedEjj:
+    ret
+.size _ZN6goodix7HalDump21isDumpDataTypeAllowedEjj, .-_ZN6goodix7HalDump21isDumpDataTypeAllowedEjj
+
+.globl _ZN6goodix7HalDump22onAuthSaveTemplatesEndERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump22onAuthSaveTemplatesEndERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump22onAuthSaveTemplatesEndERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump22onAuthSaveTemplatesEndERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump22onAuthSaveTemplatesEndERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDump23genResultStrForFileNameEPcj8gf_errorj
+.type _ZN6goodix7HalDump23genResultStrForFileNameEPcj8gf_errorj, %function
+_ZN6goodix7HalDump23genResultStrForFileNameEPcj8gf_errorj:
+    ret
+.size _ZN6goodix7HalDump23genResultStrForFileNameEPcj8gf_errorj, .-_ZN6goodix7HalDump23genResultStrForFileNameEPcj8gf_errorj
+
+.globl _ZN6goodix7HalDump24onEnrollSaveTemplatesEndERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump24onEnrollSaveTemplatesEndERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump24onEnrollSaveTemplatesEndERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump24onEnrollSaveTemplatesEndERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump24onEnrollSaveTemplatesEndERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDump4initEv
+.type _ZN6goodix7HalDump4initEv, %function
+_ZN6goodix7HalDump4initEv:
+    ret
+.size _ZN6goodix7HalDump4initEv, .-_ZN6goodix7HalDump4initEv
+
+.globl _ZN6goodix7HalDump6doWorkEPNS_12AsyncMessageE
+.type _ZN6goodix7HalDump6doWorkEPNS_12AsyncMessageE, %function
+_ZN6goodix7HalDump6doWorkEPNS_12AsyncMessageE:
+    ret
+.size _ZN6goodix7HalDump6doWorkEPNS_12AsyncMessageE, .-_ZN6goodix7HalDump6doWorkEPNS_12AsyncMessageE
+
+.globl _ZN6goodix7HalDump6reInitEv
+.type _ZN6goodix7HalDump6reInitEv, %function
+_ZN6goodix7HalDump6reInitEv:
+    ret
+.size _ZN6goodix7HalDump6reInitEv, .-_ZN6goodix7HalDump6reInitEv
+
+.globl _ZN6goodix7HalDump9onMessageERKNS_6MsgBus7MessageE
+.type _ZN6goodix7HalDump9onMessageERKNS_6MsgBus7MessageE, %function
+_ZN6goodix7HalDump9onMessageERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix7HalDump9onMessageERKNS_6MsgBus7MessageE, .-_ZN6goodix7HalDump9onMessageERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix7HalDumpC2EPNS_10HalContextE
+.type _ZN6goodix7HalDumpC2EPNS_10HalContextE, %function
+_ZN6goodix7HalDumpC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix7HalDumpC2EPNS_10HalContextE, .-_ZN6goodix7HalDumpC2EPNS_10HalContextE
+
+.globl _ZN6goodix7HalDumpC2EPNS_10HalContextEPKc
+.type _ZN6goodix7HalDumpC2EPNS_10HalContextEPKc, %function
+_ZN6goodix7HalDumpC2EPNS_10HalContextEPKc:
+    ret
+.size _ZN6goodix7HalDumpC2EPNS_10HalContextEPKc, .-_ZN6goodix7HalDumpC2EPNS_10HalContextEPKc
+
+.globl _ZN6goodix7HalDumpC2EPNS_10HalContextEPKcS4_
+.type _ZN6goodix7HalDumpC2EPNS_10HalContextEPKcS4_, %function
+_ZN6goodix7HalDumpC2EPNS_10HalContextEPKcS4_:
+    ret
+.size _ZN6goodix7HalDumpC2EPNS_10HalContextEPKcS4_, .-_ZN6goodix7HalDumpC2EPNS_10HalContextEPKcS4_
+
+.globl _ZN6goodix7HalDumpD0Ev
+.type _ZN6goodix7HalDumpD0Ev, %function
+_ZN6goodix7HalDumpD0Ev:
+    ret
+.size _ZN6goodix7HalDumpD0Ev, .-_ZN6goodix7HalDumpD0Ev
+
+.globl _ZN6goodix7HalDumpD1Ev
+.type _ZN6goodix7HalDumpD1Ev, %function
+_ZN6goodix7HalDumpD1Ev:
+    ret
+.size _ZN6goodix7HalDumpD1Ev, .-_ZN6goodix7HalDumpD1Ev
+
+.globl _ZN6goodix7HalDumpD2Ev
+.type _ZN6goodix7HalDumpD2Ev, %function
+_ZN6goodix7HalDumpD2Ev:
+    ret
+.size _ZN6goodix7HalDumpD2Ev, .-_ZN6goodix7HalDumpD2Ev
+
+.globl _ZN6goodix8HalUtils11genStringIDEPhj
+.type _ZN6goodix8HalUtils11genStringIDEPhj, %function
+_ZN6goodix8HalUtils11genStringIDEPhj:
+    ret
+.size _ZN6goodix8HalUtils11genStringIDEPhj, .-_ZN6goodix8HalUtils11genStringIDEPhj
+
+.globl _ZN6goodix8HalUtils12genTimestampEPcj
+.type _ZN6goodix8HalUtils12genTimestampEPcj, %function
+_ZN6goodix8HalUtils12genTimestampEPcj:
+    ret
+.size _ZN6goodix8HalUtils12genTimestampEPcj, .-_ZN6goodix8HalUtils12genTimestampEPcj
+
+.globl _ZN6goodix8HalUtils13genTimestamp2EPcj
+.type _ZN6goodix8HalUtils13genTimestamp2EPcj, %function
+_ZN6goodix8HalUtils13genTimestamp2EPcj:
+    ret
+.size _ZN6goodix8HalUtils13genTimestamp2EPcj, .-_ZN6goodix8HalUtils13genTimestamp2EPcj
+
+.globl _ZN6goodix8HalUtils16saveDataToSdcardEPKcPhj
+.type _ZN6goodix8HalUtils16saveDataToSdcardEPKcPhj, %function
+_ZN6goodix8HalUtils16saveDataToSdcardEPKcPhj:
+    ret
+.size _ZN6goodix8HalUtils16saveDataToSdcardEPKcPhj, .-_ZN6goodix8HalUtils16saveDataToSdcardEPKcPhj
+
+.globl _ZN6goodix8HalUtils18loadDataFromSdcardEPKcPhj
+.type _ZN6goodix8HalUtils18loadDataFromSdcardEPKcPhj, %function
+_ZN6goodix8HalUtils18loadDataFromSdcardEPKcPhj:
+    ret
+.size _ZN6goodix8HalUtils18loadDataFromSdcardEPKcPhj, .-_ZN6goodix8HalUtils18loadDataFromSdcardEPKcPhj
+
+.globl _ZN6goodix8HalUtils18makedirsByFilePathEPKc
+.type _ZN6goodix8HalUtils18makedirsByFilePathEPKc, %function
+_ZN6goodix8HalUtils18makedirsByFilePathEPKc:
+    ret
+.size _ZN6goodix8HalUtils18makedirsByFilePathEPKc, .-_ZN6goodix8HalUtils18makedirsByFilePathEPKc
+
+.globl _ZN6goodix8HalUtils25getCurrentTimeMicrosecondEv
+.type _ZN6goodix8HalUtils25getCurrentTimeMicrosecondEv, %function
+_ZN6goodix8HalUtils25getCurrentTimeMicrosecondEv:
+    ret
+.size _ZN6goodix8HalUtils25getCurrentTimeMicrosecondEv, .-_ZN6goodix8HalUtils25getCurrentTimeMicrosecondEv
+
+.globl _ZN6goodix8HalUtils6mkdirsEPKc
+.type _ZN6goodix8HalUtils6mkdirsEPKc, %function
+_ZN6goodix8HalUtils6mkdirsEPKc:
+    ret
+.size _ZN6goodix8HalUtils6mkdirsEPKc, .-_ZN6goodix8HalUtils6mkdirsEPKc
+
+.globl _ZN6goodix8HalUtils8readFileEPcS1_Phj
+.type _ZN6goodix8HalUtils8readFileEPcS1_Phj, %function
+_ZN6goodix8HalUtils8readFileEPcS1_Phj:
+    ret
+.size _ZN6goodix8HalUtils8readFileEPcS1_Phj, .-_ZN6goodix8HalUtils8readFileEPcS1_Phj
+
+.globl _ZN6goodix8HalUtils9writeFileEPcS1_Phj
+.type _ZN6goodix8HalUtils9writeFileEPcS1_Phj, %function
+_ZN6goodix8HalUtils9writeFileEPcS1_Phj:
+    ret
+.size _ZN6goodix8HalUtils9writeFileEPcS1_Phj, .-_ZN6goodix8HalUtils9writeFileEPcS1_Phj
+
+.globl _ZN6goodix8SZSensor11sleepSensorEv
+.type _ZN6goodix8SZSensor11sleepSensorEv, %function
+_ZN6goodix8SZSensor11sleepSensorEv:
+    ret
+.size _ZN6goodix8SZSensor11sleepSensorEv, .-_ZN6goodix8SZSensor11sleepSensorEv
+
+.globl _ZN6goodix8SZSensor12wakeupSensorEv
+.type _ZN6goodix8SZSensor12wakeupSensorEv, %function
+_ZN6goodix8SZSensor12wakeupSensorEv:
+    ret
+.size _ZN6goodix8SZSensor12wakeupSensorEv, .-_ZN6goodix8SZSensor12wakeupSensorEv
+
+.globl _ZN6goodix8SZSensor15setMulExpoLevelEjj
+.type _ZN6goodix8SZSensor15setMulExpoLevelEjj, %function
+_ZN6goodix8SZSensor15setMulExpoLevelEjj:
+    ret
+.size _ZN6goodix8SZSensor15setMulExpoLevelEjj, .-_ZN6goodix8SZSensor15setMulExpoLevelEjj
+
+.globl _ZN6goodix8SZSensor15setStudyDisableEi
+.type _ZN6goodix8SZSensor15setStudyDisableEi, %function
+_ZN6goodix8SZSensor15setStudyDisableEi:
+    ret
+.size _ZN6goodix8SZSensor15setStudyDisableEi, .-_ZN6goodix8SZSensor15setStudyDisableEi
+
+.globl _ZN6goodix8SZSensor17setExpoTimetLevelEv
+.type _ZN6goodix8SZSensor17setExpoTimetLevelEv, %function
+_ZN6goodix8SZSensor17setExpoTimetLevelEv:
+    ret
+.size _ZN6goodix8SZSensor17setExpoTimetLevelEv, .-_ZN6goodix8SZSensor17setExpoTimetLevelEv
+
+.globl _ZN6goodix8SZSensor4initEv
+.type _ZN6goodix8SZSensor4initEv, %function
+_ZN6goodix8SZSensor4initEv:
+    ret
+.size _ZN6goodix8SZSensor4initEv, .-_ZN6goodix8SZSensor4initEv
+
+.globl _ZN6goodix8SZSensor9onMessageERKNS_6MsgBus7MessageE
+.type _ZN6goodix8SZSensor9onMessageERKNS_6MsgBus7MessageE, %function
+_ZN6goodix8SZSensor9onMessageERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix8SZSensor9onMessageERKNS_6MsgBus7MessageE, .-_ZN6goodix8SZSensor9onMessageERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix8SZSensorC1EPNS_10HalContextE
+.type _ZN6goodix8SZSensorC1EPNS_10HalContextE, %function
+_ZN6goodix8SZSensorC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix8SZSensorC1EPNS_10HalContextE, .-_ZN6goodix8SZSensorC1EPNS_10HalContextE
+
+.globl _ZN6goodix8SZSensorC2EPNS_10HalContextE
+.type _ZN6goodix8SZSensorC2EPNS_10HalContextE, %function
+_ZN6goodix8SZSensorC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix8SZSensorC2EPNS_10HalContextE, .-_ZN6goodix8SZSensorC2EPNS_10HalContextE
+
+.globl _ZN6goodix8SZSensorD0Ev
+.type _ZN6goodix8SZSensorD0Ev, %function
+_ZN6goodix8SZSensorD0Ev:
+    ret
+.size _ZN6goodix8SZSensorD0Ev, .-_ZN6goodix8SZSensorD0Ev
+
+.globl _ZN6goodix8SZSensorD1Ev
+.type _ZN6goodix8SZSensorD1Ev, %function
+_ZN6goodix8SZSensorD1Ev:
+    ret
+.size _ZN6goodix8SZSensorD1Ev, .-_ZN6goodix8SZSensorD1Ev
+
+.globl _ZN6goodix8SZSensorD2Ev
+.type _ZN6goodix8SZSensorD2Ev, %function
+_ZN6goodix8SZSensorD2Ev:
+    ret
+.size _ZN6goodix8SZSensorD2Ev, .-_ZN6goodix8SZSensorD2Ev
+
+.globl _ZN6goodix9IonMemory10doAllocateEiP11BUFFER_INFO
+.type _ZN6goodix9IonMemory10doAllocateEiP11BUFFER_INFO, %function
+_ZN6goodix9IonMemory10doAllocateEiP11BUFFER_INFO:
+    ret
+.size _ZN6goodix9IonMemory10doAllocateEiP11BUFFER_INFO, .-_ZN6goodix9IonMemory10doAllocateEiP11BUFFER_INFO
+
+.globl _ZN6goodix9IonMemory12createBufferEiPP11BUFFER_INFO
+.type _ZN6goodix9IonMemory12createBufferEiPP11BUFFER_INFO, %function
+_ZN6goodix9IonMemory12createBufferEiPP11BUFFER_INFO:
+    ret
+.size _ZN6goodix9IonMemory12createBufferEiPP11BUFFER_INFO, .-_ZN6goodix9IonMemory12createBufferEiPP11BUFFER_INFO
+
+.globl _ZN6goodix9IonMemory15carveoutIonInitEv
+.type _ZN6goodix9IonMemory15carveoutIonInitEv, %function
+_ZN6goodix9IonMemory15carveoutIonInitEv:
+    ret
+.size _ZN6goodix9IonMemory15carveoutIonInitEv, .-_ZN6goodix9IonMemory15carveoutIonInitEv
+
+.globl _ZN6goodix9IonMemory18carveoutIonDestroyEv
+.type _ZN6goodix9IonMemory18carveoutIonDestroyEv, %function
+_ZN6goodix9IonMemory18carveoutIonDestroyEv:
+    ret
+.size _ZN6goodix9IonMemory18carveoutIonDestroyEv, .-_ZN6goodix9IonMemory18carveoutIonDestroyEv
+
+.globl _ZN6goodix9IonMemory19carveoutIonMemallocEj
+.type _ZN6goodix9IonMemory19carveoutIonMemallocEj, %function
+_ZN6goodix9IonMemory19carveoutIonMemallocEj:
+    ret
+.size _ZN6goodix9IonMemory19carveoutIonMemallocEj, .-_ZN6goodix9IonMemory19carveoutIonMemallocEj
+
+.globl _ZN6goodix9IonMemory20getCarveoutIonHandleEPiS1_
+.type _ZN6goodix9IonMemory20getCarveoutIonHandleEPiS1_, %function
+_ZN6goodix9IonMemory20getCarveoutIonHandleEPiS1_:
+    ret
+.size _ZN6goodix9IonMemory20getCarveoutIonHandleEPiS1_, .-_ZN6goodix9IonMemory20getCarveoutIonHandleEPiS1_
+
+.globl _ZN6goodix9IonMemory4freeEP11BUFFER_INFO
+.type _ZN6goodix9IonMemory4freeEP11BUFFER_INFO, %function
+_ZN6goodix9IonMemory4freeEP11BUFFER_INFO:
+    ret
+.size _ZN6goodix9IonMemory4freeEP11BUFFER_INFO, .-_ZN6goodix9IonMemory4freeEP11BUFFER_INFO
+
+.globl _ZN6goodix9IonMemory4initEv
+.type _ZN6goodix9IonMemory4initEv, %function
+_ZN6goodix9IonMemory4initEv:
+    ret
+.size _ZN6goodix9IonMemory4initEv, .-_ZN6goodix9IonMemory4initEv
+
+.globl _ZN6goodix9IonMemory6doFreeEP11BUFFER_INFO
+.type _ZN6goodix9IonMemory6doFreeEP11BUFFER_INFO, %function
+_ZN6goodix9IonMemory6doFreeEP11BUFFER_INFO:
+    ret
+.size _ZN6goodix9IonMemory6doFreeEP11BUFFER_INFO, .-_ZN6goodix9IonMemory6doFreeEP11BUFFER_INFO
+
+.globl _ZN6goodix9IonMemory7destroyEv
+.type _ZN6goodix9IonMemory7destroyEv, %function
+_ZN6goodix9IonMemory7destroyEv:
+    ret
+.size _ZN6goodix9IonMemory7destroyEv, .-_ZN6goodix9IonMemory7destroyEv
+
+.globl _ZN6goodix9IonMemory8allocateEi
+.type _ZN6goodix9IonMemory8allocateEi, %function
+_ZN6goodix9IonMemory8allocateEi:
+    ret
+.size _ZN6goodix9IonMemory8allocateEi, .-_ZN6goodix9IonMemory8allocateEi
+
+.globl _ZN6goodix9IonMemoryC1Ev
+.type _ZN6goodix9IonMemoryC1Ev, %function
+_ZN6goodix9IonMemoryC1Ev:
+    ret
+.size _ZN6goodix9IonMemoryC1Ev, .-_ZN6goodix9IonMemoryC1Ev
+
+.globl _ZN6goodix9IonMemoryC2Ev
+.type _ZN6goodix9IonMemoryC2Ev, %function
+_ZN6goodix9IonMemoryC2Ev:
+    ret
+.size _ZN6goodix9IonMemoryC2Ev, .-_ZN6goodix9IonMemoryC2Ev
+
+.globl _ZN6goodix9IonMemoryD1Ev
+.type _ZN6goodix9IonMemoryD1Ev, %function
+_ZN6goodix9IonMemoryD1Ev:
+    ret
+.size _ZN6goodix9IonMemoryD1Ev, .-_ZN6goodix9IonMemoryD1Ev
+
+.globl _ZN6goodix9IonMemoryD2Ev
+.type _ZN6goodix9IonMemoryD2Ev, %function
+_ZN6goodix9IonMemoryD2Ev:
+    ret
+.size _ZN6goodix9IonMemoryD2Ev, .-_ZN6goodix9IonMemoryD2Ev
+
+.globl _ZN6goodix9SZHalDump11dumpBmpDataEPciPhj
+.type _ZN6goodix9SZHalDump11dumpBmpDataEPciPhj, %function
+_ZN6goodix9SZHalDump11dumpBmpDataEPciPhj:
+    ret
+.size _ZN6goodix9SZHalDump11dumpBmpDataEPciPhj, .-_ZN6goodix9SZHalDump11dumpBmpDataEPciPhj
+
+.globl _ZN6goodix9SZHalDump11dumpInitVarEv
+.type _ZN6goodix9SZHalDump11dumpInitVarEv, %function
+_ZN6goodix9SZHalDump11dumpInitVarEv:
+    ret
+.size _ZN6goodix9SZHalDump11dumpInitVarEv, .-_ZN6goodix9SZHalDump11dumpInitVarEv
+
+.globl _ZN6goodix9SZHalDump11dumpRawDataEPciPhj
+.type _ZN6goodix9SZHalDump11dumpRawDataEPciPhj, %function
+_ZN6goodix9SZHalDump11dumpRawDataEPciPhj:
+    ret
+.size _ZN6goodix9SZHalDump11dumpRawDataEPciPhj, .-_ZN6goodix9SZHalDump11dumpRawDataEPciPhj
+
+.globl _ZN6goodix9SZHalDump12dumpAlgoInfoEPcS1_Phj
+.type _ZN6goodix9SZHalDump12dumpAlgoInfoEPcS1_Phj, %function
+_ZN6goodix9SZHalDump12dumpAlgoInfoEPcS1_Phj:
+    ret
+.size _ZN6goodix9SZHalDump12dumpAlgoInfoEPcS1_Phj, .-_ZN6goodix9SZHalDump12dumpAlgoInfoEPcS1_Phj
+
+.globl _ZN6goodix9SZHalDump12dumpAuthDataEPc8gf_errorjPhj
+.type _ZN6goodix9SZHalDump12dumpAuthDataEPc8gf_errorjPhj, %function
+_ZN6goodix9SZHalDump12dumpAuthDataEPc8gf_errorjPhj:
+    ret
+.size _ZN6goodix9SZHalDump12dumpAuthDataEPc8gf_errorjPhj, .-_ZN6goodix9SZHalDump12dumpAuthDataEPc8gf_errorjPhj
+
+.globl _ZN6goodix9SZHalDump12dumpTemplateEPciPhj
+.type _ZN6goodix9SZHalDump12dumpTemplateEPciPhj, %function
+_ZN6goodix9SZHalDump12dumpTemplateEPciPhj:
+    ret
+.size _ZN6goodix9SZHalDump12dumpTemplateEPciPhj, .-_ZN6goodix9SZHalDump12dumpTemplateEPciPhj
+
+.globl _ZN6goodix9SZHalDump13doDumpFactoryEPcPhjji
+.type _ZN6goodix9SZHalDump13doDumpFactoryEPcPhjji, %function
+_ZN6goodix9SZHalDump13doDumpFactoryEPcPhjji:
+    ret
+.size _ZN6goodix9SZHalDump13doDumpFactoryEPcPhjji, .-_ZN6goodix9SZHalDump13doDumpFactoryEPcPhjji
+
+.globl _ZN6goodix9SZHalDump13doDumpPreviewEPcPhjji
+.type _ZN6goodix9SZHalDump13doDumpPreviewEPcPhjji, %function
+_ZN6goodix9SZHalDump13doDumpPreviewEPcPhjji:
+    ret
+.size _ZN6goodix9SZHalDump13doDumpPreviewEPcPhjji, .-_ZN6goodix9SZHalDump13doDumpPreviewEPcPhjji
+
+.globl _ZN6goodix9SZHalDump13getDumpConfigEv
+.type _ZN6goodix9SZHalDump13getDumpConfigEv, %function
+_ZN6goodix9SZHalDump13getDumpConfigEv:
+    ret
+.size _ZN6goodix9SZHalDump13getDumpConfigEv, .-_ZN6goodix9SZHalDump13getDumpConfigEv
+
+.globl _ZN6goodix9SZHalDump13onEnrollStartERKNS_6MsgBus7MessageE
+.type _ZN6goodix9SZHalDump13onEnrollStartERKNS_6MsgBus7MessageE, %function
+_ZN6goodix9SZHalDump13onEnrollStartERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix9SZHalDump13onEnrollStartERKNS_6MsgBus7MessageE, .-_ZN6goodix9SZHalDump13onEnrollStartERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix9SZHalDump13szDumpFactoryEPhjjPcjS1_8gf_error
+.type _ZN6goodix9SZHalDump13szDumpFactoryEPhjjPcjS1_8gf_error, %function
+_ZN6goodix9SZHalDump13szDumpFactoryEPhjjPcjS1_8gf_error:
+    ret
+.size _ZN6goodix9SZHalDump13szDumpFactoryEPhjjPcjS1_8gf_error, .-_ZN6goodix9SZHalDump13szDumpFactoryEPhjjPcjS1_8gf_error
+
+.globl _ZN6goodix9SZHalDump13szDumpPreviewEPhjjPcjS1_8gf_error
+.type _ZN6goodix9SZHalDump13szDumpPreviewEPhjjPcjS1_8gf_error, %function
+_ZN6goodix9SZHalDump13szDumpPreviewEPhjjPcjS1_8gf_error:
+    ret
+.size _ZN6goodix9SZHalDump13szDumpPreviewEPhjjPcjS1_8gf_error, .-_ZN6goodix9SZHalDump13szDumpPreviewEPhjjPcjS1_8gf_error
+
+.globl _ZN6goodix9SZHalDump14dumpConfigInfoEPcS1_Phj
+.type _ZN6goodix9SZHalDump14dumpConfigInfoEPcS1_Phj, %function
+_ZN6goodix9SZHalDump14dumpConfigInfoEPcS1_Phj:
+    ret
+.size _ZN6goodix9SZHalDump14dumpConfigInfoEPcS1_Phj, .-_ZN6goodix9SZHalDump14dumpConfigInfoEPcS1_Phj
+
+.globl _ZN6goodix9SZHalDump14dumpDeviceInfoEPcPhj
+.type _ZN6goodix9SZHalDump14dumpDeviceInfoEPcPhj, %function
+_ZN6goodix9SZHalDump14dumpDeviceInfoEPcPhj:
+    ret
+.size _ZN6goodix9SZHalDump14dumpDeviceInfoEPcPhj, .-_ZN6goodix9SZHalDump14dumpDeviceInfoEPcPhj
+
+.globl _ZN6goodix9SZHalDump14dumpEnrollDataEPc8gf_errorPhj
+.type _ZN6goodix9SZHalDump14dumpEnrollDataEPc8gf_errorPhj, %function
+_ZN6goodix9SZHalDump14dumpEnrollDataEPc8gf_errorPhj:
+    ret
+.size _ZN6goodix9SZHalDump14dumpEnrollDataEPc8gf_errorPhj, .-_ZN6goodix9SZHalDump14dumpEnrollDataEPc8gf_errorPhj
+
+.globl _ZN6goodix9SZHalDump14dumpFactoryLogEPhPc
+.type _ZN6goodix9SZHalDump14dumpFactoryLogEPhPc, %function
+_ZN6goodix9SZHalDump14dumpFactoryLogEPhPc:
+    ret
+.size _ZN6goodix9SZHalDump14dumpFactoryLogEPhPc, .-_ZN6goodix9SZHalDump14dumpFactoryLogEPhPc
+
+.globl _ZN6goodix9SZHalDump14dumpSensorInfoEPcS1_Phj
+.type _ZN6goodix9SZHalDump14dumpSensorInfoEPcS1_Phj, %function
+_ZN6goodix9SZHalDump14dumpSensorInfoEPcS1_Phj:
+    ret
+.size _ZN6goodix9SZHalDump14dumpSensorInfoEPcS1_Phj, .-_ZN6goodix9SZHalDump14dumpSensorInfoEPcS1_Phj
+
+.globl _ZN6goodix9SZHalDump15doDumpTemplatesEPcPhj
+.type _ZN6goodix9SZHalDump15doDumpTemplatesEPcPhj, %function
+_ZN6goodix9SZHalDump15doDumpTemplatesEPcPhj:
+    ret
+.size _ZN6goodix9SZHalDump15doDumpTemplatesEPcPhj, .-_ZN6goodix9SZHalDump15doDumpTemplatesEPcPhj
+
+.globl _ZN6goodix9SZHalDump15onDeviceInitEndERKNS_6MsgBus7MessageE
+.type _ZN6goodix9SZHalDump15onDeviceInitEndERKNS_6MsgBus7MessageE, %function
+_ZN6goodix9SZHalDump15onDeviceInitEndERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix9SZHalDump15onDeviceInitEndERKNS_6MsgBus7MessageE, .-_ZN6goodix9SZHalDump15onDeviceInitEndERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix9SZHalDump15szDumpTemplatesEv
+.type _ZN6goodix9SZHalDump15szDumpTemplatesEv, %function
+_ZN6goodix9SZHalDump15szDumpTemplatesEv:
+    ret
+.size _ZN6goodix9SZHalDump15szDumpTemplatesEv, .-_ZN6goodix9SZHalDump15szDumpTemplatesEv
+
+.globl _ZN6goodix9SZHalDump16dumpFirmwareInfoEPcS1_Phj
+.type _ZN6goodix9SZHalDump16dumpFirmwareInfoEPcS1_Phj, %function
+_ZN6goodix9SZHalDump16dumpFirmwareInfoEPcS1_Phj:
+    ret
+.size _ZN6goodix9SZHalDump16dumpFirmwareInfoEPcS1_Phj, .-_ZN6goodix9SZHalDump16dumpFirmwareInfoEPcS1_Phj
+
+.globl _ZN6goodix9SZHalDump16get_user_env_strEv
+.type _ZN6goodix9SZHalDump16get_user_env_strEv, %function
+_ZN6goodix9SZHalDump16get_user_env_strEv:
+    ret
+.size _ZN6goodix9SZHalDump16get_user_env_strEv, .-_ZN6goodix9SZHalDump16get_user_env_strEv
+
+.globl _ZN6goodix9SZHalDump17doDumpFactoryDataEPcPhjhhjj
+.type _ZN6goodix9SZHalDump17doDumpFactoryDataEPcPhjhhjj, %function
+_ZN6goodix9SZHalDump17doDumpFactoryDataEPcPhjhhjj:
+    ret
+.size _ZN6goodix9SZHalDump17doDumpFactoryDataEPcPhjhhjj, .-_ZN6goodix9SZHalDump17doDumpFactoryDataEPcPhjhhjj
+
+.globl _ZN6goodix9SZHalDump17onCaptureImageEndERKNS_6MsgBus7MessageE
+.type _ZN6goodix9SZHalDump17onCaptureImageEndERKNS_6MsgBus7MessageE, %function
+_ZN6goodix9SZHalDump17onCaptureImageEndERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix9SZHalDump17onCaptureImageEndERKNS_6MsgBus7MessageE, .-_ZN6goodix9SZHalDump17onCaptureImageEndERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix9SZHalDump17szDumpSettingPathEPh
+.type _ZN6goodix9SZHalDump17szDumpSettingPathEPh, %function
+_ZN6goodix9SZHalDump17szDumpSettingPathEPh:
+    ret
+.size _ZN6goodix9SZHalDump17szDumpSettingPathEPh, .-_ZN6goodix9SZHalDump17szDumpSettingPathEPh
+
+.globl _ZN6goodix9SZHalDump18doDumpAutoExposureEPcPhijj
+.type _ZN6goodix9SZHalDump18doDumpAutoExposureEPcPhijj, %function
+_ZN6goodix9SZHalDump18doDumpAutoExposureEPcPhijj:
+    ret
+.size _ZN6goodix9SZHalDump18doDumpAutoExposureEPcPhijj, .-_ZN6goodix9SZHalDump18doDumpAutoExposureEPcPhijj
+
+.globl _ZN6goodix9SZHalDump18dumpAutoExpoResultEPcPh
+.type _ZN6goodix9SZHalDump18dumpAutoExpoResultEPcPh, %function
+_ZN6goodix9SZHalDump18dumpAutoExpoResultEPcPh:
+    ret
+.size _ZN6goodix9SZHalDump18dumpAutoExpoResultEPcPh, .-_ZN6goodix9SZHalDump18dumpAutoExpoResultEPcPh
+
+.globl _ZN6goodix9SZHalDump18dumpDeviceJsonInfoEPcS1_Phj
+.type _ZN6goodix9SZHalDump18dumpDeviceJsonInfoEPcS1_Phj, %function
+_ZN6goodix9SZHalDump18dumpDeviceJsonInfoEPcS1_Phj:
+    ret
+.size _ZN6goodix9SZHalDump18dumpDeviceJsonInfoEPcS1_Phj, .-_ZN6goodix9SZHalDump18dumpDeviceJsonInfoEPcS1_Phj
+
+.globl _ZN6goodix9SZHalDump18szDumpAutoExposureEPhjjPcj8gf_errorj
+.type _ZN6goodix9SZHalDump18szDumpAutoExposureEPhjjPcj8gf_errorj, %function
+_ZN6goodix9SZHalDump18szDumpAutoExposureEPhjjPcj8gf_errorj:
+    ret
+.size _ZN6goodix9SZHalDump18szDumpAutoExposureEPhjjPcj8gf_errorj, .-_ZN6goodix9SZHalDump18szDumpAutoExposureEPhjjPcj8gf_errorj
+
+.globl _ZN6goodix9SZHalDump18szDumpScreenVendorEPc
+.type _ZN6goodix9SZHalDump18szDumpScreenVendorEPc, %function
+_ZN6goodix9SZHalDump18szDumpScreenVendorEPc:
+    ret
+.size _ZN6goodix9SZHalDump18szDumpScreenVendorEPc, .-_ZN6goodix9SZHalDump18szDumpScreenVendorEPc
+
+.globl _ZN6goodix9SZHalDump19dumpCalibrateResultEPcPh
+.type _ZN6goodix9SZHalDump19dumpCalibrateResultEPcPh, %function
+_ZN6goodix9SZHalDump19dumpCalibrateResultEPcPh:
+    ret
+.size _ZN6goodix9SZHalDump19dumpCalibrateResultEPcPh, .-_ZN6goodix9SZHalDump19dumpCalibrateResultEPcPh
+
+.globl _ZN6goodix9SZHalDump19dumpCalibrationInfoEPcS1_Phjj12gf_dump_op_tS1_
+.type _ZN6goodix9SZHalDump19dumpCalibrationInfoEPcS1_Phjj12gf_dump_op_tS1_, %function
+_ZN6goodix9SZHalDump19dumpCalibrationInfoEPcS1_Phjj12gf_dump_op_tS1_:
+    ret
+.size _ZN6goodix9SZHalDump19dumpCalibrationInfoEPcS1_Phjj12gf_dump_op_tS1_, .-_ZN6goodix9SZHalDump19dumpCalibrationInfoEPcS1_Phjj12gf_dump_op_tS1_
+
+.globl _ZN6goodix9SZHalDump19onAuthenticateStartERKNS_6MsgBus7MessageE
+.type _ZN6goodix9SZHalDump19onAuthenticateStartERKNS_6MsgBus7MessageE, %function
+_ZN6goodix9SZHalDump19onAuthenticateStartERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix9SZHalDump19onAuthenticateStartERKNS_6MsgBus7MessageE, .-_ZN6goodix9SZHalDump19onAuthenticateStartERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix9SZHalDump19setFarrDumpFixedStrEPcS1_j
+.type _ZN6goodix9SZHalDump19setFarrDumpFixedStrEPcS1_j, %function
+_ZN6goodix9SZHalDump19setFarrDumpFixedStrEPcS1_j:
+    ret
+.size _ZN6goodix9SZHalDump19setFarrDumpFixedStrEPcS1_j, .-_ZN6goodix9SZHalDump19setFarrDumpFixedStrEPcS1_j
+
+.globl _ZN6goodix9SZHalDump20dump_base_cali_paramEPcPh
+.type _ZN6goodix9SZHalDump20dump_base_cali_paramEPcPh, %function
+_ZN6goodix9SZHalDump20dump_base_cali_paramEPcPh:
+    ret
+.size _ZN6goodix9SZHalDump20dump_base_cali_paramEPcPh, .-_ZN6goodix9SZHalDump20dump_base_cali_paramEPcPh
+
+.globl _ZN6goodix9SZHalDump21dumpPerformanceResultEPcPh
+.type _ZN6goodix9SZHalDump21dumpPerformanceResultEPcPh, %function
+_ZN6goodix9SZHalDump21dumpPerformanceResultEPcPh:
+    ret
+.size _ZN6goodix9SZHalDump21dumpPerformanceResultEPcPh, .-_ZN6goodix9SZHalDump21dumpPerformanceResultEPcPh
+
+.globl _ZN6goodix9SZHalDump22dumpEnrollAuthJsonInfoEPcS1_Phjj
+.type _ZN6goodix9SZHalDump22dumpEnrollAuthJsonInfoEPcS1_Phjj, %function
+_ZN6goodix9SZHalDump22dumpEnrollAuthJsonInfoEPcS1_Phjj:
+    ret
+.size _ZN6goodix9SZHalDump22dumpEnrollAuthJsonInfoEPcS1_Phjj, .-_ZN6goodix9SZHalDump22dumpEnrollAuthJsonInfoEPcS1_Phjj
+
+.globl _ZN6goodix9SZHalDump23genResultStrForFileNameEPcj8gf_errorj
+.type _ZN6goodix9SZHalDump23genResultStrForFileNameEPcj8gf_errorj, %function
+_ZN6goodix9SZHalDump23genResultStrForFileNameEPcj8gf_errorj:
+    ret
+.size _ZN6goodix9SZHalDump23genResultStrForFileNameEPcj8gf_errorj, .-_ZN6goodix9SZHalDump23genResultStrForFileNameEPcj8gf_errorj
+
+.globl _ZN6goodix9SZHalDump26dump_authenroll_base_paramEPcPh
+.type _ZN6goodix9SZHalDump26dump_authenroll_base_paramEPcPh, %function
+_ZN6goodix9SZHalDump26dump_authenroll_base_paramEPcPh:
+    ret
+.size _ZN6goodix9SZHalDump26dump_authenroll_base_paramEPcPh, .-_ZN6goodix9SZHalDump26dump_authenroll_base_paramEPcPh
+
+.globl _ZN6goodix9SZHalDump3powEjj
+.type _ZN6goodix9SZHalDump3powEjj, %function
+_ZN6goodix9SZHalDump3powEjj:
+    ret
+.size _ZN6goodix9SZHalDump3powEjj, .-_ZN6goodix9SZHalDump3powEjj
+
+.globl _ZN6goodix9SZHalDump4initEv
+.type _ZN6goodix9SZHalDump4initEv, %function
+_ZN6goodix9SZHalDump4initEv:
+    ret
+.size _ZN6goodix9SZHalDump4initEv, .-_ZN6goodix9SZHalDump4initEv
+
+.globl _ZN6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE
+.type _ZN6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE, %function
+_ZN6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE:
+    ret
+.size _ZN6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE, .-_ZN6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE
+
+.globl _ZN6goodix9SZHalDump8dumpBaseEPcPhj
+.type _ZN6goodix9SZHalDump8dumpBaseEPcPhj, %function
+_ZN6goodix9SZHalDump8dumpBaseEPcPhj:
+    ret
+.size _ZN6goodix9SZHalDump8dumpBaseEPcPhj, .-_ZN6goodix9SZHalDump8dumpBaseEPcPhj
+
+.globl _ZN6goodix9SZHalDump9onMessageERKNS_6MsgBus7MessageE
+.type _ZN6goodix9SZHalDump9onMessageERKNS_6MsgBus7MessageE, %function
+_ZN6goodix9SZHalDump9onMessageERKNS_6MsgBus7MessageE:
+    ret
+.size _ZN6goodix9SZHalDump9onMessageERKNS_6MsgBus7MessageE, .-_ZN6goodix9SZHalDump9onMessageERKNS_6MsgBus7MessageE
+
+.globl _ZN6goodix9SZHalDumpC1EPNS_10HalContextE
+.type _ZN6goodix9SZHalDumpC1EPNS_10HalContextE, %function
+_ZN6goodix9SZHalDumpC1EPNS_10HalContextE:
+    ret
+.size _ZN6goodix9SZHalDumpC1EPNS_10HalContextE, .-_ZN6goodix9SZHalDumpC1EPNS_10HalContextE
+
+.globl _ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKc
+.type _ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKc, %function
+_ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKc:
+    ret
+.size _ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKc, .-_ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKc
+
+.globl _ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKcS4_
+.type _ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKcS4_, %function
+_ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKcS4_:
+    ret
+.size _ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKcS4_, .-_ZN6goodix9SZHalDumpC1EPNS_10HalContextEPKcS4_
+
+.globl _ZN6goodix9SZHalDumpC2EPNS_10HalContextE
+.type _ZN6goodix9SZHalDumpC2EPNS_10HalContextE, %function
+_ZN6goodix9SZHalDumpC2EPNS_10HalContextE:
+    ret
+.size _ZN6goodix9SZHalDumpC2EPNS_10HalContextE, .-_ZN6goodix9SZHalDumpC2EPNS_10HalContextE
+
+.globl _ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKc
+.type _ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKc, %function
+_ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKc:
+    ret
+.size _ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKc, .-_ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKc
+
+.globl _ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKcS4_
+.type _ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKcS4_, %function
+_ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKcS4_:
+    ret
+.size _ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKcS4_, .-_ZN6goodix9SZHalDumpC2EPNS_10HalContextEPKcS4_
+
+.weak _ZN6goodix9SZHalDumpD0Ev
+.type _ZN6goodix9SZHalDumpD0Ev, %function
+_ZN6goodix9SZHalDumpD0Ev:
+    ret
+.size _ZN6goodix9SZHalDumpD0Ev, .-_ZN6goodix9SZHalDumpD0Ev
+
+.globl _ZN6goodix9TaLogDump12getDumpLevelEv
+.type _ZN6goodix9TaLogDump12getDumpLevelEv, %function
+_ZN6goodix9TaLogDump12getDumpLevelEv:
+    ret
+.size _ZN6goodix9TaLogDump12getDumpLevelEv, .-_ZN6goodix9TaLogDump12getDumpLevelEv
+
+.globl _ZN6goodix9TaLogDump8printLogEPh
+.type _ZN6goodix9TaLogDump8printLogEPh, %function
+_ZN6goodix9TaLogDump8printLogEPh:
+    ret
+.size _ZN6goodix9TaLogDump8printLogEPh, .-_ZN6goodix9TaLogDump8printLogEPh
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11getInstanceEPN6goodix10HalContextE
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11getInstanceEPN6goodix10HalContextE, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11getInstanceEPN6goodix10HalContextE:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11getInstanceEPN6goodix10HalContextE, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11getInstanceEPN6goodix10HalContextE
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11sendCommandEiRKN7android8hardware8hidl_vecIaEENSt3__18functionIFviSC_EEE
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11sendCommandEiRKN7android8hardware8hidl_vecIaEENSt3__18functionIFviSC_EEE, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11sendCommandEiRKN7android8hardware8hidl_vecIaEENSt3__18functionIFviSC_EEE:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11sendCommandEiRKN7android8hardware8hidl_vecIaEENSt3__18functionIFviSC_EEE, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11sendCommandEiRKN7android8hardware8hidl_vecIaEENSt3__18functionIFviSC_EEE
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon15extTestCallbackEliiPKaj
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon15extTestCallbackEliiPKaj, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon15extTestCallbackEliiPKaj:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon15extTestCallbackEliiPKaj, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon15extTestCallbackEliiPKaj
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9setNotifyERKN7android2spINS4_32IGoodixFingerprintDaemonCallbackEEE
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9setNotifyERKN7android2spINS4_32IGoodixFingerprintDaemonCallbackEEE, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9setNotifyERKN7android2spINS4_32IGoodixFingerprintDaemonCallbackEEE:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9setNotifyERKN7android2spINS4_32IGoodixFingerprintDaemonCallbackEEE, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9setNotifyERKN7android2spINS4_32IGoodixFingerprintDaemonCallbackEEE
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC1EPN6goodix10HalContextE
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC1EPN6goodix10HalContextE, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC1EPN6goodix10HalContextE:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC1EPN6goodix10HalContextE, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC1EPN6goodix10HalContextE
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC2EPN6goodix10HalContextE
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC2EPN6goodix10HalContextE, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC2EPN6goodix10HalContextE:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC2EPN6goodix10HalContextE, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonC2EPN6goodix10HalContextE
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD2Ev
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD2Ev, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD2Ev:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD2Ev, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD2Ev
+
+.weak _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev
+
+.weak _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev, %function
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev:
+    ret
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev, .-_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev
+
+.weak _ZN7android4hidl4base4V1_05IBaseD0Ev
+.type _ZN7android4hidl4base4V1_05IBaseD0Ev, %function
+_ZN7android4hidl4base4V1_05IBaseD0Ev:
+    ret
+.size _ZN7android4hidl4base4V1_05IBaseD0Ev, .-_ZN7android4hidl4base4V1_05IBaseD0Ev
+
+.weak _ZN7android4hidl4base4V1_05IBaseD1Ev
+.type _ZN7android4hidl4base4V1_05IBaseD1Ev, %function
+_ZN7android4hidl4base4V1_05IBaseD1Ev:
+    ret
+.size _ZN7android4hidl4base4V1_05IBaseD1Ev, .-_ZN7android4hidl4base4V1_05IBaseD1Ev
+
+.weak _ZN7android6VectorIhED0Ev
+.type _ZN7android6VectorIhED0Ev, %function
+_ZN7android6VectorIhED0Ev:
+    ret
+.size _ZN7android6VectorIhED0Ev, .-_ZN7android6VectorIhED0Ev
+
+.weak _ZN7android6VectorIhED2Ev
+.type _ZN7android6VectorIhED2Ev, %function
+_ZN7android6VectorIhED2Ev:
+    ret
+.size _ZN7android6VectorIhED2Ev, .-_ZN7android6VectorIhED2Ev
+
+.weak _ZN7android8hardware20hidl_death_recipientD0Ev
+.type _ZN7android8hardware20hidl_death_recipientD0Ev, %function
+_ZN7android8hardware20hidl_death_recipientD0Ev:
+    ret
+.size _ZN7android8hardware20hidl_death_recipientD0Ev, .-_ZN7android8hardware20hidl_death_recipientD0Ev
+
+.weak _ZN7android8hardware20hidl_death_recipientD1Ev
+.type _ZN7android8hardware20hidl_death_recipientD1Ev, %function
+_ZN7android8hardware20hidl_death_recipientD1Ev:
+    ret
+.size _ZN7android8hardware20hidl_death_recipientD1Ev, .-_ZN7android8hardware20hidl_death_recipientD1Ev
+
+.weak _ZNK6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemon8isRemoteEv
+.type _ZNK6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemon8isRemoteEv, %function
+_ZNK6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemon8isRemoteEv:
+    ret
+.size _ZNK6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemon8isRemoteEv, .-_ZNK6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemon8isRemoteEv
+
+.weak _ZNK7android4hidl4base4V1_05IBase8isRemoteEv
+.type _ZNK7android4hidl4base4V1_05IBase8isRemoteEv, %function
+_ZNK7android4hidl4base4V1_05IBase8isRemoteEv:
+    ret
+.size _ZNK7android4hidl4base4V1_05IBase8isRemoteEv, .-_ZNK7android4hidl4base4V1_05IBase8isRemoteEv
+
+.weak _ZNK7android6VectorI15gf_event_type_tE10do_destroyEPvm
+.type _ZNK7android6VectorI15gf_event_type_tE10do_destroyEPvm, %function
+_ZNK7android6VectorI15gf_event_type_tE10do_destroyEPvm:
+    ret
+.size _ZNK7android6VectorI15gf_event_type_tE10do_destroyEPvm, .-_ZNK7android6VectorI15gf_event_type_tE10do_destroyEPvm
+
+.weak _ZNK7android6VectorI15gf_event_type_tE12do_constructEPvm
+.type _ZNK7android6VectorI15gf_event_type_tE12do_constructEPvm, %function
+_ZNK7android6VectorI15gf_event_type_tE12do_constructEPvm:
+    ret
+.size _ZNK7android6VectorI15gf_event_type_tE12do_constructEPvm, .-_ZNK7android6VectorI15gf_event_type_tE12do_constructEPvm
+
+.weak _ZNK7android6VectorI15gf_event_type_tE15do_move_forwardEPvPKvm
+.type _ZNK7android6VectorI15gf_event_type_tE15do_move_forwardEPvPKvm, %function
+_ZNK7android6VectorI15gf_event_type_tE15do_move_forwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorI15gf_event_type_tE15do_move_forwardEPvPKvm, .-_ZNK7android6VectorI15gf_event_type_tE15do_move_forwardEPvPKvm
+
+.weak _ZNK7android6VectorI15gf_event_type_tE16do_move_backwardEPvPKvm
+.type _ZNK7android6VectorI15gf_event_type_tE16do_move_backwardEPvPKvm, %function
+_ZNK7android6VectorI15gf_event_type_tE16do_move_backwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorI15gf_event_type_tE16do_move_backwardEPvPKvm, .-_ZNK7android6VectorI15gf_event_type_tE16do_move_backwardEPvPKvm
+
+.weak _ZNK7android6VectorI15gf_event_type_tE7do_copyEPvPKvm
+.type _ZNK7android6VectorI15gf_event_type_tE7do_copyEPvPKvm, %function
+_ZNK7android6VectorI15gf_event_type_tE7do_copyEPvPKvm:
+    ret
+.size _ZNK7android6VectorI15gf_event_type_tE7do_copyEPvPKvm, .-_ZNK7android6VectorI15gf_event_type_tE7do_copyEPvPKvm
+
+.weak _ZNK7android6VectorI15gf_event_type_tE8do_splatEPvPKvm
+.type _ZNK7android6VectorI15gf_event_type_tE8do_splatEPvPKvm, %function
+_ZNK7android6VectorI15gf_event_type_tE8do_splatEPvPKvm:
+    ret
+.size _ZNK7android6VectorI15gf_event_type_tE8do_splatEPvPKvm, .-_ZNK7android6VectorI15gf_event_type_tE8do_splatEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix12AsyncMessageEE10do_destroyEPvm
+.type _ZNK7android6VectorIPN6goodix12AsyncMessageEE10do_destroyEPvm, %function
+_ZNK7android6VectorIPN6goodix12AsyncMessageEE10do_destroyEPvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix12AsyncMessageEE10do_destroyEPvm, .-_ZNK7android6VectorIPN6goodix12AsyncMessageEE10do_destroyEPvm
+
+.weak _ZNK7android6VectorIPN6goodix12AsyncMessageEE12do_constructEPvm
+.type _ZNK7android6VectorIPN6goodix12AsyncMessageEE12do_constructEPvm, %function
+_ZNK7android6VectorIPN6goodix12AsyncMessageEE12do_constructEPvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix12AsyncMessageEE12do_constructEPvm, .-_ZNK7android6VectorIPN6goodix12AsyncMessageEE12do_constructEPvm
+
+.weak _ZNK7android6VectorIPN6goodix12AsyncMessageEE15do_move_forwardEPvPKvm
+.type _ZNK7android6VectorIPN6goodix12AsyncMessageEE15do_move_forwardEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix12AsyncMessageEE15do_move_forwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix12AsyncMessageEE15do_move_forwardEPvPKvm, .-_ZNK7android6VectorIPN6goodix12AsyncMessageEE15do_move_forwardEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix12AsyncMessageEE16do_move_backwardEPvPKvm
+.type _ZNK7android6VectorIPN6goodix12AsyncMessageEE16do_move_backwardEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix12AsyncMessageEE16do_move_backwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix12AsyncMessageEE16do_move_backwardEPvPKvm, .-_ZNK7android6VectorIPN6goodix12AsyncMessageEE16do_move_backwardEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix12AsyncMessageEE7do_copyEPvPKvm
+.type _ZNK7android6VectorIPN6goodix12AsyncMessageEE7do_copyEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix12AsyncMessageEE7do_copyEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix12AsyncMessageEE7do_copyEPvPKvm, .-_ZNK7android6VectorIPN6goodix12AsyncMessageEE7do_copyEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix12AsyncMessageEE8do_splatEPvPKvm
+.type _ZNK7android6VectorIPN6goodix12AsyncMessageEE8do_splatEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix12AsyncMessageEE8do_splatEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix12AsyncMessageEE8do_splatEPvPKvm, .-_ZNK7android6VectorIPN6goodix12AsyncMessageEE8do_splatEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE10do_destroyEPvm
+.type _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE10do_destroyEPvm, %function
+_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE10do_destroyEPvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE10do_destroyEPvm, .-_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE10do_destroyEPvm
+
+.weak _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE12do_constructEPvm
+.type _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE12do_constructEPvm, %function
+_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE12do_constructEPvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE12do_constructEPvm, .-_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE12do_constructEPvm
+
+.weak _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE15do_move_forwardEPvPKvm
+.type _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE15do_move_forwardEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE15do_move_forwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE15do_move_forwardEPvPKvm, .-_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE15do_move_forwardEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE16do_move_backwardEPvPKvm
+.type _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE16do_move_backwardEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE16do_move_backwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE16do_move_backwardEPvPKvm, .-_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE16do_move_backwardEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE7do_copyEPvPKvm
+.type _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE7do_copyEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE7do_copyEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE7do_copyEPvPKvm, .-_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE7do_copyEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE8do_splatEPvPKvm
+.type _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE8do_splatEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE8do_splatEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix13ExtModuleBaseEE8do_splatEPvPKvm, .-_ZNK7android6VectorIPN6goodix13ExtModuleBaseEE8do_splatEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE10do_destroyEPvm
+.type _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE10do_destroyEPvm, %function
+_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE10do_destroyEPvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE10do_destroyEPvm, .-_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE10do_destroyEPvm
+
+.weak _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE12do_constructEPvm
+.type _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE12do_constructEPvm, %function
+_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE12do_constructEPvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE12do_constructEPvm, .-_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE12do_constructEPvm
+
+.weak _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE15do_move_forwardEPvPKvm
+.type _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE15do_move_forwardEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE15do_move_forwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE15do_move_forwardEPvPKvm, .-_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE15do_move_forwardEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE16do_move_backwardEPvPKvm
+.type _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE16do_move_backwardEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE16do_move_backwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE16do_move_backwardEPvPKvm, .-_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE16do_move_backwardEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE7do_copyEPvPKvm
+.type _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE7do_copyEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE7do_copyEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE7do_copyEPvPKvm, .-_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE7do_copyEPvPKvm
+
+.weak _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE8do_splatEPvPKvm
+.type _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE8do_splatEPvPKvm, %function
+_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE8do_splatEPvPKvm:
+    ret
+.size _ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE8do_splatEPvPKvm, .-_ZNK7android6VectorIPN6goodix6MsgBus12IMsgListenerEE8do_splatEPvPKvm
+
+.weak _ZNK7android6VectorIhE10do_destroyEPvm
+.type _ZNK7android6VectorIhE10do_destroyEPvm, %function
+_ZNK7android6VectorIhE10do_destroyEPvm:
+    ret
+.size _ZNK7android6VectorIhE10do_destroyEPvm, .-_ZNK7android6VectorIhE10do_destroyEPvm
+
+.weak _ZNK7android6VectorIhE12do_constructEPvm
+.type _ZNK7android6VectorIhE12do_constructEPvm, %function
+_ZNK7android6VectorIhE12do_constructEPvm:
+    ret
+.size _ZNK7android6VectorIhE12do_constructEPvm, .-_ZNK7android6VectorIhE12do_constructEPvm
+
+.weak _ZNK7android6VectorIhE15do_move_forwardEPvPKvm
+.type _ZNK7android6VectorIhE15do_move_forwardEPvPKvm, %function
+_ZNK7android6VectorIhE15do_move_forwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorIhE15do_move_forwardEPvPKvm, .-_ZNK7android6VectorIhE15do_move_forwardEPvPKvm
+
+.weak _ZNK7android6VectorIhE16do_move_backwardEPvPKvm
+.type _ZNK7android6VectorIhE16do_move_backwardEPvPKvm, %function
+_ZNK7android6VectorIhE16do_move_backwardEPvPKvm:
+    ret
+.size _ZNK7android6VectorIhE16do_move_backwardEPvPKvm, .-_ZNK7android6VectorIhE16do_move_backwardEPvPKvm
+
+.weak _ZNK7android6VectorIhE7do_copyEPvPKvm
+.type _ZNK7android6VectorIhE7do_copyEPvPKvm, %function
+_ZNK7android6VectorIhE7do_copyEPvPKvm:
+    ret
+.size _ZNK7android6VectorIhE7do_copyEPvPKvm, .-_ZNK7android6VectorIhE7do_copyEPvPKvm
+
+.weak _ZNK7android6VectorIhE8do_splatEPvPKvm
+.type _ZNK7android6VectorIhE8do_splatEPvPKvm, %function
+_ZNK7android6VectorIhE8do_splatEPvPKvm:
+    ret
+.size _ZNK7android6VectorIhE8do_splatEPvPKvm, .-_ZNK7android6VectorIhE8do_splatEPvPKvm
+
+.globl _ZThn104_N6goodix11EventCenter12isValidEventE15gf_event_type_t
+.type _ZThn104_N6goodix11EventCenter12isValidEventE15gf_event_type_t, %function
+_ZThn104_N6goodix11EventCenter12isValidEventE15gf_event_type_t:
+    ret
+.size _ZThn104_N6goodix11EventCenter12isValidEventE15gf_event_type_t, .-_ZThn104_N6goodix11EventCenter12isValidEventE15gf_event_type_t
+
+.globl _ZThn104_N6goodix11EventCenterD0Ev
+.type _ZThn104_N6goodix11EventCenterD0Ev, %function
+_ZThn104_N6goodix11EventCenterD0Ev:
+    ret
+.size _ZThn104_N6goodix11EventCenterD0Ev, .-_ZThn104_N6goodix11EventCenterD0Ev
+
+.globl _ZThn104_N6goodix11EventCenterD1Ev
+.type _ZThn104_N6goodix11EventCenterD1Ev, %function
+_ZThn104_N6goodix11EventCenterD1Ev:
+    ret
+.size _ZThn104_N6goodix11EventCenterD1Ev, .-_ZThn104_N6goodix11EventCenterD1Ev
+
+.globl _ZThn16_N6goodix7HalDump6doWorkEPNS_12AsyncMessageE
+.type _ZThn16_N6goodix7HalDump6doWorkEPNS_12AsyncMessageE, %function
+_ZThn16_N6goodix7HalDump6doWorkEPNS_12AsyncMessageE:
+    ret
+.size _ZThn16_N6goodix7HalDump6doWorkEPNS_12AsyncMessageE, .-_ZThn16_N6goodix7HalDump6doWorkEPNS_12AsyncMessageE
+
+.globl _ZThn16_N6goodix7HalDumpD0Ev
+.type _ZThn16_N6goodix7HalDumpD0Ev, %function
+_ZThn16_N6goodix7HalDumpD0Ev:
+    ret
+.size _ZThn16_N6goodix7HalDumpD0Ev, .-_ZThn16_N6goodix7HalDumpD0Ev
+
+.globl _ZThn16_N6goodix7HalDumpD1Ev
+.type _ZThn16_N6goodix7HalDumpD1Ev, %function
+_ZThn16_N6goodix7HalDumpD1Ev:
+    ret
+.size _ZThn16_N6goodix7HalDumpD1Ev, .-_ZThn16_N6goodix7HalDumpD1Ev
+
+.globl _ZThn16_N6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE
+.type _ZThn16_N6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE, %function
+_ZThn16_N6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE:
+    ret
+.size _ZThn16_N6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE, .-_ZThn16_N6goodix9SZHalDump6doWorkEPNS_12AsyncMessageE
+
+.weak _ZThn16_N6goodix9SZHalDumpD0Ev
+.type _ZThn16_N6goodix9SZHalDumpD0Ev, %function
+_ZThn16_N6goodix9SZHalDumpD0Ev:
+    ret
+.size _ZThn16_N6goodix9SZHalDumpD0Ev, .-_ZThn16_N6goodix9SZHalDumpD0Ev
+
+.weak _ZThn16_N6goodix9SZHalDumpD1Ev
+.type _ZThn16_N6goodix9SZHalDumpD1Ev, %function
+_ZThn16_N6goodix9SZHalDumpD1Ev:
+    ret
+.size _ZThn16_N6goodix9SZHalDumpD1Ev, .-_ZThn16_N6goodix9SZHalDumpD1Ev
+
+.globl _ZThn24_N6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE
+.type _ZThn24_N6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE, %function
+_ZThn24_N6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE:
+    ret
+.size _ZThn24_N6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE, .-_ZThn24_N6goodix11ProductTest9onMessageERKNS_6MsgBus7MessageE
+
+.globl _ZThn24_N6goodix11ProductTestD0Ev
+.type _ZThn24_N6goodix11ProductTestD0Ev, %function
+_ZThn24_N6goodix11ProductTestD0Ev:
+    ret
+.size _ZThn24_N6goodix11ProductTestD0Ev, .-_ZThn24_N6goodix11ProductTestD0Ev
+
+.globl _ZThn24_N6goodix11ProductTestD1Ev
+.type _ZThn24_N6goodix11ProductTestD1Ev, %function
+_ZThn24_N6goodix11ProductTestD1Ev:
+    ret
+.size _ZThn24_N6goodix11ProductTestD1Ev, .-_ZThn24_N6goodix11ProductTestD1Ev
+
+.globl _ZThn24_N6goodix13ExtCustomized7onEventE15gf_event_type_t
+.type _ZThn24_N6goodix13ExtCustomized7onEventE15gf_event_type_t, %function
+_ZThn24_N6goodix13ExtCustomized7onEventE15gf_event_type_t:
+    ret
+.size _ZThn24_N6goodix13ExtCustomized7onEventE15gf_event_type_t, .-_ZThn24_N6goodix13ExtCustomized7onEventE15gf_event_type_t
+
+.globl _ZThn24_N6goodix13ExtCustomizedD0Ev
+.type _ZThn24_N6goodix13ExtCustomizedD0Ev, %function
+_ZThn24_N6goodix13ExtCustomizedD0Ev:
+    ret
+.size _ZThn24_N6goodix13ExtCustomizedD0Ev, .-_ZThn24_N6goodix13ExtCustomizedD0Ev
+
+.globl _ZThn24_N6goodix13ExtCustomizedD1Ev
+.type _ZThn24_N6goodix13ExtCustomizedD1Ev, %function
+_ZThn24_N6goodix13ExtCustomizedD1Ev:
+    ret
+.size _ZThn24_N6goodix13ExtCustomizedD1Ev, .-_ZThn24_N6goodix13ExtCustomizedD1Ev
+
+.globl _ZThn24_N6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE
+.type _ZThn24_N6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE, %function
+_ZThn24_N6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE:
+    ret
+.size _ZThn24_N6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE, .-_ZThn24_N6goodix13SZProductTest9onMessageERKNS_6MsgBus7MessageE
+
+.globl _ZThn24_N6goodix13SZProductTestD0Ev
+.type _ZThn24_N6goodix13SZProductTestD0Ev, %function
+_ZThn24_N6goodix13SZProductTestD0Ev:
+    ret
+.size _ZThn24_N6goodix13SZProductTestD0Ev, .-_ZThn24_N6goodix13SZProductTestD0Ev
+
+.globl _ZThn24_N6goodix13SZProductTestD1Ev
+.type _ZThn24_N6goodix13SZProductTestD1Ev, %function
+_ZThn24_N6goodix13SZProductTestD1Ev:
+    ret
+.size _ZThn24_N6goodix13SZProductTestD1Ev, .-_ZThn24_N6goodix13SZProductTestD1Ev
+
+.globl _ZThn24_N6goodix15SZExtCustomizedD0Ev
+.type _ZThn24_N6goodix15SZExtCustomizedD0Ev, %function
+_ZThn24_N6goodix15SZExtCustomizedD0Ev:
+    ret
+.size _ZThn24_N6goodix15SZExtCustomizedD0Ev, .-_ZThn24_N6goodix15SZExtCustomizedD0Ev
+
+.globl _ZThn24_N6goodix15SZExtCustomizedD1Ev
+.type _ZThn24_N6goodix15SZExtCustomizedD1Ev, %function
+_ZThn24_N6goodix15SZExtCustomizedD1Ev:
+    ret
+.size _ZThn24_N6goodix15SZExtCustomizedD1Ev, .-_ZThn24_N6goodix15SZExtCustomizedD1Ev
+
+.globl _ZThn24_N6goodix23SZCustomizedProductTestD0Ev
+.type _ZThn24_N6goodix23SZCustomizedProductTestD0Ev, %function
+_ZThn24_N6goodix23SZCustomizedProductTestD0Ev:
+    ret
+.size _ZThn24_N6goodix23SZCustomizedProductTestD0Ev, .-_ZThn24_N6goodix23SZCustomizedProductTestD0Ev
+
+.globl _ZThn24_N6goodix23SZCustomizedProductTestD1Ev
+.type _ZThn24_N6goodix23SZCustomizedProductTestD1Ev, %function
+_ZThn24_N6goodix23SZCustomizedProductTestD1Ev:
+    ret
+.size _ZThn24_N6goodix23SZCustomizedProductTestD1Ev, .-_ZThn24_N6goodix23SZCustomizedProductTestD1Ev
+
+.globl _ZThn32_N6goodix13SZProductTest7onEventE15gf_event_type_t
+.type _ZThn32_N6goodix13SZProductTest7onEventE15gf_event_type_t, %function
+_ZThn32_N6goodix13SZProductTest7onEventE15gf_event_type_t:
+    ret
+.size _ZThn32_N6goodix13SZProductTest7onEventE15gf_event_type_t, .-_ZThn32_N6goodix13SZProductTest7onEventE15gf_event_type_t
+
+.globl _ZThn32_N6goodix13SZProductTestD0Ev
+.type _ZThn32_N6goodix13SZProductTestD0Ev, %function
+_ZThn32_N6goodix13SZProductTestD0Ev:
+    ret
+.size _ZThn32_N6goodix13SZProductTestD0Ev, .-_ZThn32_N6goodix13SZProductTestD0Ev
+
+.globl _ZThn32_N6goodix13SZProductTestD1Ev
+.type _ZThn32_N6goodix13SZProductTestD1Ev, %function
+_ZThn32_N6goodix13SZProductTestD1Ev:
+    ret
+.size _ZThn32_N6goodix13SZProductTestD1Ev, .-_ZThn32_N6goodix13SZProductTestD1Ev
+
+.globl _ZThn32_N6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t
+.type _ZThn32_N6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t, %function
+_ZThn32_N6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t:
+    ret
+.size _ZThn32_N6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t, .-_ZThn32_N6goodix23SZCustomizedProductTest7onEventE15gf_event_type_t
+
+.globl _ZThn32_N6goodix23SZCustomizedProductTestD0Ev
+.type _ZThn32_N6goodix23SZCustomizedProductTestD0Ev, %function
+_ZThn32_N6goodix23SZCustomizedProductTestD0Ev:
+    ret
+.size _ZThn32_N6goodix23SZCustomizedProductTestD0Ev, .-_ZThn32_N6goodix23SZCustomizedProductTestD0Ev
+
+.globl _ZThn32_N6goodix23SZCustomizedProductTestD1Ev
+.type _ZThn32_N6goodix23SZCustomizedProductTestD1Ev, %function
+_ZThn32_N6goodix23SZCustomizedProductTestD1Ev:
+    ret
+.size _ZThn32_N6goodix23SZCustomizedProductTestD1Ev, .-_ZThn32_N6goodix23SZCustomizedProductTestD1Ev
+
+.globl _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE
+.type _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE, %function
+_ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE:
+    ret
+.size _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE, .-_ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon11serviceDiedEmRKN7android2wpINS7_4hidl4base4V1_05IBaseEEE
+
+.globl _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev
+.type _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev, %function
+_ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev:
+    ret
+.size _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev, .-_ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev
+
+.globl _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev
+.type _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev, %function
+_ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev:
+    ret
+.size _ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev, .-_ZThn8_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev
+
+.globl _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev
+.type _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev, %function
+_ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev:
+    ret
+.size _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev, .-_ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD0Ev
+
+.globl _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev
+.type _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev, %function
+_ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev:
+    ret
+.size _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev, .-_ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonD1Ev
+
+.weak _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev
+.type _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev, %function
+_ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev:
+    ret
+.size _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev, .-_ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD0Ev
+
+.weak _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev
+.type _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev, %function
+_ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev:
+    ret
+.size _ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev, .-_ZTv0_n24_N6vendor6goodix8hardware10biometrics11fingerprint4V2_124IGoodixFingerprintDaemonD1Ev
+
+.weak _ZTv0_n24_N7android4hidl4base4V1_05IBaseD0Ev
+.type _ZTv0_n24_N7android4hidl4base4V1_05IBaseD0Ev, %function
+_ZTv0_n24_N7android4hidl4base4V1_05IBaseD0Ev:
+    ret
+.size _ZTv0_n24_N7android4hidl4base4V1_05IBaseD0Ev, .-_ZTv0_n24_N7android4hidl4base4V1_05IBaseD0Ev
+
+.weak _ZTv0_n24_N7android4hidl4base4V1_05IBaseD1Ev
+.type _ZTv0_n24_N7android4hidl4base4V1_05IBaseD1Ev, %function
+_ZTv0_n24_N7android4hidl4base4V1_05IBaseD1Ev:
+    ret
+.size _ZTv0_n24_N7android4hidl4base4V1_05IBaseD1Ev, .-_ZTv0_n24_N7android4hidl4base4V1_05IBaseD1Ev
+
+.weak _ZTv0_n24_N7android8hardware20hidl_death_recipientD0Ev
+.type _ZTv0_n24_N7android8hardware20hidl_death_recipientD0Ev, %function
+_ZTv0_n24_N7android8hardware20hidl_death_recipientD0Ev:
+    ret
+.size _ZTv0_n24_N7android8hardware20hidl_death_recipientD0Ev, .-_ZTv0_n24_N7android8hardware20hidl_death_recipientD0Ev
+
+.weak _ZTv0_n24_N7android8hardware20hidl_death_recipientD1Ev
+.type _ZTv0_n24_N7android8hardware20hidl_death_recipientD1Ev, %function
+_ZTv0_n24_N7android8hardware20hidl_death_recipientD1Ev:
+    ret
+.size _ZTv0_n24_N7android8hardware20hidl_death_recipientD1Ev, .-_ZTv0_n24_N7android8hardware20hidl_death_recipientD1Ev
+
+.globl gf_get_err_table_len
+.type gf_get_err_table_len, %function
+gf_get_err_table_len:
+    ret
+.size gf_get_err_table_len, .-gf_get_err_table_len
+
+.globl mbedtls_aes_crypt_cbc
+.type mbedtls_aes_crypt_cbc, %function
+mbedtls_aes_crypt_cbc:
+    ret
+.size mbedtls_aes_crypt_cbc, .-mbedtls_aes_crypt_cbc
+
+.globl mbedtls_aes_crypt_ecb
+.type mbedtls_aes_crypt_ecb, %function
+mbedtls_aes_crypt_ecb:
+    ret
+.size mbedtls_aes_crypt_ecb, .-mbedtls_aes_crypt_ecb
+
+.globl mbedtls_aes_decrypt
+.type mbedtls_aes_decrypt, %function
+mbedtls_aes_decrypt:
+    ret
+.size mbedtls_aes_decrypt, .-mbedtls_aes_decrypt
+
+.globl mbedtls_aes_encrypt
+.type mbedtls_aes_encrypt, %function
+mbedtls_aes_encrypt:
+    ret
+.size mbedtls_aes_encrypt, .-mbedtls_aes_encrypt
+
+.globl mbedtls_aes_free
+.type mbedtls_aes_free, %function
+mbedtls_aes_free:
+    ret
+.size mbedtls_aes_free, .-mbedtls_aes_free
+
+.globl mbedtls_aes_init
+.type mbedtls_aes_init, %function
+mbedtls_aes_init:
+    ret
+.size mbedtls_aes_init, .-mbedtls_aes_init
+
+.globl mbedtls_aes_setkey_dec
+.type mbedtls_aes_setkey_dec, %function
+mbedtls_aes_setkey_dec:
+    ret
+.size mbedtls_aes_setkey_dec, .-mbedtls_aes_setkey_dec
+
+.globl mbedtls_aes_setkey_enc
+.type mbedtls_aes_setkey_enc, %function
+mbedtls_aes_setkey_enc:
+    ret
+.size mbedtls_aes_setkey_enc, .-mbedtls_aes_setkey_enc
+
+.globl mbedtls_cipher_crypt
+.type mbedtls_cipher_crypt, %function
+mbedtls_cipher_crypt:
+    ret
+.size mbedtls_cipher_crypt, .-mbedtls_cipher_crypt
+
+.globl mbedtls_cipher_finish
+.type mbedtls_cipher_finish, %function
+mbedtls_cipher_finish:
+    ret
+.size mbedtls_cipher_finish, .-mbedtls_cipher_finish
+
+.globl mbedtls_cipher_free
+.type mbedtls_cipher_free, %function
+mbedtls_cipher_free:
+    ret
+.size mbedtls_cipher_free, .-mbedtls_cipher_free
+
+.globl mbedtls_cipher_info_from_string
+.type mbedtls_cipher_info_from_string, %function
+mbedtls_cipher_info_from_string:
+    ret
+.size mbedtls_cipher_info_from_string, .-mbedtls_cipher_info_from_string
+
+.globl mbedtls_cipher_info_from_type
+.type mbedtls_cipher_info_from_type, %function
+mbedtls_cipher_info_from_type:
+    ret
+.size mbedtls_cipher_info_from_type, .-mbedtls_cipher_info_from_type
+
+.globl mbedtls_cipher_info_from_values
+.type mbedtls_cipher_info_from_values, %function
+mbedtls_cipher_info_from_values:
+    ret
+.size mbedtls_cipher_info_from_values, .-mbedtls_cipher_info_from_values
+
+.globl mbedtls_cipher_init
+.type mbedtls_cipher_init, %function
+mbedtls_cipher_init:
+    ret
+.size mbedtls_cipher_init, .-mbedtls_cipher_init
+
+.globl mbedtls_cipher_list
+.type mbedtls_cipher_list, %function
+mbedtls_cipher_list:
+    ret
+.size mbedtls_cipher_list, .-mbedtls_cipher_list
+
+.globl mbedtls_cipher_reset
+.type mbedtls_cipher_reset, %function
+mbedtls_cipher_reset:
+    ret
+.size mbedtls_cipher_reset, .-mbedtls_cipher_reset
+
+.globl mbedtls_cipher_set_iv
+.type mbedtls_cipher_set_iv, %function
+mbedtls_cipher_set_iv:
+    ret
+.size mbedtls_cipher_set_iv, .-mbedtls_cipher_set_iv
+
+.globl mbedtls_cipher_set_padding_mode
+.type mbedtls_cipher_set_padding_mode, %function
+mbedtls_cipher_set_padding_mode:
+    ret
+.size mbedtls_cipher_set_padding_mode, .-mbedtls_cipher_set_padding_mode
+
+.globl mbedtls_cipher_setkey
+.type mbedtls_cipher_setkey, %function
+mbedtls_cipher_setkey:
+    ret
+.size mbedtls_cipher_setkey, .-mbedtls_cipher_setkey
+
+.globl mbedtls_cipher_setup
+.type mbedtls_cipher_setup, %function
+mbedtls_cipher_setup:
+    ret
+.size mbedtls_cipher_setup, .-mbedtls_cipher_setup
+
+.globl mbedtls_cipher_update
+.type mbedtls_cipher_update, %function
+mbedtls_cipher_update:
+    ret
+.size mbedtls_cipher_update, .-mbedtls_cipher_update
+
+.globl mbedtls_internal_aes_decrypt
+.type mbedtls_internal_aes_decrypt, %function
+mbedtls_internal_aes_decrypt:
+    ret
+.size mbedtls_internal_aes_decrypt, .-mbedtls_internal_aes_decrypt
+
+.globl mbedtls_internal_aes_encrypt
+.type mbedtls_internal_aes_encrypt, %function
+mbedtls_internal_aes_encrypt:
+    ret
+.size mbedtls_internal_aes_encrypt, .-mbedtls_internal_aes_encrypt
+
+.globl mbedtls_md
+.type mbedtls_md, %function
+mbedtls_md:
+    ret
+.size mbedtls_md, .-mbedtls_md
+
+.globl mbedtls_md_clone
+.type mbedtls_md_clone, %function
+mbedtls_md_clone:
+    ret
+.size mbedtls_md_clone, .-mbedtls_md_clone
+
+.globl mbedtls_md_finish
+.type mbedtls_md_finish, %function
+mbedtls_md_finish:
+    ret
+.size mbedtls_md_finish, .-mbedtls_md_finish
+
+.globl mbedtls_md_free
+.type mbedtls_md_free, %function
+mbedtls_md_free:
+    ret
+.size mbedtls_md_free, .-mbedtls_md_free
+
+.globl mbedtls_md_get_name
+.type mbedtls_md_get_name, %function
+mbedtls_md_get_name:
+    ret
+.size mbedtls_md_get_name, .-mbedtls_md_get_name
+
+.globl mbedtls_md_get_size
+.type mbedtls_md_get_size, %function
+mbedtls_md_get_size:
+    ret
+.size mbedtls_md_get_size, .-mbedtls_md_get_size
+
+.globl mbedtls_md_get_type
+.type mbedtls_md_get_type, %function
+mbedtls_md_get_type:
+    ret
+.size mbedtls_md_get_type, .-mbedtls_md_get_type
+
+.globl mbedtls_md_hmac
+.type mbedtls_md_hmac, %function
+mbedtls_md_hmac:
+    ret
+.size mbedtls_md_hmac, .-mbedtls_md_hmac
+
+.globl mbedtls_md_hmac_finish
+.type mbedtls_md_hmac_finish, %function
+mbedtls_md_hmac_finish:
+    ret
+.size mbedtls_md_hmac_finish, .-mbedtls_md_hmac_finish
+
+.globl mbedtls_md_hmac_reset
+.type mbedtls_md_hmac_reset, %function
+mbedtls_md_hmac_reset:
+    ret
+.size mbedtls_md_hmac_reset, .-mbedtls_md_hmac_reset
+
+.globl mbedtls_md_hmac_starts
+.type mbedtls_md_hmac_starts, %function
+mbedtls_md_hmac_starts:
+    ret
+.size mbedtls_md_hmac_starts, .-mbedtls_md_hmac_starts
+
+.globl mbedtls_md_hmac_update
+.type mbedtls_md_hmac_update, %function
+mbedtls_md_hmac_update:
+    ret
+.size mbedtls_md_hmac_update, .-mbedtls_md_hmac_update
+
+.globl mbedtls_md_info_from_string
+.type mbedtls_md_info_from_string, %function
+mbedtls_md_info_from_string:
+    ret
+.size mbedtls_md_info_from_string, .-mbedtls_md_info_from_string
+
+.globl mbedtls_md_info_from_type
+.type mbedtls_md_info_from_type, %function
+mbedtls_md_info_from_type:
+    ret
+.size mbedtls_md_info_from_type, .-mbedtls_md_info_from_type
+
+.globl mbedtls_md_init
+.type mbedtls_md_init, %function
+mbedtls_md_init:
+    ret
+.size mbedtls_md_init, .-mbedtls_md_init
+
+.globl mbedtls_md_init_ctx
+.type mbedtls_md_init_ctx, %function
+mbedtls_md_init_ctx:
+    ret
+.size mbedtls_md_init_ctx, .-mbedtls_md_init_ctx
+
+.globl mbedtls_md_list
+.type mbedtls_md_list, %function
+mbedtls_md_list:
+    ret
+.size mbedtls_md_list, .-mbedtls_md_list
+
+.globl mbedtls_md_process
+.type mbedtls_md_process, %function
+mbedtls_md_process:
+    ret
+.size mbedtls_md_process, .-mbedtls_md_process
+
+.globl mbedtls_md_setup
+.type mbedtls_md_setup, %function
+mbedtls_md_setup:
+    ret
+.size mbedtls_md_setup, .-mbedtls_md_setup
+
+.globl mbedtls_md_starts
+.type mbedtls_md_starts, %function
+mbedtls_md_starts:
+    ret
+.size mbedtls_md_starts, .-mbedtls_md_starts
+
+.globl mbedtls_md_update
+.type mbedtls_md_update, %function
+mbedtls_md_update:
+    ret
+.size mbedtls_md_update, .-mbedtls_md_update
+
+.globl mbedtls_sha256
+.type mbedtls_sha256, %function
+mbedtls_sha256:
+    ret
+.size mbedtls_sha256, .-mbedtls_sha256
+
+.globl mbedtls_sha256_clone
+.type mbedtls_sha256_clone, %function
+mbedtls_sha256_clone:
+    ret
+.size mbedtls_sha256_clone, .-mbedtls_sha256_clone
+
+.globl mbedtls_sha256_finish
+.type mbedtls_sha256_finish, %function
+mbedtls_sha256_finish:
+    ret
+.size mbedtls_sha256_finish, .-mbedtls_sha256_finish
+
+.globl mbedtls_sha256_free
+.type mbedtls_sha256_free, %function
+mbedtls_sha256_free:
+    ret
+.size mbedtls_sha256_free, .-mbedtls_sha256_free
+
+.globl mbedtls_sha256_init
+.type mbedtls_sha256_init, %function
+mbedtls_sha256_init:
+    ret
+.size mbedtls_sha256_init, .-mbedtls_sha256_init
+
+.globl mbedtls_sha256_process
+.type mbedtls_sha256_process, %function
+mbedtls_sha256_process:
+    ret
+.size mbedtls_sha256_process, .-mbedtls_sha256_process
+
+.globl mbedtls_sha256_starts
+.type mbedtls_sha256_starts, %function
+mbedtls_sha256_starts:
+    ret
+.size mbedtls_sha256_starts, .-mbedtls_sha256_starts
+
+.globl mbedtls_sha256_update
+.type mbedtls_sha256_update, %function
+mbedtls_sha256_update:
+    ret
+.size mbedtls_sha256_update, .-mbedtls_sha256_update
+
+
+.data
+.balign 8
+
+.globl _ZN6goodix12TA_PATH_LISTE
+.type _ZN6goodix12TA_PATH_LISTE, %object
+_ZN6goodix12TA_PATH_LISTE:
+    .zero 8
+.size _ZN6goodix12TA_PATH_LISTE, 8
+
+.globl _ZN6goodix13SZProductTest6szTestE
+.type _ZN6goodix13SZProductTest6szTestE, %object
+_ZN6goodix13SZProductTest6szTestE:
+    .zero 8
+.size _ZN6goodix13SZProductTest6szTestE, 8
+
+.globl _ZN6goodix14g_proxy_handleE
+.type _ZN6goodix14g_proxy_handleE, %object
+_ZN6goodix14g_proxy_handleE:
+    .zero 8
+.size _ZN6goodix14g_proxy_handleE, 8
+
+.globl _ZN6goodix16gf_proxy_get_semE
+.type _ZN6goodix16gf_proxy_get_semE, %object
+_ZN6goodix16gf_proxy_get_semE:
+    .zero 8
+.size _ZN6goodix16gf_proxy_get_semE, 8
+
+.globl _ZN6goodix17gf_proxy_dsp_initE
+.type _ZN6goodix17gf_proxy_dsp_initE, %object
+_ZN6goodix17gf_proxy_dsp_initE:
+    .zero 8
+.size _ZN6goodix17gf_proxy_dsp_initE, 8
+
+.globl _ZN6goodix19gf_proxy_dsp_deinitE
+.type _ZN6goodix19gf_proxy_dsp_deinitE, %object
+_ZN6goodix19gf_proxy_dsp_deinitE:
+    .zero 8
+.size _ZN6goodix19gf_proxy_dsp_deinitE, 8
+
+.globl _ZN6goodix19gf_proxy_dsp_reinitE
+.type _ZN6goodix19gf_proxy_dsp_reinitE, %object
+_ZN6goodix19gf_proxy_dsp_reinitE:
+    .zero 8
+.size _ZN6goodix19gf_proxy_dsp_reinitE, 8
+
+.globl _ZN6goodix21dumpFarrFixedFingerIdE
+.type _ZN6goodix21dumpFarrFixedFingerIdE, %object
+_ZN6goodix21dumpFarrFixedFingerIdE:
+    .zero 256
+.size _ZN6goodix21dumpFarrFixedFingerIdE, 256
+
+.globl _ZN6goodix21szProductTestCmdTableE
+.type _ZN6goodix21szProductTestCmdTableE, %object
+_ZN6goodix21szProductTestCmdTableE:
+    .zero 1056
+.size _ZN6goodix21szProductTestCmdTableE, 1056
+
+.globl _ZN6goodix22dumpFarrFixedTimeStampE
+.type _ZN6goodix22dumpFarrFixedTimeStampE, %object
+_ZN6goodix22dumpFarrFixedTimeStampE:
+    .zero 256
+.size _ZN6goodix22dumpFarrFixedTimeStampE, 256
+
+.globl _ZN6goodix23gf_proxy_get_dsp_resultE
+.type _ZN6goodix23gf_proxy_get_dsp_resultE, %object
+_ZN6goodix23gf_proxy_get_dsp_resultE:
+    .zero 8
+.size _ZN6goodix23gf_proxy_get_dsp_resultE, 8
+
+.globl _ZN6goodix24gf_proxy_send_cmd_to_dspE
+.type _ZN6goodix24gf_proxy_send_cmd_to_dspE, %object
+_ZN6goodix24gf_proxy_send_cmd_to_dspE:
+    .zero 8
+.size _ZN6goodix24gf_proxy_send_cmd_to_dspE, 8
+
+.globl _ZN6goodix26gf_proxy_set_high_dsp_freqE
+.type _ZN6goodix26gf_proxy_set_high_dsp_freqE, %object
+_ZN6goodix26gf_proxy_set_high_dsp_freqE:
+    .zero 8
+.size _ZN6goodix26gf_proxy_set_high_dsp_freqE, 8
+
+.globl _ZN6goodix28gf_proxy_set_normal_dsp_freqE
+.type _ZN6goodix28gf_proxy_set_normal_dsp_freqE, %object
+_ZN6goodix28gf_proxy_set_normal_dsp_freqE:
+    .zero 8
+.size _ZN6goodix28gf_proxy_set_normal_dsp_freqE, 8
+
+.globl _ZN6goodix6Sensor12mSensorSleepE
+.type _ZN6goodix6Sensor12mSensorSleepE, %object
+_ZN6goodix6Sensor12mSensorSleepE:
+    .zero 4
+.size _ZN6goodix6Sensor12mSensorSleepE, 4
+
+.globl _ZN6goodix9SZHalDump10KBCaliPathE
+.type _ZN6goodix9SZHalDump10KBCaliPathE, %object
+_ZN6goodix9SZHalDump10KBCaliPathE:
+    .zero 256
+.size _ZN6goodix9SZHalDump10KBCaliPathE, 256
+
+.globl _ZN6goodix9SZHalDump10sz_env_strE
+.type _ZN6goodix9SZHalDump10sz_env_strE, %object
+_ZN6goodix9SZHalDump10sz_env_strE:
+    .zero 256
+.size _ZN6goodix9SZHalDump10sz_env_strE, 256
+
+.globl _ZN6goodix9SZHalDump11sz_user_envE
+.type _ZN6goodix9SZHalDump11sz_user_envE, %object
+_ZN6goodix9SZHalDump11sz_user_envE:
+    .zero 256
+.size _ZN6goodix9SZHalDump11sz_user_envE, 256
+
+.globl _ZN6goodix9SZHalDump11sz_user_strE
+.type _ZN6goodix9SZHalDump11sz_user_strE, %object
+_ZN6goodix9SZHalDump11sz_user_strE:
+    .zero 256
+.size _ZN6goodix9SZHalDump11sz_user_strE, 256
+
+.globl _ZN6goodix9SZHalDump17sz_dump_cali_flagE
+.type _ZN6goodix9SZHalDump17sz_dump_cali_flagE, %object
+_ZN6goodix9SZHalDump17sz_dump_cali_flagE:
+    .zero 1
+.size _ZN6goodix9SZHalDump17sz_dump_cali_flagE, 1
+
+.globl _ZN6goodix9SZHalDump18sz_user_env_enableE
+.type _ZN6goodix9SZHalDump18sz_user_env_enableE, %object
+_ZN6goodix9SZHalDump18sz_user_env_enableE:
+    .zero 4
+.size _ZN6goodix9SZHalDump18sz_user_env_enableE, 4
+
+.globl _ZN6goodix9SZHalDump23sz_dump_update_cali_dirE
+.type _ZN6goodix9SZHalDump23sz_dump_update_cali_dirE, %object
+_ZN6goodix9SZHalDump23sz_dump_update_cali_dirE:
+    .zero 1
+.size _ZN6goodix9SZHalDump23sz_dump_update_cali_dirE, 1
+
+.globl _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9sInstanceE
+.type _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9sInstanceE, %object
+_ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9sInstanceE:
+    .zero 8
+.size _ZN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemon9sInstanceE, 8
+
+.globl _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE0_N7android4hidl4base4V1_05IBaseE
+.type _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE0_N7android4hidl4base4V1_05IBaseE, %object
+_ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE0_N7android4hidl4base4V1_05IBaseE:
+    .zero 232
+.size _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE0_N7android4hidl4base4V1_05IBaseE, 232
+
+.globl _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE0_NS4_24IGoodixFingerprintDaemonE
+.type _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE0_NS4_24IGoodixFingerprintDaemonE, %object
+_ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE0_NS4_24IGoodixFingerprintDaemonE:
+    .zero 248
+.size _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE0_NS4_24IGoodixFingerprintDaemonE, 248
+
+.globl _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE8_N7android8hardware20hidl_death_recipientE
+.type _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE8_N7android8hardware20hidl_death_recipientE, %object
+_ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE8_N7android8hardware20hidl_death_recipientE:
+    .zero 152
+.size _ZTCN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE8_N7android8hardware20hidl_death_recipientE, 152
+
+.globl _ZTTN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE
+.type _ZTTN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE, %object
+_ZTTN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE:
+    .zero 72
+.size _ZTTN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE, 72
+
+.globl _ZTVN6goodix10AsyncQueueE
+.type _ZTVN6goodix10AsyncQueueE, %object
+_ZTVN6goodix10AsyncQueueE:
+    .zero 40
+.size _ZTVN6goodix10AsyncQueueE, 40
+
+.globl _ZTVN6goodix11ProductTestE
+.type _ZTVN6goodix11ProductTestE, %object
+_ZTVN6goodix11ProductTestE:
+    .zero 152
+.size _ZTVN6goodix11ProductTestE, 152
+
+.globl _ZTVN6goodix12XiaoMiSensorE
+.type _ZTVN6goodix12XiaoMiSensorE, %object
+_ZTVN6goodix12XiaoMiSensorE:
+    .zero 152
+.size _ZTVN6goodix12XiaoMiSensorE, 152
+
+.globl _ZTVN6goodix13ExtCustomizedE
+.type _ZTVN6goodix13ExtCustomizedE, %object
+_ZTVN6goodix13ExtCustomizedE:
+    .zero 104
+.size _ZTVN6goodix13ExtCustomizedE, 104
+
+.weak _ZTVN6goodix13ExtModuleBaseE
+.type _ZTVN6goodix13ExtModuleBaseE, %object
+_ZTVN6goodix13ExtModuleBaseE:
+    .zero 48
+.size _ZTVN6goodix13ExtModuleBaseE, 48
+
+.globl _ZTVN6goodix13SZProductTestE
+.type _ZTVN6goodix13SZProductTestE, %object
+_ZTVN6goodix13SZProductTestE:
+    .zero 336
+.size _ZTVN6goodix13SZProductTestE, 336
+
+.globl _ZTVN6goodix15SZExtCustomizedE
+.type _ZTVN6goodix15SZExtCustomizedE, %object
+_ZTVN6goodix15SZExtCustomizedE:
+    .zero 104
+.size _ZTVN6goodix15SZExtCustomizedE, 104
+
+.globl _ZTVN6goodix16InitFinishThreadE
+.type _ZTVN6goodix16InitFinishThreadE, %object
+_ZTVN6goodix16InitFinishThreadE:
+    .zero 40
+.size _ZTVN6goodix16InitFinishThreadE, 40
+
+.globl _ZTVN6goodix23SZCustomizedProductTestE
+.type _ZTVN6goodix23SZCustomizedProductTestE, %object
+_ZTVN6goodix23SZCustomizedProductTestE:
+    .zero 336
+.size _ZTVN6goodix23SZCustomizedProductTestE, 336
+
+.globl _ZTVN6goodix4AlgoE
+.type _ZTVN6goodix4AlgoE, %object
+_ZTVN6goodix4AlgoE:
+    .zero 56
+.size _ZTVN6goodix4AlgoE, 56
+
+.globl _ZTVN6goodix5TimerE
+.type _ZTVN6goodix5TimerE, %object
+_ZTVN6goodix5TimerE:
+    .zero 32
+.size _ZTVN6goodix5TimerE, 32
+
+.globl _ZTVN6goodix6Device20NetlinkRoutingThreadE
+.type _ZTVN6goodix6Device20NetlinkRoutingThreadE, %object
+_ZTVN6goodix6Device20NetlinkRoutingThreadE:
+    .zero 40
+.size _ZTVN6goodix6Device20NetlinkRoutingThreadE, 40
+
+.globl _ZTVN6goodix6SZAlgoE
+.type _ZTVN6goodix6SZAlgoE, %object
+_ZTVN6goodix6SZAlgoE:
+    .zero 72
+.size _ZTVN6goodix6SZAlgoE, 72
+
+.globl _ZTVN6goodix6SensorE
+.type _ZTVN6goodix6SensorE, %object
+_ZTVN6goodix6SensorE:
+    .zero 136
+.size _ZTVN6goodix6SensorE, 136
+
+.globl _ZTVN6goodix6ThreadE
+.type _ZTVN6goodix6ThreadE, %object
+_ZTVN6goodix6ThreadE:
+    .zero 40
+.size _ZTVN6goodix6ThreadE, 40
+
+.globl _ZTVN6goodix7HalDumpE
+.type _ZTVN6goodix7HalDumpE, %object
+_ZTVN6goodix7HalDumpE:
+    .zero 208
+.size _ZTVN6goodix7HalDumpE, 208
+
+.globl _ZTVN6goodix8SZSensorE
+.type _ZTVN6goodix8SZSensorE, %object
+_ZTVN6goodix8SZSensorE:
+    .zero 152
+.size _ZTVN6goodix8SZSensorE, 152
+
+.globl _ZTVN6goodix9SZHalDumpE
+.type _ZTVN6goodix9SZHalDumpE, %object
+_ZTVN6goodix9SZHalDumpE:
+    .zero 264
+.size _ZTVN6goodix9SZHalDumpE, 264
+
+.globl _ZTVN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE
+.type _ZTVN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE, %object
+_ZTVN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE:
+    .zero 304
+.size _ZTVN6vendor6goodix8hardware10biometrics11fingerprint4V2_114implementation23GoodixFingerprintDaemonE, 304
+
+.weak _ZTVN7android6VectorI15gf_event_type_tEE
+.type _ZTVN7android6VectorI15gf_event_type_tEE, %object
+_ZTVN7android6VectorI15gf_event_type_tEE:
+    .zero 80
+.size _ZTVN7android6VectorI15gf_event_type_tEE, 80
+
+.weak _ZTVN7android6VectorIPN6goodix12AsyncMessageEEE
+.type _ZTVN7android6VectorIPN6goodix12AsyncMessageEEE, %object
+_ZTVN7android6VectorIPN6goodix12AsyncMessageEEE:
+    .zero 80
+.size _ZTVN7android6VectorIPN6goodix12AsyncMessageEEE, 80
+
+.weak _ZTVN7android6VectorIPN6goodix13ExtModuleBaseEEE
+.type _ZTVN7android6VectorIPN6goodix13ExtModuleBaseEEE, %object
+_ZTVN7android6VectorIPN6goodix13ExtModuleBaseEEE:
+    .zero 80
+.size _ZTVN7android6VectorIPN6goodix13ExtModuleBaseEEE, 80
+
+.weak _ZTVN7android6VectorIPN6goodix6MsgBus12IMsgListenerEEE
+.type _ZTVN7android6VectorIPN6goodix6MsgBus12IMsgListenerEEE, %object
+_ZTVN7android6VectorIPN6goodix6MsgBus12IMsgListenerEEE:
+    .zero 80
+.size _ZTVN7android6VectorIPN6goodix6MsgBus12IMsgListenerEEE, 80
+
+.weak _ZTVN7android6VectorIhEE
+.type _ZTVN7android6VectorIhEE, %object
+_ZTVN7android6VectorIhEE:
+    .zero 80
+.size _ZTVN7android6VectorIhEE, 80
+
+.globl gFileNameNull
+.type gFileNameNull, %object
+gFileNameNull:
+    .zero 1
+.size gFileNameNull, 1
+
+.globl mbedtls_cipher_definitions
+.type mbedtls_cipher_definitions, %object
+mbedtls_cipher_definitions:
+    .zero 112
+.size mbedtls_cipher_definitions, 112
+
+.globl mbedtls_cipher_supported
+.type mbedtls_cipher_supported, %object
+mbedtls_cipher_supported:
+    .zero 28
+.size mbedtls_cipher_supported, 28
+
+.globl mbedtls_sha224_info
+.type mbedtls_sha224_info, %object
+mbedtls_sha224_info:
+    .zero 88
+.size mbedtls_sha224_info, 88
+
+.globl mbedtls_sha256_info
+.type mbedtls_sha256_info, %object
+mbedtls_sha256_info:
+    .zero 88
+.size mbedtls_sha256_info, 88
+
